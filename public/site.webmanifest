@@ -1,0 +1,1 @@
+{ "name": "Saydone", "short_name": "Saydone", "description": "A voice note becomes a job report, a task list and a draft invoice, on your own device.", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#eceefa", "theme_color": "#1c2a9c", "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

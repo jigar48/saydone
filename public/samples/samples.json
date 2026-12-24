@@ -1,0 +1,30 @@
+[
+ {
+  "file": "plumber.mp3",
+  "who": "Plumber",
+  "about": "A tap, a valve and a change of mind",
+  "seconds": 40,
+  "recorded": "2026-09-10"
+ },
+ {
+  "file": "cleaner.mp3",
+  "who": "Cleaner",
+  "about": "A few details left out, so they stay blank",
+  "seconds": 26,
+  "recorded": "2026-10-06"
+ },
+ {
+  "file": "carer.mp3",
+  "who": "Carer",
+  "about": "A morning visit, with something to follow up",
+  "seconds": 27,
+  "recorded": "2026-11-17"
+ },
+ {
+  "file": "handyman.mp3",
+  "who": "Handyman",
+  "about": "Two jobs in one note",
+  "seconds": 38,
+  "recorded": "2026-06-12"
+ }
+]

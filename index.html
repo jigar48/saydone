@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- The browser itself blocks any request to another site. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'" />
+    <title>Saydone: say it once, the paperwork is done</title>
+    <meta name="description" content="Talk for a minute after a job. Get a job report, a task list and a draft invoice. Free, no account, and nothing leaves your device." />
+    <meta name="theme-color" content="#1c2a9c" />
+    <meta name="referrer" content="no-referrer" />
+    <meta property="og:title" content="Saydone" />
+    <meta property="og:description" content="Say it once. The paperwork is done. A voice note becomes a job report, a task list and a draft invoice, on your own device." />
+    <meta property="og:image" content="https://jigar48.github.io/saydone/share.png" />
+    <meta property="og:url" content="https://jigar48.github.io/saydone/" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the tool</a>
+    <header>
+      <a class="brand" href="./"><img src="./icon.svg" alt="" width="34" height="34" />Saydone</a>
+      <a class="code" href="https://github.com/jigar48/saydone">Code on GitHub</a>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="start">
+        <div class="hero">
+          <h1>Say it once.<br />The paperwork is done.</h1>
+          <p class="lead">Talk for a minute after a job. You get a job report, a task list and a draft invoice to check and save.</p>
+          <button id="record" class="mic"><span class="dot"></span>Record a note</button>
+          <p class="or"><button id="choose" class="link">Choose an audio file</button> or drop one anywhere on this page</p>
+          <input id="file" type="file" accept="audio/*,video/mp4,video/webm,.m4a,.opus,.amr" hidden />
+        </div>
+        <div class="try">
+          <h2>Or try a sample</h2>
+          <ul id="samples"></ul>
+        </div>
+        <ul class="facts">
+          <li><b>It stays with you.</b> The recording and the words never leave this device. There is no account and no tracking.</li>
+          <li><b>You can check it all.</b> Every detail links to the words it came from. What it didn't hear stays blank.</li>
+          <li><b>First use downloads 170 MB.</b> After that it works without internet. English only.</li>
+        </ul>
+      </section>
+      <section id="work" hidden>
+        <h1 class="sr" id="work-title" tabindex="-1">Your note</h1>
+        <div id="strip">
+          <div id="player">
+            <button id="play" aria-label="Play" disabled></button>
+            <canvas id="wave" height="44" aria-hidden="true"></canvas>
+            <span id="time">0:00</span>
+            <button id="stop" hidden>Finish</button>
+          </div>
+          <div id="load" hidden><div class="track"><i></i></div><p></p></div>
+          <p id="words" lang="en"></p>
+          <p id="quote" hidden></p>
+        </div>
+        <p id="status" role="status"></p>
+        <div id="tools" hidden>
+          <div id="jobs" role="group" aria-label="Jobs in this note"></div>
+          <label class="day">Recorded on <input id="day" type="date" /></label>
+        </div>
+        <div id="tabs" role="group" aria-label="Documents" hidden></div>
+        <div id="sheets"></div>
+        <div id="bar" hidden>
+          <button id="next-check" class="quiet"></button>
+          <span class="grow"></span>
+          <button id="again" class="quiet">New note</button>
+          <button id="save" class="main">Save PDF</button>
+        </div>
+      </section>
+      <p id="trouble" role="alert" hidden></p>
+    </main>
+    <footer>Built by <a href="https://jigar48.github.io/automatewithjigar">Jigar Prajapati</a> <span aria-hidden="true">·</span> <a href="https://github.com/jigar48/saydone#measured-results">How often it gets things right</a></footer>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>

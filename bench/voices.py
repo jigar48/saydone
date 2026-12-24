@@ -23,7 +23,7 @@ VOICES = dict(
 NAMES = {2: "Bella", 3: "Heart", 5: "Kore", 7: "Nova", 8: "River", 9: "Sarah", 13: "Eric", 14: "Fenrir", 15: "Liam", 16: "Michael", 18: "Puck", 20: "Alice", 21: "Emma", 22: "Isabella", 23: "Lily", 24: "Daniel", 25: "Fable", 26: "George",
          27: "Lewis", 28: "Dora", 29: "Alex", 31: "Alpha", 32: "Beta", 33: "Omega", 34: "Psi", 35: "Sara", 36: "Nicola", 43: "Alex (pt)", 45: "Xiaobei", 49: "Yunjian"}
 # Kokoro writes some sounds with one letter where eSpeak uses two.
-LETTERS = [("ʌʉ", "W"), ("ʉ", "u"), ("tʃ", "ʧ"), ("dʒ", "ʤ"), ("eɪ", "A"), ("aɪ", "I"), ("aʊ", "W"), ("ɔɪ", "Y"), ("əʊ", "Q"), ("oʊ", "O"), ("ɚ", "əɹ"), ("ɐ", "ə"), ("ᵻ", "ɪ"), ("ɬ", "l"), ("r", "ɹ"), ("x", "k"), ("ç", "k"), ("e", "A"), ("o", "ɔ")]
+LETTERS = [("ʍ", "w"), ("ʌʉ", "W"), ("ʉ", "u"), ("tʃ", "ʧ"), ("dʒ", "ʤ"), ("eɪ", "A"), ("aɪ", "I"), ("aʊ", "W"), ("ɔɪ", "Y"), ("əʊ", "Q"), ("oʊ", "O"), ("ɚ", "əɹ"), ("ɐ", "ə"), ("ᵻ", "ɪ"), ("ɬ", "l"), ("r", "ɹ"), ("x", "k"), ("ç", "k"), ("e", "A"), ("o", "ɔ")]
 
 class Voice:
     def __init__(self, folder):
@@ -49,7 +49,7 @@ class Voice:
                 for a, b in LETTERS: p = p.replace(a, b)
                 if tongue.startswith("en-us"): p = p.replace("ː", "")
             lost = set(p) - set(ids)
-            if lost - set("\u0303\u0329-"): raise SystemExit(f"sounds the voice does not know: {lost} in {p}")
+            if lost - set("\u0303\u0329\u032a-"): raise SystemExit(f"sounds the voice does not know: {lost} in {p}")
             t = [ids[c] for c in p if c in ids]
             if len(t) > 500: raise SystemExit("sentence too long")
             keys = [i.name for i in net.get_inputs()]
