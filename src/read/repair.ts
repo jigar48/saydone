@@ -1,5 +1,4 @@
 // Spoken corrections: "two hours, no, make that three". The later value replaces the earlier one.
-import { DAYS } from "./lexicon.ts";
 import { content, isPast } from "./clauses.ts";
 import type { Num } from "./numbers.ts";
 import type { Token } from "./tokens.ts";
@@ -126,4 +125,3 @@ export function repairNumbers(t: Token[], nums: Num[], list: Cue[]): { nums: Num
   }
   return { nums: nums.filter((n) => !gone.has(n)), from };
 }
-export const isDay = (w: string) => DAYS.has(w);

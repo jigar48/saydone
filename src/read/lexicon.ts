@@ -7,9 +7,6 @@ export const STREETS = set(
 export const HOMES = set(
   "house cottage lodge farm hall court building tower manor barn mill flats flat apartments apartment villa bungalow landing estate forge granary rectory vicarage",
 );
-export const BUSINESS = set(
-  "practice cafe hotel hospital school nursery surgery clinic dental lettings homes developments prints bakery books vets vet couriers church hall library shop store restaurant bar pub inn salon gym garage properties property group limited ltd company council county trust housing association centre center services partners and-sons foundation museum theatre university college academy market motel spa kennels stables brewery pharmacy bank office offices studio studios gallery club estates holdings construction builders motors logistics foods farms management letting agents agency club society community",
-);
 export const DAYS = set(
   "monday tuesday wednesday thursday friday saturday sunday mondays tuesdays wednesdays thursdays fridays saturdays sundays monday's tuesday's wednesday's thursday's friday's saturday's sunday's january february march april may june july august september october november december christmas easter",
 );
@@ -20,10 +17,6 @@ export const IRREGULAR = set(
 /** Past-tense verbs that say something other than work. */
 export const NOT_WORK = set(
   "found noticed counted told said asked noticed wanted reckoned thought seemed looked liked promised agreed charged finished started arrived got went came was were had knew saw heard forgot lost left called rang phoned spotted mentioned knocked stopped parked needed used happened turned managed tried paid bought cost felt met drove headed waited worried hoped decided remembered realised realized appeared explained complained liked loved hated laughed been",
-);
-/** Work verbs without "ed". Fast speech often loses that ending: "I swap the ignitor". */
-export const DOING = set(
-  "clean patch bathe clip trim pull snake swap change fit test check hang pour measure label replace fix repair install remove tighten adjust lay paint prime sand seal reseal fill refill unblock flush drain bleed service inspect mop hoover dust polish wash iron vacuum mow edge plant prune dig sweep scrub empty wipe mount drill screw bolt wire solder crimp cap bypass reset rewire refix plaster skim grout tile cover strip rebuild build clear collect rehang rake oil grease lubricate descale disinfect shampoo steam brush treat spray lag insulate glue nail splice weld plumb connect disconnect calibrate align balance rotate charge recharge bandage dress feed",
 );
 export const SUBJECT = set(
   "i we he she it they you there this that these those i've we've i'm we're i'll we'll i'd we'd he's she's it's they're they've there's that's he'll she'll they'll it'll he'd she'd they'd it'd you've you're you'll who which what somebody someone nobody everybody everything one",
@@ -37,8 +30,3 @@ export const PEOPLE = set(
 export const CONTAINER = set(
   "tub tubs bag bags box boxes tin tins roll rolls tube tubes bottle bottles pack packs packet packets pair pairs set sets length lengths metre metres meter meters foot feet yard yards sheet sheets litre litres liter liters gallon gallons quart quarts pint pints can cans bucket buckets load loads piece pieces pound pounds kilo kilos ton tons tonne tonnes case cases sack sacks spool spools reel reels coil coils carton cartons drum drums tray trays bit bits bundle bundles stick sticks cartridge cartridges dose doses half jar jars crate crates pallet pallets strip strips square squares inch inches millimetres mil",
 );
-export const TOOL = set(
-  "ladder ladders drill grinder saw hoover vacuum mower strimmer scaffold trencher rods snake van truck hammer mop bucket torch camera",
-);
-export const FAULT =
-  /^(leak\w*|crack\w*|broke\w*|snapp?\w*|burst|seiz\w*|stuck|rust\w*|rott\w*|rot|loose|missing|damag\w*|fault\w*|block\w*|clogg?\w*|corrod\w*|wobbl\w*|worn|torn|tore|stain\w*|damp|mou?ldy?|mildew|drip\w*|nois\w*|hum+ing|grinding|hazard\w*|dead|fail\w*|split|dangerous|sore|cough\w*|jamm\w*|hurt\w*|squeak\w*|trip\w*|bulging|sagg?\w*|flood\w*|smell\w*|burn\w*|scorch\w*|scratch\w*|dent\w*|chip+ed|infest\w*|droppings|mice|rats?|wasps?|ants|blown|perished|frayed|bare|exposed|unsafe|uneven|warped|bent|weeping|tripped|flicker\w*|shorting|overheat\w*|frozen|froze|knackered|bust|busted|dodgy|swollen|bruis\w*|dizzy|fell|slipp\w*|low|soft|hollow|dirty|filthy|rattl\w*|vibrat\w*|crumbl\w*|subsid\w*|peeling|flaking|draught\w*|drafty|condensation|limescale|slime|backed|overflow\w*|silted|gap|gaps|hole|holes|problem|issue|fire|wrong|died|gone|limp\w*|rash|infect\w*)$/;

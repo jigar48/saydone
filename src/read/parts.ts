@@ -1,5 +1,5 @@
 // Finds things (parts, materials) and how many, and links prices to them.
-import { DAYS, PEOPLE, SUBJECT, TOOL, set } from "./lexicon.ts";
+import { DAYS, SUBJECT, set } from "./lexicon.ts";
 import { content, isPast } from "./clauses.ts";
 import type { Num } from "./numbers.ts";
 import type { Token } from "./tokens.ts";
@@ -27,11 +27,11 @@ export const single = (w: string) =>
         .replace(/ies$/, "y")
         .replace(/ves$/, "ve")
         .replace(/([^su])s$/, "$1");
-const NOT_THING = set(
+export const NOT_THING = set(
   "use used charge write offer fee pay need help good fine gold ok nice great total bill price rate cost job hour day time visit lot same usual half thing stuff",
 );
 const MEASURE = set("metre meter foot yard litre liter gallon quart pint pound kilo ton tonne inch millimetre load mile");
-const FEW = set(
+export const FEW = set(
   "new old spare proper different load fair morning today few some more last first other same proper usual big small little nice whole rest lot way time times day days hour hours job thing things bit stuff one ones two others money price cost receipt bill invoice number name address place house home work labour labor van truck half hold second minute minutes week",
 );
 const word = (t: Token[], i: number) =>
@@ -131,4 +131,3 @@ export function things(t: Token[], nums: Num[], from: number, to: number): Thing
   }
   return out;
 }
-export const isTool = (x: Thing) => (TOOL.has(x.head) || PEOPLE.has(x.head)) && x.from === x.to;

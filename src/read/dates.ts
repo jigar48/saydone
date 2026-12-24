@@ -72,13 +72,13 @@ export function dates(t: Token[], nums: Num[], recorded: string, past: (i: numbe
       add(i, recorded, "either");
       continue;
     }
-    if (here === "this" && /^(morning|afternoon|evening)('s)?$/.test(w(i + 1))) {
+    if (here === "this" && /^(morning|afternoon|evening|arvo)('s)?$/.test(w(i + 1))) {
       add(i + 1, recorded, "either");
       continue;
     }
     if (here === "yesterday") {
       const before = w(i - 1) === "before" && w(i - 2) === "day";
-      add(/^(morning|afternoon|evening)$/.test(w(i + 1)) ? i + 1 : i, plus(recorded, before ? -2 : -1), "past");
+      add(/^(morning|afternoon|evening|arvo)$/.test(w(i + 1)) ? i + 1 : i, plus(recorded, before ? -2 : -1), "past");
       continue;
     }
     if (here === "last" && w(i + 1) === "night") {
@@ -87,7 +87,7 @@ export function dates(t: Token[], nums: Num[], recorded: string, past: (i: numbe
     }
     if (here === "tomorrow") {
       const after = w(i - 1) === "after" && w(i - 2) === "day";
-      add(/^(morning|afternoon|evening|night)$/.test(w(i + 1)) ? i + 1 : i, plus(recorded, after ? 2 : 1), "future");
+      add(/^(morning|afternoon|evening|night|arvo)$/.test(w(i + 1)) ? i + 1 : i, plus(recorded, after ? 2 : 1), "future");
       continue;
     }
     if (here === "in" && w(i + 1) === "the" && w(i + 2) === "morning" && !p && !DAYS.includes(bare(i - 1))) {
@@ -120,7 +120,7 @@ export function dates(t: Token[], nums: Num[], recorded: string, past: (i: numbe
               : weekday(recorded, want, true)
             : weekday(recorded, want, back, more === "last" ? "last" : next || more === "next" ? "next" : "");
       add(
-        /^(morning|afternoon|evening|night)$/.test(w(to + 1)) ? to + 1 : to,
+        /^(morning|afternoon|evening|night|arvo)$/.test(w(to + 1)) ? to + 1 : to,
         d,
         last || more === "last" ? "past" : next || more ? "future" : "either",
         next || last || more ? {} : { weekday: want },

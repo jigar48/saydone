@@ -3,15 +3,20 @@
 import { emptyJob, type Currency, type Fee, type Job, type Maybe, type Part, type Said, type Span, type Word } from "../types.ts";
 import { content, isDone, quote, trim } from "./clauses.ts";
 import { dates, type When } from "./dates.ts";
-import { HOMES, PEOPLE, STREETS, TITLES } from "./lexicon.ts";
+import { HOMES, PEOPLE, STREETS, SUBJECT, TITLES } from "./lexicon.ts";
 import { KINDS, TAGS, type Kind, type Mark, type Marker, type Tag } from "./marks.ts";
 import { numbers, type Num } from "./numbers.ts";
-import { single, things } from "./parts.ts";
+import { FEW, NOT_THING, single, things } from "./parts.ts";
 import { cues, repairNumbers } from "./repair.ts";
+import { settle } from "./settle.ts";
 import { sentences, tokens, type Token } from "./tokens.ts";
 
 /** How sure the model must be. Set on the practice notes. */
 export const LIMIT = { tag: 0.5, ask: 0.75, begin: 0.5, clause: 0.5, stop: 0.3, job: 0.5, item: 0.45, askItem: 0.6 };
+
+/** Words that can say when something is to be done. */
+const TIMELY =
+  /\b(before|after|when|once|until|till|next|this|end|soon|week|weeks|weekend|month|months|day|days|morning|afternoon|evening|tonight|today|tomorrow|night|spring|summer|autumn|fall|winter|year|years|asap|straight|urgent|urgently|immediately|first thing|now|christmas|easter|early|late|later|january|february|march|april|may|june|july|august|september|october|november|december|monday|tuesday|wednesday|thursday|friday|saturday|sunday|hour|hours|fortnight|quarter|due|time|while|away|point|whenever|visit)\b/;
 
 interface Run {
   from: number;
@@ -38,7 +43,10 @@ function runs(t: Token[], m: Mark[], tag: Tag, from: number, to: number): Run[] 
       sum = m[i]!.tag[k]!;
     while (b < to && top(m[b + 1]!.tag) === k && m[b + 1]!.begins < LIMIT.begin && t[b]!.end !== ".") sum += m[++b]!.tag[k]!;
     const sure = sum / (b - i + 1);
-    if (sure >= LIMIT.tag) out.push({ from: i, to: b, sure });
+    let a = i;
+    if (tag === "feeFor" || tag === "part")
+      while (a > from && !t[a - 1]!.end && content(t[a - 1]!.w) && m[a - 1]!.tag[k]! > 0.2 && [0, k].includes(top(m[a - 1]!.tag))) a--;
+    if (sure >= LIMIT.tag) out.push({ from: a, to: b, sure });
     i = b;
   }
   return out;
@@ -52,8 +60,13 @@ function clausesOf(t: Token[], m: Mark[]): Clause[] {
     if (x && x.job < LIMIT.job && x.clause < (t[i - 1]!.end === "." ? LIMIT.stop : LIMIT.clause)) continue;
     const sum = new Float32Array(KINDS.length);
     for (let k = from; k < i; k++) m[k]!.kind.forEach((v, n) => (sum[n]! += v / (i - from)));
+    if (
+      t.slice(from, i).some((_, k) => top(m[from + k]!.tag) === TAGS.indexOf("due")) &&
+      t.slice(from, i).some((_, k) => top(m[from + k]!.tag) === TAGS.indexOf("who"))
+    )
+      sum[KINDS.indexOf("task")]! += 0.25;
     const n = top(sum);
-    out.push({ from, to: i - 1, kind: KINDS[n]!, sure: sum[n]! });
+    out.push({ from, to: i - 1, kind: KINDS[n]!, sure: Math.min(1, sum[n]!) });
     from = i;
   }
   return out;
@@ -61,7 +74,9 @@ function clausesOf(t: Token[], m: Mark[]): Clause[] {
 const own = (w: string) => w.replace(/['’](s|ll|d)$|(?<=s)['’]$/, "");
 /** A name as it should look on paper. */
 function nameText(t: Token[], a: number, b: number): [string, number, number] {
-  while (a < b && /^(the|a|an|my|our|this|at|for|by)$/.test(t[a]!.w)) a++;
+  while (a < b && (/^(the|a|an|my|our|this|at|for|by|on|in|over|up)$/.test(t[a]!.w) || (t[a]!.w === "old" && !t[a]!.cap))) a++;
+  while (b > a && /^(over|at|on|in|and|for|of|the|just|was|is|here|client|customer)$/.test(t[b]!.w)) b--;
+  while (b > a && /^(place|job|garden|pool|house|home|residence|gaff|flat|kitchen|yard)$/.test(t[b]!.w) && !t[b]!.cap && t[b - 1]!.cap) b--;
   const words = t.slice(a, b + 1).map((x, i, l) => {
     const raw = i === l.length - 1 ? own(x.raw) : x.raw;
     return i && /^(and|of|the|on|at|in)$/.test(x.w) ? x.w : raw.replace(/^[a-z]/, (c) => c.toUpperCase());
@@ -101,9 +116,9 @@ function placeText(t: Token[], nums: Num[], r: Run): string {
 export async function readNote(words: Word[], recorded: string, mark: Marker): Promise<Job[]> {
   const t = tokens(words);
   if (t.length < 4) return [];
-  const m = await mark(t),
-    marks = cues(t),
+  const marks = cues(t),
     raw = numbers(t),
+    m = settle(t, await mark(t), raw),
     fixed = repairNumbers(t, raw, marks),
     nums = fixed.nums,
     was = fixed.from,
@@ -170,21 +185,26 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
       mine = clauses.filter((c) => c.from >= from && c.to <= to),
       clauseAt = (i: number) => mine.find((c) => c.from <= i && i <= c.to),
       who = get("customer"),
-      where = get("place");
+      where = get("place").filter((r) =>
+        t.slice(r.from, r.to + 1).some((x) => content(x.w) || nums.some((n) => n.from >= r.from && n.to <= r.to)),
+      );
 
     // The customer: the name the model is surest of, counting every time it is said, written in its fullest form.
-    const people = who.map((r) => {
-      const [text, a, b] = nameText(t, r.from, r.to);
-      return { r: { ...r, from: a, to: b }, text, key: nameKey(text) };
-    });
-    const same = (a: string[], b: string[]) => a.some((w) => b.includes(w)),
+    const people = who
+      .filter((r) => t.slice(r.from, r.to + 1).some((x) => content(x.w)))
+      .map((r) => {
+        const [text, a, b] = nameText(t, r.from, r.to);
+        return { r: { ...r, from: a, to: b }, text, key: nameKey(text) };
+      });
+    const same = (a: string[], b: string[]) => a === b || a.some((w) => b.includes(w)),
       score = (p: (typeof people)[0]) =>
         people.filter((q) => same(p.key, q.key)).reduce((s, q) => s + q.r.sure, 0) - people.indexOf(p) * 0.05;
     const best = [...people].sort((a, b) => score(b) - score(a))[0];
     if (best) {
-      const full = people
-        .filter((p) => same(p.key, best.key))
-        .sort((a, b) => b.text.split(" ").length - a.text.split(" ").length || b.r.sure - a.r.sure)[0]!;
+      const full =
+        people
+          .filter((p) => same(p.key, best.key))
+          .sort((a, b) => b.text.split(" ").length - a.text.split(" ").length || b.r.sure - a.r.sure)[0] ?? best;
       job.customer = ask(said(full.text, full.r), Math.max(best.r.sure, full.r.sure));
     }
     // The place: stretches said close together make one address.
@@ -201,6 +221,9 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
         const x = placeText(t, nums, r);
         if (!texts.some((y) => y.toLowerCase().includes(x.toLowerCase()))) texts.push(x);
       }
+      // "Harrow Rise, number seventy three" is 73 Harrow Rise.
+      const no = texts.length === 2 && /^(?:number )?(\d+[A-H]?)$/i.exec(texts[1]!);
+      if (no && !/\d/.test(texts[0]!)) texts.splice(0, 2, `${no[1]} ${texts[0]}`);
       job.place = ask(said(texts.join(", "), ...spot), Math.min(...spot.map((r) => r.sure)));
     }
     function weight(l: Run[]) {
@@ -216,8 +239,17 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
       const d = when(r, false);
       if (d?.day && !job.date) job.date = ask(said(d.day, d), r.sure);
     }
+    if (!job.date)
+      for (const d of days[0]) {
+        // "It's Tuesday, by the way": the model was not sure, but nothing else can be meant.
+        const c = clauseAt(d.from);
+        if (d.from < from || d.to > to || !d.day || d.day > recorded || !c || c.kind === "task" || c.kind === "problem") continue;
+        const none = m[d.to]!.tag[0]! + m[d.to]!.tag[due]!;
+        if (none < 0.6 && !job.date) job.date = ask(said(d.day, d), 0.8 - none / 2);
+      }
     hours(get("hours"));
-    const rate = get("rate").sort((a, b) => b.sure - a.sure)[0],
+    const hourly = (r: Run) => (worth(r)?.n.per === "hour" ? 1 : 0),
+      rate = get("rate").sort((a, b) => hourly(b) - hourly(a) || b.sure - a.sure)[0],
       flat = get("fixed").sort((a, b) => b.sure - a.sure)[0];
     if (rate) job.rate = cash(rate);
     if (flat) job.fixed = cash(flat);
@@ -234,14 +266,20 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
       else if (!w && no) job.tax = ask(said(0, r), r.sure);
     }
     // Other charges.
-    const names = get("feeFor");
+    const names: Run[] = [];
+    for (const r of get("feeFor")) {
+      const last = names[names.length - 1];
+      if (last && r.from - last.to <= 3 && !t[last.to]!.end && !nums.some((n) => n.from > last.to && n.from < r.from)) last.to = r.to;
+      else names.push({ ...r });
+    }
     for (const r of get("fee")) {
       const price = cash(r),
         near = names
           .map((k) => ({ k, far: k.from > r.to ? k.from - r.to : r.from - k.to + 1 }))
           .filter((x) => x.far < 14)
           .sort((a, b) => a.far - b.far)[0]?.k;
-      if (!price) continue;
+      if (!price || (!near && r.sure < 0.8)) continue;
+      if (!near) price.check ??= "What was this charge for?";
       if (near) names.splice(names.indexOf(near), 1);
       const [text, a, b] = near ? nameText(t, near.from, near.to) : ["Other charge", r.from, r.to];
       job.fees.push({ name: said(text[0]!.toUpperCase() + text.slice(1).toLowerCase(), [a, b] as [number, number]), price } satisfies Fee);
@@ -291,21 +329,52 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
               : n.value <= 12 && Number.isInteger(n.value)
                 ? n.value
                 : null;
-      const spans = found.filter((f) => f.n.kind === "hours"),
+      // "Hour and ten", "three hours fifteen".
+      for (const f of found) {
+        const w = (i: number) => t[i]?.w ?? "";
+        if (f.n.kind === "plain" && f.n.value < 60 && w(f.n.from - 1) === "and" && w(f.n.from - 2) === "hour")
+          f.n = { ...f.n, kind: "hours", value: Math.round((1 + f.n.value / 60) * 1000) / 1000, from: f.n.from - 2 };
+        else if (f.n.kind === "hours" && Number.isInteger(f.n.value) && !t[f.n.to]!.end) {
+          const more = nums.find((x) => x.from === f.n.to + 1 && x.kind === "plain" && x.value >= 5 && x.value < 60 && !x.pair && !x.per);
+          if (more && (t[more.to]!.end || w(more.to + 1) === "minutes"))
+            f.n = { ...f.n, value: Math.round((f.n.value + more.value / 60) * 1000) / 1000, to: more.to };
+        }
+        f.at = f.at.length > 1 ? [f.at[0]!, f.n] : [f.n];
+      }
+      const spans = found.filter((f) => f.n.kind === "hours" && f.n.value > 0),
         times = found.filter((f) => clock(f.n) !== null);
       let value: Said<number> | null = null;
       const sure = Math.min(1, ...found.map((f) => f.r.sure));
       if (spans.length) {
+        const near = (f: Bit) => {
+          const after = t
+              .slice(f.n.to + 1, f.n.to + 4)
+              .map((x) => x.w)
+              .join(" "),
+            before = t
+              .slice(Math.max(from, f.n.from - 5), f.n.from)
+              .map((x) => x.w)
+              .join(" ");
+          return (
+            /^(altogether|all (in|up|told|together)|in (all|total)|total|overall|start to finish)\b/.test(after) ||
+            /\b(so that's|that's|makes( it| that)?|make (it|that|the total)|call it|ended up|came to|comes to|total|in all|altogether)( about| around| of| as| a| full| at| be)*$/.test(
+              before,
+            )
+          );
+        };
+        const totals = spans.filter(near),
+          sum = totals.length === 1 && spans.length > 1 ? totals[0] : undefined;
+        if (sum) spans.splice(0, spans.length, sum);
         const different = spans.filter((f, i) => spans.findIndex((g) => g.n.value === f.n.value) === i),
           last = spans[spans.length - 1]!,
           total = different.slice(0, -1).reduce((s, f) => s + f.n.value, 0);
         if (different.length === 1 || Math.abs(total - last.n.value) < 0.01) value = said(last.n.value, ...last.at);
         else {
-          const sum = Math.round(different.reduce((s, f) => s + f.n.value, 0) * 100) / 100;
+          const added = Math.round(different.reduce((s, f) => s + f.n.value, 0) * 100) / 100;
           value = {
-            ...said(sum, ...different.flatMap((f) => f.at)),
+            ...said(added, ...different.flatMap((f) => f.at)),
             check: "Several times were said. Are these to be added up?",
-            options: [sum, last.n.value],
+            options: [added, last.n.value],
           };
         }
       } else if (times.length >= 2) {
@@ -321,14 +390,37 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
       if (value) job.hours = ask(value, sure);
     }
 
+    /** A thing that was cleaned, checked or taken away is not a part that was used. */
+    function used(r: Run) {
+      const c = clauseAt(r.from);
+      if (!c) return true;
+      const verb = t
+        .slice(c.from, r.from)
+        .map((x) => x.w)
+        .join(" ");
+      return !/\b(clean\w*|check\w*|test\w*|inspect\w*|pull\w* (out|up|off)|remov\w*|took (out|down|off|away)|wash\w*|swept|dust\w*|clear\w*|unblock\w*|tighten\w*|adjust\w*|look\w* at|service\w*|trim\w*|cut (back|down)|strip\w*|polish\w*|wip\w*|mow\w*|prun\w*|lubricat\w*|lubed|greased|paint\w*|sand\w*|bled|flush\w*|drain\w*|ripp?\w*)\b(?!.*\b(fit\w*|put|replac\w*|install\w*|us(ed|ing)|with|new|chang\w*|swap\w*)\b)/.test(
+        verb,
+      );
+    }
     function goods() {
       const last = (a: number, b: number) => single(own(t[b]!.w)) || t[a]!.w,
         here = get("part").filter((r) => clauseAt(r.from)?.kind !== "task"),
         list: { r: Run; head: string; part: Part; said: Run[] }[] = [];
       for (const r of here) {
         let b = r.to;
-        const [, a] = nameText(t, r.from, r.to);
+        let [, a] = nameText(t, r.from, r.to);
         while (b > a && /^(and|or|of|the|too|as|well)$/.test(t[b]!.w)) b--;
+        while (a < b && /^(bad|old|new|next|another|proper|big|good|decent)$/.test(t[a]!.w)) a++;
+        while (a < b && nums.some((n) => n.from <= a && a <= n.to)) a++;
+        if (
+          a === b &&
+          (!content(t[a]!.w) ||
+            FEW.has(t[a]!.w) ||
+            NOT_THING.has(t[a]!.w) ||
+            /^(bad|front|next|back|hang|top|side|pair|set|step|quick|loose)$/.test(t[a]!.w) ||
+            nums.some((n) => n.from <= a && a <= n.to))
+        )
+          continue;
         const head = last(a, b),
           known = list.find((x) => x.head === head);
         if (known) {
@@ -371,6 +463,19 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
       const prices = [...get("price").map((r) => ({ r, each: false })), ...get("each").map((r) => ({ r, each: true }))].sort(
         (a, b) => a.r.from - b.r.from,
       );
+      // A number said right before the part, even if the model missed it: "I put in three outlets, no, four".
+      const every = things(t, raw, from, to),
+        howMany = (head: string) => {
+          const k = every.find((y) => y.head === head && y.qty && y.qtyFrom);
+          if (!k) return null;
+          const old = raw.find((n) => n.from === k.qtyFrom![0] && n.to === k.qtyFrom![1]),
+            w = old && worth({ ...old, sure: 1 });
+          return w && w.n.kind !== "money"
+            ? said(w.n.pair ? w.n.pair[0] * 100 + w.n.pair[1] : w.n.value, ...w.at)
+            : old
+              ? null
+              : said(k.qty!, k.qtyFrom);
+        };
       let edge = from;
       for (const { r, each } of prices) {
         const price = cash(r, true);
@@ -379,6 +484,7 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
         let x: (typeof list)[0] | undefined;
         for (let i = r.from - 1; i >= Math.max(edge, r.from - 14) && !x; i--) x = list.find((y) => single(own(t[i]!.w)) === y.head);
         const after = list.filter((y) => y.r.from > r.to && y.r.from - r.to <= 5 && /^(for|on|worth)$/.test(t[r.to + 1]?.w ?? ""))[0];
+        if (!x && !after) x = subject(r) ?? meant(r);
         x =
           after ??
           x ??
@@ -406,13 +512,95 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
         x.part.price = price;
         x.part.each = each || (n.per !== undefined && n.per !== "hour");
       }
-      job.parts = list.map((x) => x.part);
+      for (const x of list) x.part.qty ??= howMany(x.head);
+      /** "The panels come to twenty six each": what the sentence is about, when the model did not mark it. */
+      function subject(r: Run) {
+        const c = clauseAt(r.from);
+        if (!c) return undefined;
+        const thing = things(t, nums, c.from, r.from - 1).filter(
+          (y) =>
+            !PEOPLE.has(y.head) &&
+            top(m[y.to]!.tag) === 0 &&
+            /^(is|are|was|were|come|comes|came|cost|costs|at|for|'s)$/.test(t[y.to + 1]?.w ?? ""),
+        )[0];
+        if (!thing || list.some((y) => y.head === thing.head)) return undefined;
+        const x: (typeof list)[0] = {
+          r: { from: thing.from, to: thing.to, sure: 0.7 },
+          head: thing.head,
+          said: [],
+          part: {
+            name: said(quote(t, thing.from, thing.to), [thing.from, thing.to] as [number, number]),
+            qty: null,
+            price: null,
+            each: false,
+          },
+        };
+        list.push(x);
+        return x;
+      }
+      job.parts = list.filter((x) => x.part.price || x.part.qty || used(x.r)).map((x) => x.part);
+      /** "The capacitor was shot, so I swapped that, eighteen dollars": the thing named just before. */
+      function meant(r: Run) {
+        const c = clauseAt(r.from);
+        if (
+          !c ||
+          c.from === from ||
+          !/\b(that|it|them|those|this|one|ones|the pair|both)\b/.test(
+            t
+              .slice(c.from, r.from)
+              .map((x) => x.w)
+              .join(" "),
+          )
+        )
+          return undefined;
+        if (list.some((y) => y.r.from >= c.from && y.r.to < r.from)) return undefined;
+        const before = mine[mine.indexOf(c) - 1],
+          thing = before && c.from - before.to < 2 ? things(t, nums, before.from, before.to)[0] : undefined;
+        if (!thing || list.some((y) => y.head === thing.head)) return undefined;
+        const x: (typeof list)[0] = {
+          r: { from: thing.from, to: thing.to, sure: 0.8 },
+          head: thing.head,
+          said: [],
+          part: {
+            name: said(quote(t, thing.from, thing.to), [thing.from, thing.to] as [number, number]),
+            qty: thing.qty && thing.qtyFrom ? said(thing.qty, thing.qtyFrom) : null,
+            price: null,
+            each: false,
+          },
+        };
+        list.push(x);
+        return x;
+      }
     }
 
+    /** "Went through six bags of adhesive, sixteen dollars a bag" is about materials. The work was said elsewhere. */
+    function bareStock(c: Clause) {
+      const rest = t.slice(c.from, c.to + 1).filter((x, i) => {
+        const k = c.from + i;
+        return (
+          content(x.w) &&
+          !["part", "count", "price", "each", "date", "hours"].includes(TAGS[top(m[k]!.tag)]!) &&
+          !nums.some((n) => n.from <= k && k <= n.to)
+        );
+      });
+      const some = t
+        .slice(c.from, c.to + 1)
+        .some((_, i) => ["part", "count", "price", "each", "date", "hours"].includes(TAGS[top(m[c.from + i]!.tag)]!));
+      return (
+        some &&
+        rest.every((x) =>
+          /^(used|went|got|through|took|needed|cost\w*|bags?|box(es)?|tins?|tubs?|rolls?|sheets?|packs?|packets?|tubes?|bottles?|pounds?|dollars?|euros?|met(er|re)s?|feet|foot|lengths?|pairs?|put|threw|dropped|down|in|new|each|litres?|gallons?|well|too|about|carried|cans?|cartridges?|coils?|bundles?)$/.test(
+            x.w,
+          ),
+        ) &&
+        !rest.some((x) => x.w === "put" && !rest.some((y) => /^(down|in)$/.test(y.w)))
+      );
+    }
     function items() {
       const seen = new Set<string>();
       for (const [k, c] of mine.entries()) {
         if (c.sure < LIMIT.item || c.kind === "other" || c.kind === "money") continue;
+        if (c.kind === "work" && bareStock(c)) continue;
         const subject = c.kind === "work",
           [a, b] = trim(t, c.from, c.to, subject),
           text = quote(t, a, b);
@@ -447,11 +635,30 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
       // The person and the day may be in the next clause: "somebody has to ring him, probably Dave, by Friday".
       const next = mine[k + 1],
         reach = next && next.kind !== "work" && next.kind !== "task" && next.to - next.from < 9 ? next.to : c.to,
-        r = runs(t, m, "who", c.from, c.to)[0] ?? runs(t, m, "who", c.from, reach)[0];
+        whos = runs(t, m, "who", c.from, c.to).reduce<Run[]>((l, x) => {
+          // "Their maintenance man, Declan": one person.
+          const last = l[l.length - 1];
+          if (last && x.from === last.to + 1 && t[x.from]!.cap && !SUBJECT.has(t[x.from]!.w) && !SUBJECT.has(t[last.to]!.w))
+            l[l.length - 1] = { ...last, to: x.to };
+          else l.push(x);
+          return l;
+        }, []),
+        r =
+          whos.length > 1
+            ? (whos.find(
+                (x) =>
+                  !/^(wants?|wanted|needs|says?|said|told|asked|reckons?|knows|thinks?|is on|is away|'d like)\b/.test(
+                    t
+                      .slice(x.to + 1, x.to + 3)
+                      .map((y) => y.w)
+                      .join(" "),
+                  ),
+              ) ?? whos[0])
+            : (whos[0] ?? runs(t, m, "who", c.from, reach)[0]);
       let who: Maybe<string> = null;
       if (r) {
         const word = own(t[r.from]!.w).replace(/^(i|we|he|she|they)'.*$/, "$1");
-        if (r.from === r.to && /^(i|we|me|us|myself|ourselves)$/.test(word)) who = said("Me", r);
+        if (r.from === r.to && /^(i|we|me|us|my|our|myself|ourselves)$/.test(word)) who = said("Me", r);
         else if (r.from === r.to && /^(he|she|they|him|her)$/.test(word)) {
           const role = [...Array(24).keys()].map((x) => r.from - 1 - x).find((x) => x >= from && PEOPLE.has(own(t[x]!.w))),
             earlier = [
@@ -470,17 +677,28 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
           who = ask(said(quote(t, r.from, end).replace(/['’](s|ll|d)$/, ""), [r.from, end]), r.sure);
         }
       }
+      if (who && /^(some(body|one)|anybody|anyone|they)$/i.test(who.value)) who = null;
       let by: Maybe<string> = null;
-      for (const u of runs(t, m, "due", c.from, reach)) {
-        const d = when(u, true);
+      const dues = runs(t, m, "due", c.from, reach);
+      for (const [n, u] of dues.entries()) {
+        const d = when(u, true),
+          swapped = n > 0 && marks.some((q) => q.at > dues[n - 1]!.to && q.at <= u.from);
         if (d?.day) {
-          by = ask(said(d.day, d), u.sure);
-          break;
+          if (!by || !/^\d{4}-/.test(by.value) || swapped) by = ask(said(d.day, ...(swapped && by ? by.said : []), d), u.sure);
+          continue;
         }
-        by ??= ask(
+        let a = u.from;
+        while (a < u.to && /^(sometime|some|time|by|on|at|for|hopefully|maybe|probably)$/.test(t[a]!.w)) a++;
+        const words = t
+          .slice(a, u.to + 1)
+          .map((x) => x.w)
+          .join(" ");
+        if (!TIMELY.test(words)) continue;
+        if (by && !(swapped || /^(soon|sometime)$/.test(by.value))) continue;
+        by = ask(
           said(
-            quote(t, u.from, u.to).replace(/^./, (x) => x.toLowerCase()),
-            u,
+            quote(t, a, u.to).replace(/^./, (x) => x.toLowerCase()),
+            [a, u.to] as [number, number],
           ),
           u.sure,
         );
@@ -491,6 +709,50 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
       if (!rest.length) {
         if (before && !before.due && by) before.due = by;
         return;
+      }
+      // "Actually Tuesday's my dentist, make it Wednesday", "Luis will do it": this changes the last task, it is not a new one.
+      const line = t
+          .slice(c.from, c.to + 1)
+          .map((x) => x.w)
+          .join(" "),
+        cue =
+          marks.some((q) => q.at >= c.from - 1 && q.at <= c.from + 3) ||
+          /^(and |but |so |or |oh )?(actually|on second thoughts?|instead|scratch|strike|i take|forget|or rather)\b/.test(line),
+        same = /\b(do|does|doing|sort|handle|take|have|rent|get|buy|bring|fix) (it|that|them|this)\b/.test(line) && rest.length <= 4;
+      if (
+        before &&
+        c.from - before.text.said[0]![1] < 30 &&
+        (cue || (same && who && who.value !== before.who?.value && who.value !== "Me"))
+      ) {
+        const lost = /\b(off my list|leave that|forget (it|that)|not me)\b/.test(line);
+        if (by) before.due = { ...by, said: [...(before.due?.said ?? []), ...by.said] };
+        if (who && (who.value !== "Me" || /\b(i'll|i will|me)\b/.test(line)))
+          before.who = { ...who, said: [...(before.who?.said ?? []), ...who.said] };
+        if (by || who || lost) return;
+      }
+      // "He wants a price on a new pump, I'll email that to him": say what "that" is.
+      const prev = mine[k - 1];
+      if (
+        prev &&
+        prev.from >= from &&
+        c.from - prev.to === 1 &&
+        prev.to - prev.from < 18 &&
+        prev.kind !== "money" &&
+        /^\w+( \w+)? (it|that|them|those|one)\b/.test(
+          t
+            .slice(start, b + 1)
+            .map((x) => x.w)
+            .join(" "),
+        )
+      ) {
+        const wants =
+          prev.kind === "task" && before && before.text.said[0]![0] >= prev.from && runs(t, m, "due", prev.from, prev.to).length === 0;
+        if (wants) job.tasks.pop();
+        if (wants || t[prev.to]!.end !== ".") {
+          const [pa] = trim(t, prev.from, prev.to);
+          job.tasks.push({ text: { ...said(quote(t, pa, b), [pa, b] as [number, number]), ...doubt }, who, due: by });
+          return;
+        }
       }
       job.tasks.push({ text: { ...said(quote(t, start, b), [start, b]), ...doubt }, who, due: by });
     }
@@ -506,7 +768,15 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
         .join(" ");
     };
     const every =
-      /\b(both|all (three|two|four|of|my|jobs)|everybody|everyone|each (job|of them)|same rate|every (job|one)|either|same for|across)\b/;
+      /\b(both|all (three|two|four|of|my|jobs)|everybody|everyone|each (job|of them)|same (hourly )?rate|every (job|one)|everywhere|either|same for|across)\b/;
+    // "Same hourly rate" is said about the second job, but the rate itself was given with the first.
+    const words = t.map((x) => x.w).join(" "),
+      rated = all.filter((j) => j.job.rate);
+    if (rated.length === 1 && /\bsame (hourly )?rate\b|\b(everywhere|for both|across the board)\b/.test(words))
+      for (const { job } of all) if (!job.fixed) job.rate ??= rated[0]!.job.rate;
+    // Jobs told one after the other, with one day named, and that day is today.
+    const dated = all.filter((j) => j.job.date);
+    if (dated.length === 1 && dated[0]!.job.date!.value === recorded) for (const { job } of all) job.date ??= dated[0]!.job.date;
     for (const f of ["rate", "date"] as const) {
       const from = all.find((j) => j.job[f] && every.test(line(j.job[f]!)));
       const lead =

@@ -1,6 +1,7 @@
-"""Writes the taught model as a small ONNX file (8-bit weights).   python3 train/export.py <out folder>/marker.pt model.bin"""
+"""Writes the taught model as a small ONNX file (8-bit weights).   python3 train/export.py <out folder>/marker.pt model.bin <samples.jsonl> <bge folder> <names.json>"""
 import sys, torch, tempfile, os
-sys.argv, args = ["x", "x", "x", os.environ["NAMES"], tempfile.mkdtemp()], sys.argv[1:]
+args = sys.argv[1:]
+sys.argv = ["train.py", *args[2:5], tempfile.mkdtemp()]
 import train as T
 from onnxruntime.quantization import quantize_dynamic, QuantType
 m = T.Marker(); m.load_state_dict(torch.load(args[0])); m.eval()

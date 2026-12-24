@@ -11,7 +11,7 @@ const set = process.argv[2],
   only = arg("--only");
 const notes = JSON.parse(readFileSync(new URL(`${set}/notes.json`, import.meta.url))).filter((n) => !only || n.id.startsWith(only)),
   heardFile = arg("--heard"),
-  heard = heardFile ? JSON.parse(readFileSync(heardFile)) : null;
+  heard = heardFile ? JSON.parse(readFileSync(heardFile)).notes : null;
 ort.env.wasm.numThreads = 1;
 const mark = await makeMarker(
     ort,
@@ -22,9 +22,8 @@ const mark = await makeMarker(
 for (const n of notes) {
   let words;
   if (heard) {
-    const k = Object.keys(heard).find((f) => f.endsWith(`/${n.id}.ogg`));
-    if (!k) continue;
-    words = heard[k].words;
+    if (!heard[n.id]) continue;
+    words = heard[n.id].words;
   } else {
     let at = 0;
     words = n.say
@@ -45,7 +44,7 @@ for (const n of notes) {
   scored.push(s);
   if (process.argv.includes("--show")) {
     console.log(`\n## ${n.id} ${n.recorded}\n${words.map((x) => x.t).join(" ")}`);
-    if (only) {
+    if (only || process.argv.includes("--marks")) {
       const t = tokens(words),
         m = await mark(t),
         top = (v) => v.indexOf(Math.max(...v));
