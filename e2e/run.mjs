@@ -219,7 +219,10 @@ await test("the microphone works: words appear while recording", async () => {
   const said = await p.locator("#words").innerText();
   assert.match(said, /mirrors/i);
   assert.match(said, /soap before friday/i);
-  assert.ok((await p.locator("#sheet-report textarea").count()) >= 3);
+  // Two things done in one breath may share a line, so look at what is on the paper, not at how many lines it takes.
+  const lines = (part) => p.locator(`#sheet-report textarea[id^="report-${part}-"]`).evaluateAll((l) => l.map((e) => e.value).join(" "));
+  assert.match(await lines("work"), /vacuumed.*mirrors/i);
+  assert.match(await lines("problems"), /towel rail.*loose/i);
 });
 await test("everything works with the keyboard alone", async () => {
   await p.locator("#again").focus();
