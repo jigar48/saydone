@@ -1,30 +1,35 @@
-// The rules, without any AI: numbers, dates, corrections, sums, and the promise that what was not said stays blank.
+// The plain code, without any AI: numbers, dates, corrections, sums, and the promise that what was not said stays blank.
+// The marks that the language model would make are written into the notes by hand, as in train/TAGS.md.
 import { describe, expect, test } from "vitest";
 import { invoice, times } from "../src/invoice.ts";
-import type { Label } from "../src/read/clauses.ts";
-import { prepare, readNote } from "../src/read/note.ts";
+import { KINDS, TAGS, type Mark, type Marker } from "../src/read/marks.ts";
+import { readNote } from "../src/read/note.ts";
 import { cues, repairNumbers } from "../src/read/repair.ts";
 import { numbers } from "../src/read/numbers.ts";
 import { tokens } from "../src/read/tokens.ts";
 import { emptyJob, type Word } from "../src/types.ts";
+// @ts-expect-error a plain script
+import { parse, sample } from "../train/samples.mjs";
 
 const words = (s: string, unsure: Record<string, number> = {}): Word[] =>
   s.split(/\s+/).map((t, i) => ({ t, s: i * 0.4, e: i * 0.4 + 0.3, p: unsure[t.toLowerCase().replace(/\W/g, "")] ?? 0.99 }));
-/** Stands in for the small language model, so these tests need no download. */
-const sort = async (list: string[]) =>
-  list.map((c) => {
-    const label: Label = /pound|dollar|hour|percent|vat/.test(c)
-      ? "money"
-      : /going to|i'll|needs? to/.test(c)
-        ? "task"
-        : /leak|broken|cracked|seized|loose/.test(c)
-          ? "problem"
-          : /fitted|replaced|cleaned|changed|mopped/.test(c)
-            ? "work"
-            : "other";
-    return { work: 0.02, problem: 0.02, task: 0.02, money: 0.02, other: 0.02, [label]: 0.92 } as Record<Label, number>;
-  });
-const read = async (s: string, unsure?: Record<string, number>) => readNote(words(s, unsure), "2026-09-10", sort);
+type Row = { tag: number; b: number; c: number; cb: number; j: number };
+const sure = (n: number, at: number, p: number) => Float32Array.from({ length: n }, (_, i) => (i === at ? p : (1 - p) / (n - 1)));
+const plain = (note: string): string =>
+  parse(`# x\n${note}`)
+    .words.map((w: { t: string }) => w.t)
+    .join(" ");
+const read = (note: string, unsure?: Record<string, number>, p = 0.95) => {
+  const marker: Marker = async () =>
+    (sample(parse(`# x\n${note}`)).row as Row[]).map((r): Mark => ({
+      tag: sure(TAGS.length, r.tag, p),
+      kind: sure(KINDS.length, r.c, p),
+      begins: r.b,
+      clause: r.cb,
+      job: r.j,
+    }));
+  return readNote(words(plain(note), unsure), "2026-09-10", marker);
+};
 const nums = (s: string) => numbers(tokens(words(s))).map((n) => n.value);
 const repaired = (s: string) => {
   const t = tokens(words(s));
@@ -55,8 +60,13 @@ describe("corrections", () => {
   ])("%s", (s, want) => expect(repaired(s)).toEqual(want));
 });
 
-const NOTE =
-  "I was at Mrs Hartley's, twenty two Orchard Lane, today. I fitted a new tap. The tap was sixty four pounds fifty. I was there two hours. No, make that three. It's forty five pounds an hour, plus VAT at twenty percent. The stopcock is seized. I'll replace the stopcock next Thursday.";
+const NOTE = `o I was at [c Mrs Hartley's], [p twenty two Orchard Lane], [d today].
+w I fitted [q a] new [m tap].
+$ The tap was [a sixty four pounds fifty].
+$ I was there two hours. No, make that [h three].
+$ It's [r forty five pounds] an hour, plus VAT at [x twenty percent].
+b The stopcock is seized.
+t [n I'll] replace the stopcock [u next Thursday].`;
 
 describe("a whole note", () => {
   test("fills in what was said", async () => {
@@ -69,13 +79,13 @@ describe("a whole note", () => {
     expect(job!.tax!.value).toBe(20);
     expect(job!.currency!.value).toBe("GBP");
     expect(job!.parts.map((p) => [p.name.value, p.qty?.value, p.price?.value])).toEqual([["Tap", 1, 64.5]]);
-    expect(job!.tasks[0]!.who!.value).toBe("Me");
-    expect(job!.tasks[0]!.due!.value).toBe("2026-09-17");
+    expect(job!.tasks.map((x) => [x.who!.value, x.due!.value])).toEqual([["Me", "2026-09-17"]]);
+    expect(job!.problems.map((x) => x.text.value)).toEqual(["The stopcock is seized"]);
     expect(invoice(job!).total).toBe(239.4);
   });
   test("every value points at words in the note", async () => {
     const [job] = await read(NOTE),
-      n = words(NOTE).length,
+      n = plain(NOTE).split(" ").length,
       all: { said: [number, number][] }[] = [];
     JSON.stringify(job, (_, v) => {
       if (v && typeof v === "object" && Array.isArray(v.said)) all.push(v);
@@ -93,17 +103,18 @@ describe("a whole note", () => {
   });
   test("a corrected number shows both what was said first and what replaced it", async () => {
     const [job] = await read(NOTE),
-      w = words(NOTE),
-      quote = job!.hours!.said.map(([a, b]) =>
-        w
-          .slice(a, b + 1)
-          .map((x) => x.t)
-          .join(" "),
-      );
-    expect(quote.join(" ")).toMatch(/two hours.*three/);
+      w = plain(NOTE).split(" ");
+    expect(job!.hours!.said.map(([a, b]) => w.slice(a, b + 1).join(" ")).join(" ")).toMatch(/two hours.*three/);
+  });
+  test("the correction counts even when the model marks the first number", async () => {
+    const [job] = await read(NOTE.replace("two hours. No, make that [h three]", "[h two hours]. No, make that three"));
+    expect(job!.hours!.value).toBe(3);
   });
   test("what was not said stays blank", async () => {
-    const [job] = await read("I was at Mr Dunn's today. I cleaned the oven and mopped the hall. The oven door is loose.");
+    const [job] = await read(`o I was at [c Mr Dunn's] [d today].
+w I cleaned the oven
+w and mopped the hall.
+b The oven door is loose.`);
     expect(job!.customer!.value).toBe("Mr Dunn");
     for (const f of ["place", "hours", "rate", "fixed", "tax", "currency"] as const) expect(job![f]).toBeNull();
     expect(job!.parts).toEqual([]);
@@ -111,28 +122,46 @@ describe("a whole note", () => {
     expect(invoice(job!).empty).toBe(true);
   });
   test("chatter gives no job", async () => {
-    expect(await read("Testing, testing, one, two, three. Is this thing on? Right, that will do.")).toEqual([]);
-    expect(await read("Hello")).toEqual([]);
-    expect(await readNote([], "2026-09-10", sort)).toEqual([]);
+    expect(await read("o Testing, testing, one, two, three. Is this thing on? Right, that will do.")).toEqual([]);
+    expect(await read("o Hello")).toEqual([]);
   });
-  test("two jobs are kept apart", async () => {
-    const jobs = await read(
-      "Two jobs today. First one was Mrs Bell at nine Mill Lane. I replaced the lock. That took two hours. The second job was Mr Shah at four Station Road. I fitted a new shelf. That was one hour.",
-    );
-    expect(jobs.map((j) => [j.customer?.value, j.place?.value, j.hours?.value])).toEqual([
-      ["Mrs Bell", "9 Mill Lane", 2],
-      ["Mr Shah", "4 Station Road", 1],
+  test("two jobs are kept apart, and a shared rate goes to both", async () => {
+    const jobs = await read(`o First one was [c Mrs Bell] at [p nine Mill Lane].
+w I replaced the lock.
+$ That took [h two hours].
+---
+o The second job was [c Mr Shah] at [p four Station Road].
+w I fitted a new shelf.
+$ That was [h one hour].
+$ Both at [r thirty pounds] an hour.`);
+    expect(jobs.map((j) => [j.customer?.value, j.place?.value, j.hours?.value, j.rate?.value])).toEqual([
+      ["Mrs Bell", "9 Mill Lane", 2, 30],
+      ["Mr Shah", "4 Station Road", 1, 30],
     ]);
   });
-  test("asks when a word was not heard clearly", async () => {
+  test("start and end times become hours, and addresses get digits", async () => {
+    const [job] = await read(`o This is for [c the Lamb and Lantern], [p unit four B, eighteen hundred Fulton].
+w I painted the porch.
+$ I was there from [h nine] till [h half past eleven].`);
+    expect(job!.customer!.value).toBe("Lamb and Lantern");
+    expect(job!.place!.value).toBe("Unit 4B, 1800 Fulton");
+    expect(job!.hours!.value).toBe(2.5);
+  });
+  test("asks when a word was not heard clearly, and when the model is unsure", async () => {
     const [job] = await read(NOTE, { hartleys: 0.4 });
     expect(job!.customer!.check).toMatch(/Hartley/);
     expect(job!.place!.check).toBeUndefined();
+    const [shaky] = await read(NOTE, {}, 0.6);
+    expect(shaky!.customer!.check).toBeTruthy();
   });
   test("offers both when fifteen could be fifty", async () => {
-    const [job] = await read("I was at Mr Dunn's. I replaced the pump. I was there two hours. It's fifteen pounds an hour.", {
-      fifteen: 0.55,
-    });
+    const [job] = await read(
+      `o I was at [c Mr Dunn's].
+w I replaced the pump.
+$ I was there [h two hours].
+$ It's [r fifteen pounds] an hour.`,
+      { fifteen: 0.55 },
+    );
     expect(job!.rate!.options).toEqual([15, 50]);
   });
 });
@@ -166,7 +195,7 @@ describe("sums", () => {
   });
 });
 test("“um” and false starts are left out, but positions stay true", () => {
-  const { t } = prepare(words("So, um, the, the main valve"));
+  const t = tokens(words("So, um, the, the main valve"));
   expect(t.map((x) => x.w)).toEqual(["so", "the", "main", "valve"]);
   expect(t[1]!.i).toBe(3);
 });

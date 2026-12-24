@@ -1,4 +1,4 @@
-"""Reads the test notes aloud with computer-made voices.   python3 bench/voices.py tune|final <models folder> [part/parts]
+"""Reads the test notes aloud with computer-made voices.   python3 bench/voices.py tune|more|final|final2 <models folder> [part/parts]
 
 Two open voice engines are used: Kokoro 82M and KittenTTS (both Apache-2.0). The voices are built into the engines; no
 recording of a person goes in. The two sets share no voice, and KittenTTS is heard only in the final set.
@@ -25,6 +25,13 @@ NAMES = {2: "Bella", 3: "Heart", 5: "Kore", 7: "Nova", 8: "River", 9: "Sarah", 1
 # Kokoro writes some sounds with one letter where eSpeak uses two.
 LETTERS = [("ʍ", "w"), ("ʌʉ", "W"), ("ʉ", "u"), ("tʃ", "ʧ"), ("dʒ", "ʤ"), ("eɪ", "A"), ("aɪ", "I"), ("aʊ", "W"), ("ɔɪ", "Y"), ("əʊ", "Q"), ("oʊ", "O"), ("ɚ", "əɹ"), ("ɐ", "ə"), ("ᵻ", "ɪ"), ("ɬ", "l"), ("r", "ɹ"), ("x", "k"), ("ç", "k"), ("e", "A"), ("o", "ɔ")]
 
+# The extra practice set uses the tuning voices. The second final set uses voices that no earlier set had: Kokoro voices not used
+# before, and new ones made by mixing two of the built-in voices half and half.
+for kind in VOICES.values(): kind["more"] = kind["tune"]
+VOICES["us"]["final2"] = [(n, "en-us") for n in (0, 1, 4, 6, 11, 12, 17, (3, 10), (13, 19))]
+VOICES["uk"]["final2"] = [(n, "en-gb") for n in ((20, 22), (24, 27), (21, 22), (25, 26), (20, 23), (24, 25), (26, 27), (21, 23))]
+VOICES["accent"]["final2"] = [((25, 27), "en-gb-scotland"), ((31, 32), "en-gb"), ((20, 21), "en-029"), ((33, 34), "en-gb"), ((24, 26), "en-gb-x-gbclan"), (30, "en-us"), ((22, 23), "en-gb-x-gbcwmd"), (37, "en-gb"), (12, "en-us-nyc"), (42, "en-us"), (46, "en-us")]
+
 class Voice:
     def __init__(self, folder):
         self.folder, self.models, self.tongues = folder, {}, {}
@@ -39,7 +46,7 @@ class Voice:
         if tongue not in self.tongues: self.tongues[tongue] = EspeakBackend(tongue, preserve_punctuation=True, with_stress=True)
         return self.tongues[tongue].phonemize([text])[0].strip()
     def say(self, text, name, number, tongue, speed):
-        net, styles, ids = self.model(name); out = []
+        net, styles, ids = self.model(name); out = []; style = (styles[number[0]] + styles[number[1]]) / 2 if isinstance(number, tuple) else styles[number]
         for piece in re.split(r"(\[pause [\d.]+\])|(?<=[.?!])\s+", text):
             if not piece or not re.search(r"[a-z]", piece, re.I): continue
             gap = re.match(r"\[pause ([\d.]+)\]", piece)
@@ -53,7 +60,7 @@ class Voice:
             t = [ids[c] for c in p if c in ids]
             if len(t) > 500: raise SystemExit("sentence too long")
             keys = [i.name for i in net.get_inputs()]
-            a = net.run(None, {keys[0]: np.array([[0, *t, 0]]), "style": styles[number][min(len(t), len(styles[number]) - 1)][None], "speed": np.array([speed], np.float32)})[0].ravel()
+            a = net.run(None, {keys[0]: np.array([[0, *t, 0]]), "style": style[min(len(t), len(style) - 1)][None], "speed": np.array([speed], np.float32)})[0].ravel()
             out.append(a if name == "kokoro" else a[:-5000])
         return resample_poly(np.concatenate(out), 2, 3)
 
@@ -85,8 +92,9 @@ if __name__ == "__main__":
         group, uk = note["group"], note["region"] != "US"
         kind = "accent" if group == "accent" else "uk" if uk else "us"
         choice = VOICES[kind][name]; number, tongue = choice[i % len(choice)]
-        model, voice = "kokoro", f"Kokoro {NAMES[number]}, {tongue}"
+        model, voice = "kokoro", f"Kokoro {' and '.join(NAMES.get(n, str(n)) for n in (number if isinstance(number, tuple) else (number,)))}, {tongue}"
         if name == "final" and group != "accent" and i % 4 == 3: model, number = "kitten", (i // 4) % 8; voice = f"KittenTTS {number}, {tongue}"
+        if name == "final2" and group != "accent" and i % 4 == 3: k = (i // 4) % 8; model, number = "kitten", (k, (k + 3) % 8); voice = f"KittenTTS {k} and {(k + 3) % 8}, {tongue}"
         speed = rng.uniform(1.35, 1.55) if group == "fast" else rng.uniform(0.92, 1.15)
         x, sound = voices.say(note["say"], model, number, tongue, speed), None
         x = np.concatenate([np.zeros(SR // 3), x, np.zeros(SR // 3)]); x = x / np.sqrt(np.mean(x[np.abs(x) > 0.01] ** 2))

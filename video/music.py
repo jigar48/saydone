@@ -1,14 +1,17 @@
-"""Composes assets/music.m4a from scratch: a small swing trio of walking bass, brushes and vibraphone, all made by code.
-Nothing is sampled, so there is nothing to license. Needs numpy and ffmpeg."""
+"""Composes assets/music.m4a from scratch: a finger-picked acoustic guitar, a second guitar for the tune, soft bass, shaker and foot tap.
+Every sound is made by code. Nothing is sampled, so there is nothing to license. Needs numpy and ffmpeg.   python3 video/music.py [seconds]"""
 import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
 
-SR, BPM, BARS = 44100, 138, 54
-BEAT, SWING = 60 / BPM, 0.64  # the off-beat falls late, about two thirds through
-N = int(SR * BEAT * 4 * BARS)
-rng = np.random.default_rng(7)
+SR, BPM = 44100, 88
+BEAT = 60 / BPM
+LENGTH = float(sys.argv[1]) if len(sys.argv) > 1 else 72.0
+BARS = int((LENGTH - 4.5) / (4 * BEAT))  # the last chord rings out for the rest
+N = int(SR * LENGTH)
+rng = np.random.default_rng(12)
 dry, wet = np.zeros((N, 2)), np.zeros((N, 2))
 
 
@@ -17,98 +20,98 @@ def hz(note):
 
 
 def put(bus, beat, sound, pan=0.0, gain=1.0):
-    i = max(0, int((beat * BEAT + rng.normal(0, 0.004)) * SR))  # no player is exactly on the beat
+    i = max(0, int((beat * BEAT + rng.normal(0, 0.005)) * SR))
     s = sound[: max(0, N - i)] * gain
     bus[i : i + len(s), 0] += s * np.cos((pan + 1) * np.pi / 4)
     bus[i : i + len(s), 1] += s * np.sin((pan + 1) * np.pi / 4)
 
 
-def bass(note, beats):
-    """A plucked string: a burst of noise going round a loop that dulls it a little each time."""
-    n, size = int(SR * beats * BEAT), int(SR / hz(note))
-    loop = np.convolve(rng.uniform(-1, 1, size + 8), np.ones(9) / 9, "valid")
-    out = np.empty(n)
-    for i in range(0, n, size):
-        out[i : i + size] = loop[: min(size, n - i)]
-        loop = 0.994 * (0.5 * loop + 0.25 * np.roll(loop, 1) + 0.25 * np.roll(loop, -1))
+def string(note, seconds, bright=0.5, ring=0.9965):
+    """A plucked string: a short burst runs round a loop and gets a little duller each time. Tuned finely by resampling."""
+    n, exact = int(SR * seconds), SR / hz(note)
+    size = int(exact)
+    burst = rng.uniform(-1, 1, size)
+    dull = max(1, int((1 - bright) * 14))
+    burst = np.convolve(np.tile(burst, 3), np.ones(dull) / dull, "same")[size : 2 * size]
+    burst -= np.roll(burst, int(size * 0.17))  # plucked near the sound hole
+    burst /= np.abs(burst).max() + 1e-9
+    turns = n // size + 3
+    out, loop = np.empty(turns * size), burst
+    for k in range(turns):
+        out[k * size : (k + 1) * size] = loop
+        loop = ring * (0.5 * loop + 0.25 * np.roll(loop, 1) + 0.25 * np.roll(loop, -1))
+    out = np.interp(np.arange(n) * size / exact, np.arange(len(out)), out)
     t = np.arange(n) / SR
-    out += 0.9 * np.sin(2 * np.pi * hz(note) * t) * np.exp(-t * 3)
-    return out * np.minimum(1, t / 0.004) * np.minimum(1, (t[-1] - t) / 0.03)
+    return out * np.minimum(1, t / 0.0015) * np.minimum(1, (t[-1] - t) / 0.06)
 
 
-def vibes(note, beats=3.0):
-    """Struck metal bars: the note, one two octaves up, one far above that fades at once, and a slow wobble."""
-    t = np.arange(int(SR * (beats * BEAT + 0.6))) / SR
+def body(x):
+    """The wooden box: it lifts a few low notes and softens the top."""
+    f = np.fft.rfftfreq(len(x), 1 / SR)
+    lift = 1 + 1.3 * np.exp(-(((f - 105) / 28) ** 2)) + 0.9 * np.exp(-(((f - 205) / 45) ** 2)) + 0.4 * np.exp(-(((f - 420) / 90) ** 2))
+    return np.fft.irfft(np.fft.rfft(x, axis=0) * (lift / (1 + (f / 5200) ** 2) / (1 + (55 / np.maximum(f, 1)) ** 4))[:, None], len(x), axis=0)
+
+
+def bass(note, beats):
+    t = np.arange(int(SR * beats * BEAT)) / SR
     f = hz(note)
-    s = np.sin(2 * np.pi * f * t) * np.exp(-t * 1.9) + 0.22 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 5) + 0.07 * np.sin(2 * np.pi * f * 10.1 * t) * np.exp(-t * 26)
-    return s * (1 + 0.22 * np.sin(2 * np.pi * 5.1 * t)) * np.minimum(1, t / 0.002) * np.minimum(1, (t[-1] - t) / 0.2)
+    s = np.sin(2 * np.pi * f * t) + 0.35 * np.sin(4 * np.pi * f * t) * np.exp(-t * 5)
+    return s * np.exp(-t * 1.6) * np.minimum(1, t / 0.012) * np.minimum(1, (t[-1] - t) / 0.08)
 
 
-def hiss(seconds, shape, dull):
-    t = np.arange(int(SR * seconds)) / SR
+def shaker(gain):
+    t = np.arange(int(SR * 0.11)) / SR
     x = rng.standard_normal(len(t))
-    return (x - np.convolve(x, np.ones(dull) / dull, "same")) * shape(t)
+    x = x - np.convolve(x, np.ones(7) / 7, "same")
+    return x * np.sin(np.pi * np.minimum(1, t / 0.1)) ** 2 * gain
 
 
-ride = lambda: hiss(0.4, lambda t: np.exp(-t * 16), 5)
-brush = lambda: hiss(BEAT * 0.95, lambda t: np.sin(np.pi * np.minimum(1, t / (BEAT * 0.95))) ** 1.5, 14)
-tap = lambda: hiss(0.16, lambda t: np.exp(-t * 30), 26)
-
-# Two bars a chord line, in F: Gm7 C7 | Am7 D7 | Gm7 C7 | Fmaj7, then a turn through Bbmaj7 and Bdim.
-CHORDS = [(31, (58, 62, 65, 69)), (36, (58, 62, 64, 69)), (33, (55, 60, 64, 67)), (38, (54, 60, 64, 66)), (31, (58, 62, 65, 69)), (36, (58, 62, 64, 67)), (29, (57, 60, 64, 67)), (29, (57, 60, 62, 67)),
-          (34, (57, 62, 65, 69)), (35, (56, 62, 65, 68)), (36, (57, 60, 65, 69)), (38, (54, 60, 64, 69)), (31, (58, 62, 65, 69)), (36, (58, 62, 64, 69)), (29, (57, 60, 64, 67)), (36, (58, 62, 64, 67))]
-# (bar, beat, note, length). Two answers to the same question.
-TUNE = [(0, 0, 74, 1), (0, 1.5, 77, 0.5), (0, 2, 81, 1.5), (1, 0.5, 79, 0.5), (1, 1, 76, 2), (2, 0, 72, 1), (2, 1.5, 76, 0.5), (2, 2, 79, 1.5), (3, 0.5, 78, 0.5), (3, 1, 74, 2.5), (4, 0.5, 70, 0.5), (4, 1, 74, 0.5), (4, 1.5, 77, 0.5), (4, 2, 81, 1),
-        (5, 0, 82, 0.5), (5, 0.5, 81, 0.5), (5, 1, 79, 0.5), (5, 2.5, 76, 1), (6, 0, 77, 3), (8, 0, 81, 1), (8, 1.5, 82, 0.5), (8, 2, 86, 1.5), (9, 0.5, 84, 0.5), (9, 1, 80, 2), (10, 0, 84, 1), (10, 1.5, 81, 0.5), (10, 2, 77, 1), (11, 0.5, 78, 0.5), (11, 1, 81, 2),
-        (12, 0, 82, 1), (12, 1.5, 81, 0.5), (12, 2, 77, 1), (13, 0.5, 76, 0.5), (13, 1, 72, 1), (14, 0, 77, 3)]
+def foot():
+    t = np.arange(int(SR * 0.25)) / SR
+    return np.sin(2 * np.pi * (62 * t + 1.4 * (1 - np.exp(-t * 40)))) * np.exp(-t * 17)
 
 
-def late(beat):
-    return int(beat) + (SWING if beat % 1 else 0)
+# In G. Each chord: two bass strings for the thumb, then the three upper strings.
+G, C, EM, D, AM, GB = (43, 50, 55, 59, 67), (48, 43, 55, 60, 64), (40, 47, 55, 59, 64), (50, 45, 57, 62, 66), (45, 52, 57, 60, 64), (47, 50, 55, 62, 67)
+VERSE, LIFT = [G, GB, C, C, EM, D, C, D], [C, D, G, EM, AM, C, D, D]
+# (bar, beat, note): a small tune that leaves gaps.
+TUNE = [(0, 0, 74), (0, 1.5, 76), (0, 2, 79), (1, 1, 78), (1, 2, 74), (2, 0, 71), (2, 1.5, 74), (2, 2.5, 76), (3, 0, 74), (4, 0, 72), (4, 1, 76), (4, 2, 79), (4, 3, 76), (5, 0.5, 74), (5, 2, 72), (6, 0, 69), (6, 1, 71), (6, 2, 74), (7, 0, 74), (7, 2, 78)]
 
-
+guitar, second = np.zeros((N, 2)), np.zeros((N, 2))
 for bar in range(BARS):
-    at, (root, notes) = bar * 4, CHORDS[bar % 16]
-    ahead = CHORDS[(bar + 1) % 16][0]
-    last = bar >= BARS - 2
-    if last:
-        if bar == BARS - 2:
-            put(dry, at, bass(29, 6), 0, 0.5)
-            for k, n in enumerate((57, 60, 64, 67, 74)):
-                put(wet, at + k * 0.12, vibes(n, 6), 0.3, 0.13)
-        continue
-    # Walking bass: the root, two steps of the chord, then a half step below or above the next root.
-    third = notes[2] % 12 - root % 12
-    walk = (root, root + (third % 12), root + 7, ahead + (1 if bar % 3 else -1))
-    if bar < 2:
-        walk = (root, None, root + 7, None)
-    for k, n in enumerate(walk):
-        if n is not None:
-            put(dry, at + k, bass(n + 12 * (n < 28), 0.96 if bar >= 2 else 1.7), 0, 0.42 if k % 2 == 0 else 0.36)
-    # Brushes: a soft circle on every beat, a tap on two and four, and the ride cymbal's skip.
+    at, block = bar * 4, (bar // 8) % 3
+    chord = (LIFT if block == 1 else VERSE)[bar % 8]
+    low, low2, a, b, c = chord
+    # Thumb on every beat, fingers in between: the rocking pattern of folk guitar.
+    for k, n, g in ((0, low, 0.95), (1, low2, 0.62), (2, low, 0.78), (3, low2, 0.6)):
+        put(guitar, at + k, string(n, 2.6, 0.35), -0.25, g * 0.5)
+    for k, n, g in ((0, c, 0.7), (0.5, a, 0.45), (1.5, b, 0.6), (2, c, 0.5), (2.5, a, 0.42), (3.5, b, 0.55)):
+        put(guitar, at + k, string(n, 2.2, 0.55), -0.25, g * 0.34)
     if bar >= 2:
-        for k in range(4):
-            put(dry, at + k, brush(), 0.25, 0.028)
-            put(dry, at + k, ride(), -0.35, 0.03)
-            if k % 2:
-                put(dry, at + k + SWING, ride(), -0.35, 0.02)
-                put(dry, at + k, tap(), 0.1, 0.1)
-    # Chords, short and off the beat, never the same place twice in a row.
-    for k in ((0, 2.5), (1.5,), (0.5, 3), (1.5, 3.5))[bar % 4]:
-        for j, n in enumerate(notes):
-            put(wet, at + late(k), vibes(n, 0.9), 0.1 + j * 0.12, 0.05)
-    if 4 <= bar < 20 or bar >= 36:
-        for b, k, n, long in TUNE:
-            if b == (bar - 4) % 16:
-                put(wet, at + late(k), vibes(n, long), -0.15, 0.16)
+        put(dry, at, bass(low - 12 if low > 45 else low, 1.9), 0, 0.17)
+        put(dry, at + 2, bass(low - 12 if low > 45 else low, 1.7), 0, 0.12)
+        for k in range(8):
+            put(wet, at + k / 2, shaker(1), 0.35, 0.022 if k % 2 else 0.012)
+        put(dry, at, foot(), 0, 0.2)
+        put(dry, at + 2, foot(), 0, 0.13)
+    if block == 1 or bar >= BARS - 5:
+        for x, k, n in TUNE:
+            if x == bar % 8:
+                put(second, at + k, string(n, 2.4, 0.6, 0.9975), 0.4, 0.3)
+end = BARS * 4
+for k, n in enumerate((43, 50, 55, 59, 67, 71)):
+    put(guitar, end + k * 0.07, string(n, 4.4, 0.45, 0.998), -0.1, 0.42)
+put(dry, end, bass(43, 4), 0, 0.17)
 
-t = np.arange(int(SR * 0.9)) / SR
+wet += body(guitar) + body(second)
+t = np.arange(int(SR * 1.3)) / SR
 size, mix = 1 << int(np.ceil(np.log2(N + len(t)))), dry.copy()
-for c in range(2):
-    echo = np.convolve(rng.standard_normal(len(t)) * np.exp(-t * 7), np.ones(5) / 5, "same")
-    room = np.fft.irfft(np.fft.rfft(wet[:, c] + 0.12 * dry[:, c], size) * np.fft.rfft(echo / np.sqrt((echo**2).sum()), size), size)[:N]
-    mix[:, c] += wet[:, c] + 0.25 * room
-mix = np.tanh(mix / np.percentile(np.abs(mix), 99.8) * 0.8)
+for ch in range(2):
+    echo = np.convolve(rng.standard_normal(len(t)) * np.exp(-t * 5), np.ones(8) / 8, "same")
+    room = np.fft.irfft(np.fft.rfft(wet[:, ch], size) * np.fft.rfft(echo / np.sqrt((echo**2).sum()), size), size)[:N]
+    mix[:, ch] += wet[:, ch] + 0.2 * room
+mix = np.tanh(mix / np.percentile(np.abs(mix), 99.8) * 0.7)
 out = Path(__file__).parent / "assets"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", "loudnorm=I=-18:TP=-1.5", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", str(out / "music.m4a")], input=mix.astype("<f4").tobytes(), check=True)
-print(f"{N / SR:.1f} seconds")
+out.mkdir(exist_ok=True)
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", "loudnorm=I=-20:TP=-2", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", str(out / "music.m4a")], input=mix.astype("<f4").tobytes(), check=True)
+print(f"{LENGTH:.1f} seconds, {BARS} bars")

@@ -1,0 +1,1597 @@
+# d-001 | UK
+o Afternoon, this is for [c Mr Adeyemi], [p twenty two Cobbler's Row], [d today].
+b The outside light had water in it and was tripping the whole board.
+w I took the old one down
+w and put up [q a] new [m bulkhead light],
+$ that was [a twenty six ninety nine],
+w then ran [q eight] metres of [m armoured cable] at [e two forty] a metre.
+$ [q Two] [m cable glands], [e one fifteen] each.
+$ Three hours, so [h three], at [r forty eight pounds] an hour,
+$ and VAT on top at [x twenty percent].
+
+# d-002 | AU
+o G'day, just finished at [c Priya Raman's] place, [p nine Wattlebird Crescent].
+b Hot water unit was leaking out of the relief valve,
+w so I swapped the [m pressure relief valve]
+$ which was [a eighty four dollars],
+w and I put in [q two] [m flexi hoses] at [e nineteen fifty] each.
+w Used a bit of [m thread tape] as well, no charge.
+$ It's a [f two hundred and ten] fixed for the labour
+$ plus [g sixty five] for the [k call-out].
+$ GST is [x ten percent] on the lot.
+
+# d-003 | US
+o Okay so this is the invoice for [c Dale Kowalczyk], [p four eighteen Persimmon Street].
+w Replaced the [m capacitor] on the outdoor unit, [a thirty eight dollars],
+w and the [m contactor] too, [a forty two seventy five].
+b The filter was completely clogged, like a felt blanket.
+w Put in [q two] [m pleated filters],
+$ those run [e eleven ninety nine] apiece.
+$ I was there from [h one thirty] to [h three]
+$ at [r ninety five] an hour,
+$ and there's a [g seventy nine dollar] [k diagnostic fee].
+$ Sales tax is [x seven percent].
+
+# d-004 | IE
+o How are you, this is the bill for [c the Sorrel Tree Café], we were there on [d Monday].
+b The dishwasher wasn't draining at all.
+w I took out the pump and cleaned a load of glass from it
+w and fitted [q a] new [m drain hose].
+$ The hose was [a seventeen euro forty]
+$ and there was [q a] [m filter basket] at [a thirty three].
+$ Labour was [h an hour and a half] at [r sixty] an hour.
+$ [k Parking] was [g six euro], I'm putting that on.
+$ VAT is [x thirteen and a half percent].
+
+# d-005 | UK
+o Fence job for [c Imogen Tranter], [p the Old Forge, Pound Lane].
+b Three panels came down in the wind and two posts had rotted off at the ground.
+w We put in [q two] [m concrete posts], [e twenty two pounds] each,
+w and [q three] [m feather edge panels] at [e thirty four fifty].
+$ [m Postcrete], [q six] bags, that was [a forty one pounds] for the lot.
+$ The labour's a set price, [f three hundred and twenty],
+$ and it's [g thirty five] to [k take the old panels away].
+$ I'm not registered so [x no VAT].
+
+# d-006 | AU
+o This one's [c Kev Mulholland], pool pump, out at [p sixty one Lorikeet Drive].
+b Pump had seized, bearings were gone.
+w Pulled it out and dropped in [q a] new [m variable speed pump],
+$ that's [a six hundred and eighty nine].
+$ [q Two] [m barrel unions], [e fourteen eighty] each,
+$ [q one] can of [m pipe cement], [a twelve].
+w Primed it and ran it for twenty minutes
+o and it's humming along beautifully.
+$ I did [h two and a quarter hours] at [r eighty five],
+$ plus [g forty dollars] [k travel] since it's out past the highway.
+
+# d-007 | US
+o Hi, billing for [c Magnolia Dental Arts], [p suite two ten in the Harwick Building].
+w We swapped out [q fourteen] [m LED tubes] in the hallway and the two back rooms.
+$ Tubes are [e eight twenty five] each.
+b One of the ballasts was scorched
+w so I replaced that [m ballast], [a thirty one dollars].
+$ [h Two hours] at [r one ten] an hour.
+$ [k Lamp disposal] is [g twenty two dollars] flat.
+$ And they pay tax, [x eight and a quarter percent].
+
+# d-008 | UK
+o Right, carpet for [c Mrs Oyelaran], [p flat three, Kestrel Court], done [d yesterday].
+w Laid [q eighteen] square metres of [m twist pile carpet] at [e sixteen ninety nine] a metre
+w and the same of [m underlay], that's [e four twenty] a metre.
+w Put down [q three] [m door bars],
+$ seven fifty each, so [a twenty two fifty] for the three.
+$ Fitting's a flat [f one hundred and forty].
+$ [k Uplift and disposal] of the old stuff, [g forty].
+$ VAT at [x twenty percent] goes on everything.
+
+# d-009 | IE
+o This is [c Fergal Comerford's] tractor, at [p Knockbeg Farm].
+b She was losing hydraulic fluid from the back end,
+b seal was perished.
+w I put in [q a] new [m shaft seal], [a twenty eight euro],
+w topped her up with [q ten] litres of [m hydraulic oil]
+$ and the oil is [e five ten] a litre.
+w Changed [q two] [m hose ends] while I was in there, [e nine fifty] each.
+$ [h Four hours], [r fifty five] an hour,
+$ and [g thirty] for the [k mileage].
+$ VAT's at [x twenty three percent].
+
+# d-010 | US
+o This is for [c Tomasina Bell], the garage door over at [p seventy Quarry Hill Road].
+b One of the springs had snapped clean through.
+w I replaced both, so [q two] [m torsion springs] at [e fifty nine] each,
+w put [q ten] new [m nylon rollers] in
+$ and the rollers were [a forty five] for the set.
+w Greased the track and rebalanced it.
+$ Labor is a flat [f one sixty five].
+$ There's an [k after hours charge] of [g fifty dollars] because it was eight at night.
+$ [x No tax] on this one.
+
+# d-011 | UK
+o Boiler repair, [c Mr and Mrs Szymanski], [p eleven Drovers Way].
+b It was locking out with an ignition fault
+b and the condensate trap was full of sludge.
+w Fitted [q an] [m electrode], [a twenty three pounds sixty],
+w new [m electrode gasket] at [a three eighty],
+w and I cleaned the trap out.
+$ [q One] bottle of [m inhibitor], [a nineteen ninety nine].
+$ I've done [h an hour and three quarters]
+$ and my rate is [r fifty six pounds] an hour.
+$ [k Congestion charge] was [g fifteen pounds].
+$ VAT [x twenty percent].
+
+# d-012 | AU
+o Hi love, cleaning invoice for [c the Banksia Street Surgery], from [d Saturday].
+w Did a full strip and seal of the waiting room floor.
+w Used [q two] drums of [m floor sealer], [e seventy two] each,
+w and [q one] of [m stripper] at [a forty eight fifty].
+b There's a burn mark by the reception desk that won't shift.
+$ There were two of us, [h five hours] all up between us,
+$ at [r forty two dollars] an hour,
+$ and a [k weekend loading] of [g ninety dollars].
+$ GST [x ten percent] please.
+
+# d-013 | US
+o So [c Curtis Vandermeer], roof repair, [p two oh six Juniper Terrace].
+b He had a leak right around the chimney, flashing was all rusted out.
+w We tore that off and put [q twelve] feet of [m step flashing] in
+$ at [e three seventy five] a foot.
+w Replaced [q two] bundles of [m architectural shingles], [e forty one dollars] a bundle,
+w sealed it up with [q three] tubes of [m roofing cement],
+$ the tubes were [a twenty one] all together.
+$ It's a fixed price for labor, [f four hundred and seventy five],
+$ and [g sixty] for the [k dump fee].
+
+# d-014 | UK
+o Hiya, it's the locks for [c Beaumont and Fry Solicitors], [p first floor, Tannery House].
+w Changed [q four] [m euro cylinders], all keyed alike,
+$ [e twenty nine ninety] each.
+w Fitted [q a] [m door closer] on the back stairs, [a sixty two pounds].
+$ They wanted [q eight] [m spare keys], four pounds each, so [a thirty two] for them.
+b The strike plate on the front door's bent.
+$ [h Two hours forty], call it that, at [r fifty two] an hour.
+$ [k Parking] [g eight pounds fifty],
+$ VAT at [x twenty].
+
+# d-015 | AU
+o Sparky here, for [c Nguyen's Bakehouse], [p shop five, Currawong Arcade].
+b The oven circuit kept dropping out, breaker was cooked.
+w New [m forty amp breaker], [a fifty six],
+w new [m safety switch], [a eighty nine ninety five],
+w and I pulled [q fifteen] metres of [m six mil cable] through the ceiling.
+$ The cable's [e seven dollars twenty] a metre.
+$ I started at [h four in the morning] and got away at [h seven],
+$ [r one hundred and five] an hour,
+$ plus an [k early start fee], [g seventy five].
+$ GST's [x ten percent].
+
+# d-016 | IE
+o Now, tiling for [c Noreen Devaney], [p forty one Saint Brigid's Terrace], [d Thursday and Friday].
+w We took up the old lino
+w and laid [q nine] square metres of [m porcelain tile], twenty six euro a metre she picked them at,
+$ sorry, that's [e twenty six] a metre.
+$ [m Tile adhesive], [q four] bags, [e eighteen seventy five] a bag.
+$ [m Grout], [q one] bag, [a eleven].
+b The floor by the bath was a good inch out of level.
+$ The job was priced at [f four hundred and fifty] for labour.
+$ [k Skip hire], [g one hundred and ten].
+$ VAT [x thirteen and a half percent].
+
+# d-017 | US
+o Bill for [c the Fernandez Family Trust], rental unit at [p thirteen thirty Alder Court, unit C].
+w Snaked the main line,
+b it was packed with roots about forty feet out.
+w Installed [q a] new [m cleanout cap], [a nine dollars],
+w replaced the [m wax ring] under the toilet, [a six forty nine],
+w and put in [q two] [m closet bolts], [e two ten] each.
+$ [k Camera inspection] is [g one twenty five].
+$ [h Three and a half hours] of labor at [r eighty eight].
+t They need to get a real root treatment done [u this fall].
+
+# d-018 | UK
+o This is the tree work for [c Colonel Pettifer] at [p Wychwood Lodge].
+b The big ash has dieback all through the crown,
+b and there was a limb hanging over the drive.
+w We took the limb off
+w and reduced the crown by about a third.
+$ It's a price for the job, [f six hundred and fifty].
+$ [k Stump grinding] was extra, [g eighty pounds],
+$ and [q three] [m tree stakes] at [e four seventy five] with [q three] [m ties] at [e one ten].
+$ VAT's [x twenty percent].
+t Council need telling about the ash [u before March].
+
+# d-019 | AU
+o Air con, [c Helen Papadakis], [p unit twelve, Marina Towers].
+b Head unit was dripping down the wall
+b and the drain line was full of slime.
+w Flushed the drain,
+w put [q a] new [m condensate pump] on it, [a one hundred and thirty five].
+w Topped up the gas, [q half a] kilo of [m refrigerant],
+$ sixty dollars that came to, so [a sixty].
+$ [q Four] [m cable ducts], [e eight ninety] each.
+$ It's [r ninety] an hour and it was [h two hours].
+$ [k Strata parking permit], [g twelve].
+$ And [x ten percent] GST.
+
+# d-020 | US
+o Alright, painting, [c Mrs Abernathy], [p the blue house on Sycamore Bend].
+w Primed and painted the front porch, two coats.
+$ [q Three] gallons of [m exterior satin] at [e fifty four] a gallon,
+$ [q one] gallon of [m primer], [a twenty nine ninety nine],
+$ and about eight dollars of tape I'm not charging.
+b Two of the porch boards are soft with rot.
+w I patched one with [m wood filler], [a fourteen].
+$ Labor's [f five eighty] flat.
+$ [k Pressure washing] beforehand was [g one hundred].
+$ Tax is [x six and a half percent], materials only.
+
+# d-021 | UK
+o Appliance repair for [c Gwen Probert], [p Tŷ Isaf, Chapel Road], [d this afternoon].
+b Washing machine was making a hell of a racket on the spin.
+w New [m drum bearings], [a thirty four twenty],
+w new [m bearing seal], [a eleven],
+w and [q a pair] of [m carbon brushes], [a eight ninety nine] the pair.
+$ Labour fixed at [f seventy five].
+$ [g Twenty] for the [k call-out].
+$ [x No VAT].
+t [n She] wants to get that hose checked by [u the end of the month], it's looking tired.
+
+# d-022 | IE
+o Glazing, for [c Scoil Naomh Eoin], done [d Wednesday].
+b Two panes put in by a football, no surprise there.
+w Took out the broken glass
+w and fitted [q two] [m toughened panes], [e eighty six euro] each.
+$ [m Putty], [q a] tub, [a seven fifty].
+$ [q Twenty] [m glazing beads], that was [a fifteen euro] for the lot.
+$ [h Three hours] at [r forty five euro] an hour,
+$ [k delivery on the glass] was [g twenty five],
+$ and VAT, [x thirteen and a half].
+
+# d-023 | US
+o Hey, computer work for [c Lakeshore Title Company], [p Pine Street office], [d yesterday].
+b Their backup drive had been failing for weeks, nobody noticed.
+w Installed [q two] [m four terabyte drives], [e one oh nine] each,
+w and swapped the [m network switch], that's [a sixty four ninety nine].
+w Ran [q three] new [m patch cables], [e five] apiece.
+w Restored everything from the cloud copy.
+$ That took [h five hours] at [r one twenty five].
+$ [k Rush fee], [g seventy five dollars].
+$ Tax [x eight percent].
+
+# d-024 | AU
+o Fencing, out at [p Burrawong Station], for [c the Tranby brothers].
+w Restrung about two hundred metres on the creek paddock.
+$ [q Two] rolls of [m barbed wire], [e one hundred and twelve] a roll,
+$ [q twenty five] [m star pickets] at [e nine eighty],
+$ [q a] box of [m wire clips], [a eighteen].
+b The strainer post on the corner's rotten right through.
+$ [h Eleven hours] over the two days, [r fifty five] an hour.
+$ [k Fuel] was [g eighty],
+$ GST at [x ten].
+t Strainer post needs doing [u before the wet].
+
+# d-025 | UK
+o Morning, chimney for [c Mr Lindqvist], [p seven Harbour Steps].
+w Swept the flue
+b and found a jackdaw nest the size of a dustbin.
+w Got that out in three sacks,
+w fitted [q a] [m bird guard], [a thirty eight pounds],
+w replaced [q five] [m fire bricks], [e six forty] each,
+w and re-did the door with [q two] metres of [m fire rope] at [e three twenty] a metre.
+$ The sweep's a flat [f sixty five],
+$ [g fifteen] for the [k nest removal],
+$ and [x no VAT] from me.
+
+# d-026 | US
+o Boat work for [c Skip Hollenbeck], at [p Cutler Marina, slip thirty one].
+b Bilge pump was dead and the float switch was corroded.
+w Put in [q a] new [m bilge pump], [a eighty seven fifty],
+w and [q a] [m float switch], [a twenty four].
+w Used [q six] [m heat shrink connectors], [e a dollar twenty] each.
+$ [h Two hours] at [r one fifteen] an hour.
+$ [k Marina access fee], [g twenty bucks],
+$ and [x six percent] sales tax.
+t [n He] needs to get the zincs changed at [u haul out].
+
+# d-027 | UK
+o Upholstery for [c the Pheasant Plucker], pub over in [p Lower Swindlestock].
+w Recovered six bench seats in the snug.
+$ [q Nine] metres of [m vinyl], [e twenty one ninety] a metre,
+$ [q six] [m foam pads] for [a eighty four pounds] the lot,
+$ [m staples and thread], [a six].
+b One of the frames had woodworm in the back leg.
+w Treated it.
+$ I quoted a price for making up, [f three hundred and ninety],
+$ [k collection and delivery] [g thirty],
+$ VAT [x twenty percent].
+
+# d-028 | IE
+o Septic tank, [c Mossie Hanrahan], [p Curraghmore Cross].
+b The tank was brim full and backing up into the yard,
+b and the outlet tee was cracked.
+w We emptied it
+w and put in [q a] new [m outlet tee], [a twenty two euro],
+w and [q three] metres of [m four inch pipe] at [e six eighty] a metre.
+$ The empty is [f one eighty], that's the price.
+$ [k Disposal at the plant], [g ninety five euro].
+$ [k Second load] was another [g sixty].
+$ VAT [x thirteen and a half percent].
+
+# d-029 | AU
+o Garden invoice, [c Body Corporate for Jacaranda Mews], [d Friday].
+w Mowed and edged all the common areas,
+w cut back the lilly pilly hedge
+w and put down [q twelve] bags of [m sugarcane mulch], [e thirteen ninety].
+w Replaced [q seven] [m sprinkler heads], [a forty nine dollars] all up.
+b Someone's driven over the solenoid box and cracked the lid.
+$ [h Six hours] at [r fifty], two blokes, that's the total.
+$ [k Green waste], [g forty five].
+$ [x No GST], I'm under the threshold.
+
+# d-030 | US
+o This is the [c Reverend Whitlock] job, organ blower motor at [p Saint Alban's].
+b Motor bearings were dry and squealing.
+w I replaced [q both] [m bearings], [e thirteen forty] each,
+w new [m drive belt], [a seventeen eighty],
+w and [q a quart] of [m machine oil], [a nine ninety nine].
+$ Took [h two hours fifteen] at [r seventy]
+$ and the [k trip charge] is [g thirty five].
+$ They're tax exempt, so [x no tax].
+t [n The sexton] should oil it [u every six months].
+
+# d-031 | UK
+o Kitchen fit, second visit, [c Farida Osei], [p eighty Marlpit Avenue].
+w Hung the last of the doors
+w and fitted the worktop.
+$ [q Three] metres of [m oak worktop], [e ninety five] a metre,
+$ [q sixteen] [m soft close hinges] at [e two ninety nine] each,
+$ [q eight] [m handles], [a fifty six pounds] for the eight,
+$ and [m worktop oil], [a fourteen pounds fifty].
+b The wall behind the hob's bowed, there's a ten mil gap.
+$ Labour for the day is [f two hundred and twenty].
+$ [k Delivery], [g twenty five], and that's plus [x twenty percent] VAT.
+
+# d-032 | US
+o Pest control at [c Bao's Noodle Bar], [d last night] after they closed.
+b Roach activity behind the fryer and under the prep sink.
+w Treated both of those
+w and set [q twenty] [m glue boards] at [e a dollar ten],
+w placed [q six] [m bait stations], [e nine seventy five] each.
+w Sealed the pipe gap with [q two] cans of [m foam], [a thirteen] for the pair.
+$ Service is [f one ninety] flat.
+$ [k Night service], add [g forty five].
+$ Tax is [x nine percent].
+t [n The kitchen manager] needs to fix that floor drain by [u the first].
+
+# d-033 | UK
+o Shop front sign for [c Threadneedle Alterations], [p sixteen a Station Parade].
+w Took the old fascia down,
+w put up [q one] [m aluminium sign tray], [a two hundred and forty five],
+w and [q four] [m trough lights] over it, [e thirty eight] each.
+$ [m Fixings], call them [a twelve pounds].
+b Brickwork behind is crumbling on the left side.
+$ Two men, [h three hours] each, that's [h six hours],
+$ [r thirty five] an hour.
+$ [k Tower hire] [g seventy].
+$ VAT, [x twenty percent].
+
+# d-034 | AU
+o Farrier here, [c Siobhan McAuliffe's] three horses, [p Ironbark Lane].
+w Shod two of them all round,
+w trimmed the pony.
+$ [q Eight] [m steel shoes], [e eleven] a shoe,
+$ [q a set] of [m leather pads], [a twenty four fifty].
+b The grey mare's got seedy toe in the near fore.
+w Dug that out and packed it.
+$ I charge a flat rate for the lot, [f two eighty],
+$ [k travel], [g thirty five],
+$ GST included, that's the [x ten percent].
+
+# d-035 | IE
+o This is the alarm in [c Kiely's Pharmacy], [p Lower Bridge Street], finished [d this evening].
+b Two of the sensors were dead and the panel battery was swollen.
+w Swapped [q two] [m motion sensors], [e thirty four fifty] each,
+w fitted [q a] [m panel battery], [a twenty six],
+w and [q a] new [m outdoor siren] at [a eighty nine euro].
+w Tested every zone.
+$ [h An hour and forty minutes] at [r sixty five] an hour,
+$ and the [k evening call-out] is [g fifty].
+$ VAT's [x twenty three percent].
+
+# d-036 | UK
+o Right, job for Mrs Fernley, no, sorry, [c Mrs Ferncastle], [p nineteen Plover Road].
+b Her shower was running stone cold,
+b the thermostatic bit had gone.
+w Fitted [q a] new [m shower cartridge],
+$ that was forty two pounds. Hang on, I've the receipt here, [a forty six pounds].
+$ I was there two hours.
+$ No, make that [h two and a half], I had to go back for the big spanner.
+$ [r Forty four] an hour.
+o It wasn't Tuesday, by the way, it was [d Wednesday] I did it.
+
+# d-037 | AU
+o Yeah so [c Brett Zelinski], fourteen, no, forty, it's [p forty Mangrove Parade].
+w Replaced the [m float valve] in the toilet,
+w and put in two, no, [q three] [m tap washers] around the house.
+$ The valve was [a thirty one dollars].
+$ And eighty for the call-out.
+$ Actually scratch the call-out, I was in the street anyway.
+$ [h One hour], [r seventy five].
+t [n I]'ve got to go back Monday, no, he works Mondays, so not then.
+t Make it [u next Thursday].
+
+# d-038 | US
+o Okay invoice for [c Lorraine Pettibone], [p five fifty Cottonwood Lane], [d this morning].
+b Her disposal was jammed
+b and leaking from the bottom seam.
+w Put in [q a] new [m half horse disposal],
+$ one nineteen, no wait, that's the other model, [a one thirty nine].
+w New [m discharge tube], [a eight fifty].
+$ I told her ninety five for labor
+$ but the flange fought me so we agreed on [f one twenty].
+o And I think I said her name was Lorna at the start of this, if I did, it's Lorraine.
+
+
+# d-039 | UK
+o This is [c Hassan Qureshi's] patio, [p three Gorse Rise].
+w Lifted eight slabs, well, nine with the broken one,
+w and relaid them all on a fresh bed.
+$ Four bags of sand and ten of cement, no, other way about,
+$ [q ten] of [m sharp sand] at [e three pounds]
+$ and [q four] of [m cement], [e six twenty] a bag.
+b There's a drain cover sat too low by the back step.
+$ Call it nine hours. No, I had lunch, so [h eight hours],
+$ at [r thirty eight pounds].
+
+# d-040 | IE
+o Job at [c Deirdre Mac Giolla's], [p Shandon Heights], number six.
+w Changed the [m immersion element],
+$ that's [a thirty five euro].
+w Fitted [q a] [m timer switch] with it.
+$ The timer was twenty two euro.
+$ Labour, an hour and a half at fifty.
+o Now, wait till I check the docket.
+$ The timer was [a twenty seven], not twenty two.
+$ And the rate's gone up since January, it's [r fifty five] now.
+$ The [h hour and a half] stands.
+$ VAT at [x thirteen and a half].
+b The old tank jacket's in ribbons too.
+
+# d-041 | US
+o This is for the Hendersons, sorry, the [c Hendricksons], over on [p Bluebell Trace].
+w Replaced [q two] sections of [m vinyl gutter] out front,
+$ [e sixteen dollars] a section,
+w and [q five] [m hidden hangers].
+$ Hangers were two fifty each. Two twenty five? No, it was two fifty, so [e two fifty].
+b The fascia behind it is pretty chewed up.
+$ I'd said three hours but I didn't start till late, so it's [h two hours fifteen].
+$ [r Sixty five] an hour.
+$ [k Haul away] is ten, no, [g fifteen dollars].
+
+# d-042 | UK
+o Morning, [c Cedric Fairweather], [p the Old Signal Box].
+b The back gate had dropped and wouldn't latch.
+w New hinges on it, [q three] [m tee hinges],
+$ [e eight forty] each,
+w and I put a new [m gate latch] on, [a eleven pounds].
+$ I'll do that for sixty all in for labour.
+$ Actually no, go by the hour, [h one hour twenty] at [r forty].
+o I did it on [d Saturday], did I say Friday, I don't think I said a day.
+t And [n my lad]'s going to paint it on Sunday,
+t no, scrap Sunday, [u the Sunday after].
+
+# d-043 | AU
+o Righto, [c Gavin Prentice], solar job, [p eleven Spinifex Court].
+b One string was down, water in the isolator on the roof.
+w Swapped [q two] [m DC isolators],
+$ they're sixty four each. No, sorry, sixty four's the both of them, [a sixty four] the pair.
+w And new [m MC four connectors], [q six],
+$ [e three eighty] each.
+$ I was up there from seven, not seven, [h half past seven], till [h eleven].
+$ [r Ninety five] an hour.
+$ GST [x ten percent].
+$ Oh, and forget the ladder hire, I ended up using my own.
+
+# d-044 | US
+o Hey so for [c Yolanda Brisbois], I cleaned the carpets [d yesterday], [p twenty one Hawthorne Loop].
+w Did the living room and the stairs
+w and two bedrooms, no wait, three bedrooms, the little one counts.
+b There's a pet stain in the hall that came back up as it dried.
+$ That's [f one eighty five]. She gets the ten off so,
+$ no, the ten off was for the other lady.
+$ One eighty five it is.
+$ [q One] bottle of [m enzyme cleaner], [a sixteen dollars].
+t [n I]'m gonna swing by [u Friday] and hit that stain again.
+
+# d-045 | UK
+o [c Mrs Achterberg], [p flat nine, Quayside Mill].
+b The extractor fan in the bathroom was dead.
+w Fitted [q a] new [m inline fan],
+$ forty nine pounds, no VAT on that, no, hold on, there is VAT, I'm registered now,
+$ so it's [a forty nine pounds] and [x twenty percent] on everything.
+w Ran [q two] metres of [m ducting], [e four thirty] a metre.
+$ [h An hour], [r forty six pounds].
+$ And [g twelve pounds] [k parking].
+$ It said ten on the meter but I overran and had to top it up, so twelve.
+
+# d-046 | IE
+o Hello, [c Pádraig Loughnane], shed roof, up at [p Gortnacalla].
+b Two of the sheets had lifted in the storm.
+w I put on two new sheets.
+o No, listen, that's wrong,
+w it was one new one and I refixed the other. So [q one] [m corrugated sheet],
+$ [a thirty eight euro].
+$ [m Roofing screws], [q forty], [a nine euro] the lot.
+o This was Tuesday last. No, the funeral was Tuesday, so
+o it was [d Monday].
+$ [h Two hours], [r fifty].
+
+# d-047 | US
+o Elevator callback, [c Greystone Lofts], [p car two].
+b Doors were reopening every time, bad light curtain.
+w Installed [q a] new [m light curtain],
+$ two eighty five.
+w Adjusted the door operator as well.
+$ Labor was three hours at one thirty five.
+o Let me redo that, I'm reading off the wrong ticket.
+$ The light curtain is [a three ten],
+$ labor's [h two hours]
+$ and the rate is [r one forty five], that's the new contract.
+$ [k Fuel surcharge] [g eighteen fifty].
+o Everything else on there's correct.
+
+# d-048 | AU
+o This is for Jen at the kindy, [c Little Quokkas Kindergarten], [p Hakea Street].
+b The sandpit shade sail had torn at the corner.
+w Took it down and stitched it
+w and put on two, no it was [q three] new [m corner rings]
+$ at [e six dollars fifty].
+$ [q One] [m turnbuckle], [a nineteen].
+$ I'll charge two hours,
+$ although Dan was there as well for one, so [h three hours] altogether.
+$ [r Fifty eight] an hour.
+$ Don't put travel on. Jen's been good to us.
+
+# d-049 | UK
+o Right so [c Nigel Crabtree], [p Bramble End, Tupp Lane].
+w Unblocked the kitchen drain,
+b it was solid fat all the way to the manhole.
+$ Said to him seventy five fixed.
+w Then I had to jet it as well,
+$ so we said a hundred. Then he moaned, so it's [f ninety], final answer.
+w Put [q a] new [m gully grid] on, [a four pounds sixty].
+t [n He] needs to stop pouring the roasting tin down there, basically,
+t and get it checked in six months. No, in [u a year].
+
+# d-050 | US
+o Voice memo for the [c Oduya] job, [p one oh one Beechnut Circle].
+b Water softener was stuck in regen,
+b and the resin tank had a hairline crack.
+w Replaced the [m control valve],
+$ two hundred and five, and [q three] bags of [m salt pellets], [e seven eighty] a bag.
+$ [h Four hours] at [r eighty],
+$ tax seven percent.
+o Okay, a couple of fixes.
+$ Valve was [a two fifteen], I forgot the seal kit's in there.
+$ And tax over in that county is [x seven and a half], not seven.
+o Work was done [d the eleventh].
+
+# d-051 | IE
+o So that's [c Bríd Scannell], hairdressing chairs, in the salon on [p Pearse Street].
+b Two of the chairs were sinking under people.
+w I changed the struts, so [q two] new [m gas struts],
+$ [e twenty nine euro] each.
+w And I tightened up the footrests.
+$ It took an hour, no, it took [h forty five minutes],
+$ but I've a minimum charge, so it's [f sixty euro] for the labour, not by the hour.
+$ VAT [x twenty three percent].
+o And it was [d Tuesday], not today, I'm only getting round to this now.
+
+# d-052 | UK
+o [c Dr Vasquez Lomax], [p forty four Observatory Road], piano tuning and a bit of repair.
+b The damper pedal was squeaking
+b and a couple of the hammers were sticking in the damp.
+w Tuned it, eased the hammers,
+w replaced [q four] [m bridle straps] at one pound each,
+$ well, not one pound, [e one fifty].
+$ Tuning's [f seventy], it was sixty five before Christmas but it's seventy now.
+$ [k Mileage], [g nine pounds].
+t [n I]'ll be back in April, sorry, [u May], I'm away in April.
+
+# d-053 | AU
+o For [c Doreen Whitcombe], [p unit three, Bottlebrush Gardens], this is the home care visit [d this morning].
+w Helped her shower and dress,
+w did her breakfast and her tablets.
+b She's got a red patch on her left heel. Right heel, sorry, the right one.
+w Put [q a] [m foam dressing] on it.
+$ I was there from [h eight] until half nine.
+$ No, the bus was late, I left at [h quarter to ten].
+$ [r Thirty nine dollars] an hour.
+t [n The nurse] needs to look at that heel [u tomorrow].
+
+# d-054 | US
+o So this is [c Big Dipper Laundromat], [p Route Nine].
+b Three washers down, no, two were down, the third one was just unplugged, ha.
+w Replaced [q two] [m drain pumps],
+$ [e fifty one dollars] each,
+w and [q one] [m door boot], thirty six. Is that right? Yeah, [a thirty six].
+$ I put down four hours.
+$ Take off the half hour I was on the phone, so [h three and a half],
+$ [r seventy eight] an hour.
+$ [k Trip charge], [g forty].
+$ No, no discount this time, leave it all as is.
+
+# d-055 | UK
+o Window cleaning for [c Saint Columba's Hall], [d first thing today].
+w Did all the outsides and the porch,
+w and the insides too, first floor only, no, ground floor only, the upstairs was locked.
+b One of the sashes is painted shut
+b and the glass in the vestry's cracked.
+$ Usually ninety, but it's extra for the insides so [f one hundred and fifteen].
+$ I said I'd add parking, but the warden let me off,
+$ so nothing for that.
+$ [x No VAT].
+t [n The warden]'s going to get the glass seen to [u before the wedding].
+
+# d-056 | AU
+o Mate, tyre and brake job, [c Shazza Dempster's] ute.
+w Replaced front pads. Rear pads. Hang on. [q One set] of [m rear pads],
+o fronts were fine.
+$ Pads were [a seventy two dollars].
+w And [q two] [m all terrain tyres], two hundred and ten each,
+$ no, she got the cheaper ones, [e one eighty five] each.
+$ Labour's [h an hour and a half] at [r one hundred].
+$ [k Tyre disposal], [g ten dollars].
+b The spare's bald as well, by the way.
+
+# d-057 | US
+o Tree guys here, for [c Walt Eberhardt], [p two seventy Possum Creek Road].
+b Had a dead pine leaning on his power line, real sketchy.
+w We dropped it in sections
+w and chipped everything.
+$ The quote was eleven hundred.
+b Then we found the second one was rotten at the base too,
+w so we took that down as well.
+$ New number is [f fifteen fifty]. He agreed to it, it's in writing.
+$ [k Bucket truck], [g two hundred]. That was in the original, no, it wasn't, keep it separate.
+o All of this was [d Thursday], not Friday like the work order says.
+
+# d-058 | UK
+o Cleaning, end of tenancy, for Mr Rowe, R O W E,
+o no, it's his letting agent paying, so put it to [c Castlegate Lettings]. The flat's [p twelve b Mortimer Street].
+w Deep cleaned the kitchen and the bathroom,
+w shampooed the lounge carpet.
+b The oven door glass is shattered
+b and there's mould behind the bed.
+$ Five hours. I did five, Agnes did two, so [h seven hours],
+$ at [r eighteen fifty] an hour.
+$ [q One] [m oven cleaner], [a five pounds forty nine].
+$ [k Key collection], not ten, [g five pounds].
+
+# d-059 | IE
+o Lads, this is for [c Ardrahan Community Centre], [d last Friday].
+w We sanded the hall floor
+w and put on three coats of varnish. No, two coats. The last one's still to go on.
+$ [q Two] tins of [m floor varnish], [e fifty eight euro] a tin,
+$ [q ten] [m sanding belts], [e three twenty] each.
+$ [k Sander hire], sixty five for the day. No, we had it for the weekend, [g ninety].
+$ [h Nine hours], [r forty eight].
+t [n Eoin] will do the last coat on Wednesday,
+t no, Wednesday we start in the school. Say [u Thursday].
+
+# d-060 | AU
+o Invoice for [c Teodoro Vitale], concrete path, twenty five, no, [p thirty five Kurrajong Street].
+w Broke out the old path
+w and poured the new one, six metres of it.
+$ [q Two] cube of [m concrete], [e two hundred and sixty] a cube.
+$ [q One] sheet of [m reo mesh], [a fifty eight].
+b The downpipe's discharging right onto it, that'll undermine it.
+$ Labour, I had it at eight hundred.
+$ With the extra digging make it [f nine fifty].
+$ [k Tip fees] were one twenty, no, [g one oh five].
+$ GST [x ten percent].
+
+# d-061 | US
+o Alright, home inspection, [c the Applewhites], [p eighteen Tidewater Lane].
+b The attic insulation is patchy over the garage
+b and the GFCI in the guest bath doesn't trip. Correction, it's the master bath.
+b Water heater's from ninety eight, and the relief line is capped, which is a safety issue.
+o Roof looks good.
+$ Inspection fee is four twenty five.
+$ They added the [k radon test], that's another [g one fifty].
+$ And it's over three thousand square feet so the base is [f four seventy five], not four twenty five.
+t [n The seller] needs to uncap that line [u before closing].
+
+# d-062 | UK
+o Hi, it's about the dog grooming van, [c Pawfection], in the yard at [p Unit Two, Brickfield Estate].
+b The inverter was cutting out.
+w Replaced [q one] [m leisure battery],
+$ one hundred and nine pounds. I tell you what, I got trade on that, so [a ninety five].
+w And made up new [m battery leads], [q two], [e seven pounds] each.
+$ It was [h an hour and ten minutes] at [r fifty four].
+$ No call-out, she drove it to me.
+$ VAT at seventeen and a half, listen to me, [x twenty percent].
+
+# d-063 | IE
+o This is [c Mrs Kilbride] in [p Rathmoyle], stairlift.
+b It was stopping halfway up,
+b one of the charge contacts was burnt.
+w I changed the contact strip, [q one] [m contact strip], thirty one euro,
+w and put in [q two] new [m batteries] at [e twenty two] each.
+$ Then it's an hour's labour at sixty.
+o Actually, do you know what, she's on the service plan.
+$ So no labour at all, only the parts.
+$ And the strip was [a thirty four], they went up.
+t [n The office] should ring her about renewing [u before the summer].
+
+# d-064 | AU
+o Locksmith job, [c Hartog Property Group], [p level four, Meridian House].
+o Did it Sunday, no, it was after midnight so [d Monday].
+b Lock on the server room had been drilled by someone.
+w Fitted [q a] new [m mortice lock], [a one hundred and fifteen],
+w and cut four keys, no, [q five] [m keys], there was one for the cleaner,
+$ [e eight dollars] each.
+$ [h One hour] at [r ninety],
+$ [k after hours] at one fifty, no it's one eighty past midnight, so [g one eighty].
+
+# d-065 | US
+o Hi, uh, this is [c Marguerite Thibodeaux], her fridge, [p seven Pelican Street].
+b Not cooling, and the compressor's clicking.
+w Swapped the [m start relay], twenty two dollars,
+w cleaned the coils.
+o Then I came back the next day 'cause it did it again.
+b Turned out the evaporator fan was dead too.
+w Replaced the [m fan motor], [a sixty eight].
+$ The relay I'm not gonna charge her for.
+$ An hour the first day and an hour and a half the second, so two and a half total,
+$ make it [h two], I'll eat the half.
+$ [r Eighty five] an hour.
+
+# d-066 | UK
+o Two today. First one's [c Mrs Dunmore], [p six Larkspur Close].
+b Kitchen tap was dripping.
+w Fitted [q two] new [m tap cartridges], [e eleven pounds] each.
+$ [h One hour] there.
+---
+o Then over to [c Mr Vaswani] on [p Tanyard Hill].
+b His toilet wouldn't stop filling.
+w Changed the [m fill valve], [a fourteen fifty],
+w and the [m flush seal], [a three pounds].
+$ That was [h an hour and a half].
+$ Same rate for the pair of them, [r forty two pounds] an hour,
+$ and [x twenty percent] VAT on both.
+
+# d-067 | US
+o Okay three stops [d today], all at [r sixty dollars] an hour.
+o Number one, [c Ernie Slocum], [p forty two Cinder Road].
+w Hung [q a] new [m storm door], [a one eighty nine].
+$ [h Two hours].
+---
+o Next was [c Patrice Gillingham] over on [p Vine].
+b Deck rail was wobbly.
+w Put in [q six] [m carriage bolts], [e two dollars] each.
+$ [h Forty five minutes].
+---
+o And last, [c Hosanna Fellowship].
+b The side door's rotted at the bottom.
+w I just patched it for now, [h half an hour].
+t [n I] owe them a price on a new one by [u Sunday].
+
+# d-068 | AU
+o Morning was [c Colin Baumgartner], [p eight Saltbush Road].
+w Serviced his ride on,
+w new [m blades], [a fifty four], and [q a] [m spark plug], [a nine].
+$ [f One twenty] for the service.
+---
+o Arvo was the bowls club, [c Tarragindi Bowls Club].
+b Their greens mower had a bent spindle.
+w Pressed [q a] new [m spindle] in, [a one hundred and thirty].
+$ [h Three hours] on that one at [r seventy].
+$ Plus [g twenty five] to [k pick it up].
+t [n They] still need to book the reel grind [u before spring].
+
+# d-069 | UK
+o [c Theo Marchbanks] first, [p basement flat, eighteen Cavendish Steps].
+b Damp all along the front wall, readings up in the nineties.
+w Took the skirting off
+w and drilled and injected the wall.
+$ [q Five] tubes of [m damp proof cream], [e seventeen forty] each.
+$ Fixed price, [f three hundred and sixty].
+---
+o Second one, [c Winifred Oakeshott] at [p the Gatehouse].
+o That was only a survey.
+b Timbers under the hall are soft with wet rot.
+$ [f Eighty five pounds] for the survey.
+t [n Marcus] will write up the report [u this week].
+
+# d-070 | IE
+o Right, two calls [d this morning].
+o [c Aisling Fenlon], [p twenty nine Oakpark].
+b Her boiler was kettling, noisy as anything.
+w Flushed it through
+w and put in [q a] litre of [m descaler], [a sixteen euro].
+$ I was there [h two hours].
+---
+o And then [c Conlon's Butchers].
+b No hot water at the hand sink.
+w Fitted [q a] new [m heating element], [a twenty four euro].
+$ [h One hour] for that.
+$ [k Parking] in town was [g four euro].
+$ They're both [r fifty eight] an hour, VAT at [x thirteen and a half].
+
+# d-071 | US
+o So [c Rosalind Kirkpatrick], [p nine twelve Farragut Avenue].
+w Cleaned the gutters, all four sides,
+b and there's a wasp nest up under the back eave.
+t [n I]'ll bring spray for that [u tomorrow].
+$ That's [f one thirty].
+---
+o Next door, literally next door, is [c Omar Haddad], [p nine fourteen].
+w Same thing, cleaned the gutters,
+w and reattached a downspout with [q three] [m straps], [a six dollars] total.
+$ His is [f one ten] 'cause it's a smaller house.
+---
+o And across the street, [c the Lindgren place].
+w Just the garage gutter.
+$ [f Forty bucks].
+
+# d-072 | UK
+o Care visits. [c Mr Pemberton-Hale] was first, [p Rosemary Cottage].
+w Got him up, washed and dressed,
+w and gave him his eye drops.
+b He was very confused this morning, didn't know what day it was.
+t [n Somebody] should ring his daughter [u today].
+$ I was with him from [h seven] to [h quarter past eight].
+---
+o Then [c Mrs Iwanowska], [p flat two, Beech House].
+w Made her lunch and changed the bed.
+o She was in great form.
+$ [h Fifty minutes].
+$ Both at [r sixteen pounds eighty].
+
+# d-073 | AU
+o Two pools done [d Wednesday]. [c Fiona Castellano], [p four Pandanus Place].
+b Water was green as a frog.
+w Shocked it with [q five] kilos of [m chlorine], [a thirty eight dollars],
+w and vacuumed the floor.
+t [n I]'ll test it again on [u the weekend].
+$ [f Ninety five] for the visit.
+---
+o And the [c Whitsunday Motor Inn].
+b The skimmer basket's cracked.
+w Cleaned the filter
+w and put [q a] new [m skimmer basket] in, [a twenty seven sixty].
+$ [f One fifty] flat for them, it's a bigger pool.
+$ [x Ten percent] GST on both, separate invoices.
+
+# d-074 | US
+o Alright. [c Vernon Tuttle], [p Lot fifteen, Sleepy Hollow Mobile Park].
+b Furnace wouldn't light, igniter was cracked.
+w New [m hot surface igniter], [a thirty six fifty].
+$ [h One and a quarter hours].
+---
+o Second call, [c Crescent City Vinyl], record store on [p Dauphine].
+b Their mini split was icing up.
+w Washed the coil
+w and added [q a pound] of [m refrigerant], [a fifty five].
+$ [h Two hours] on that.
+$ It's [r one oh five] an hour across the board,
+$ and [g forty nine] each for the [k service call].
+
+# d-075 | UK
+o Three pest jobs. [c Tamsin Eldridge], [p Withy Farm].
+b Rats in the feed store.
+w Laid [q eight] [m bait boxes], [e six pounds] each.
+---
+o [c Balti Palace], [p High Street].
+b Droppings behind the freezer.
+w Put down [q four] [m traps]
+w and proofed a hole with [m wire wool].
+t [n The owner]'s got to clear that yard by [u the weekend].
+---
+o [c Ken Dalrymple], [p thirty three Mossbank].
+b Wasps in the loft.
+w Dusted the nest.
+$ Each of them's [f sixty five pounds], with VAT at [x twenty percent] on top.
+
+# d-076 | IE
+o Three farms [d Thursday]. [c Donal Tuohy] in [p Kilbrack].
+b Milk pump was sucking air.
+w Changed the [m pump diaphragm], [a forty one euro],
+$ [h an hour and a quarter].
+---
+o On to [c Philomena Garvey], [p Derrynane Road].
+b The scraper chain had snapped.
+w Put in [q two] [m chain links], [e six fifty],
+$ [h an hour].
+---
+o And then [c Lisnagry Stud].
+w Greased and checked the horse walker, everything fine there.
+$ [h Half an hour].
+$ [r Fifty two] an hour for all of them,
+$ and [g twenty] [k diesel], split it whatever way you like.
+
+# d-077 | US
+o This is for two units in the same building, [p the Fairmount], different owners.
+o [c Cheryl Okonkwo-Reyes], [p unit eleven].
+b Bathroom outlet was dead.
+w Replaced it with [q a] [m GFCI outlet], [a twenty two dollars].
+$ [h One hour], [r ninety eight].
+---
+o And [c Mr Delacroix-Finch] in [p unit twenty six].
+b Dimmer was buzzing and hot to the touch.
+w Put in [q a] new [m dimmer switch], [a thirty four].
+$ [h Forty minutes], and he pays the same rate.
+b His panel's an old recalled one.
+t [n He] should get that replaced [u this year].
+
+# d-078 | AU
+o [c Ruby Tregonning], [p twelve Coolabah Way], I finished hers [d this morning].
+w Fixed the flyscreen,
+$ [q one] roll of [m mesh], [a seventeen], and [f forty] for doing it.
+---
+o Main job was [c Stanhope Aged Care].
+b Four of the bathroom grab rails were loose in the wall.
+w Refixed them all with [q sixteen] [m toggle bolts], [e one ninety] each,
+w and replaced [q one] [m grab rail], [a forty four dollars].
+$ [h Three and a half hours] at [r sixty eight].
+t [n Their maintenance bloke] needs to regrout the end shower by [u the thirtieth].
+
+# d-079 | UK
+o Morning at [c Llewellyn Print Works], [p Canal Street].
+w Did the PAT testing, sixty two items,
+b two extension leads failed, cut flex on both.
+$ That's one pound twenty an item so call it [f seventy five] for the lot.
+---
+o Afternoon was a private one, [c Bettina Schofield], [p ninety Hollin Bank].
+b Socket in the conservatory had scorched.
+w Changed it, [q one] [m double socket], [a six pounds eighty].
+$ [h An hour], [r forty five],
+$ and [g twenty five] [k short notice charge].
+$ VAT's [x twenty percent] for both of them.
+
+# d-080 | US
+o Two appliance calls. [c Darnell Whitfield], [p two two four Osage Street].
+b Dryer was running cold.
+w Replaced the [m thermal fuse], [a twelve forty], and the [m heating coil], [a fifty eight].
+$ [h An hour fifteen].
+---
+o Then [c Sister Mary Agnes] at [p the convent on Prospect Hill].
+b Oven door wouldn't close, hinge was sprung.
+w Put in [q two] [m door hinges], [e twenty six dollars].
+$ An hour, no, less, [h forty minutes].
+$ Hourly is [r seventy two] on both, and [k travel] was [g fifteen] for the convent.
+$ [x No tax] for the sisters.
+
+# d-081 | AU
+o Shearing shed first, that's [c Clancy Rowbotham], [p Eumundi Downs].
+b Overhead gear was arcing.
+w Rewired the switch
+w and fitted [q a] [m weatherproof isolator], [a seventy one].
+$ [h Two and a half hours].
+---
+o Then in town, [c the Imperial Hotel].
+b Cool room light was out and the door heater had failed.
+w New [m LED batten], [a thirty nine],
+w new [m heater cord], [q four] metres at [e eleven].
+$ [h Two hours].
+$ [r One hundred and ten] an hour for either of them.
+t [n The publican] wants the exit signs tested [u before the long weekend].
+
+# d-082 | IE
+o Two gardens. [c Mrs Prendergast-Joyce], [p Ardmore Lodge].
+w Cut the lawns front and back,
+w pruned the roses.
+b The box hedge has blight in it, one whole side is brown.
+$ [f Eighty euro].
+---
+o And [c Tadhg Breathnach], [p number four, Strand Cottages].
+w Planted [q eleven] [m griselinia] along the wall, [e seven fifty] a plant,
+w and put [q three] bags of [m compost] in with them, [a eighteen euro].
+$ [h Three hours], [r thirty].
+t [n He] has to feed them in [u a month].
+
+# d-083 | UK
+o Right, all [d yesterday]. [c Anstruther Yachts].
+w Welded the crack in the cradle,
+$ [f one hundred and seventy], agreed beforehand.
+---
+o [c Mick Garside], [p Scar Top Farm].
+b Trailer hitch was hanging on by a thread.
+w Cut it off
+w and welded [q a] new [m coupling] on, [a thirty six ninety].
+$ [h Two hours] at [r fifty].
+---
+o [c St Wilfrid's Primary], [p Glebe Road].
+b Railing by the ramp had snapped at the base, sharp edge, kids were running past it.
+w Welded that and ground it smooth.
+$ [h One hour], same [r fifty].
+$ VAT at [x twenty percent] on the three.
+
+# d-084 | US
+o Hey, two cleans today. The first was an Airbnb for [c Kimberly Stroud], [p cabin five, Elk Ridge].
+w Full turnover, beds, kitchen, hot tub wiped down.
+b Guests broke a lamp in the loft.
+b And there's a red wine stain on the couch.
+$ [f One forty] for that one.
+---
+o Second was the office, [c Bright Harbor Insurance].
+w Vacuumed, did the trash, mopped the break room.
+w Restocked [q four] packs of [m paper towels], [e three fifty] a pack.
+$ [h Two hours] at [r twenty eight].
+t [n They] need to call somebody about the ants [u this week].
+
+# d-085 | AU
+o Couple of glass jobs. [c Yusuf Demirci], [p kebab shop on Beaufort Street].
+b Shopfront had a brick through it.
+w Boarded it up last night
+w and fitted the [m laminated panel] [d today], [a four hundred and twenty].
+$ [h Four hours] all up, [r eighty].
+$ [k Emergency board up], [g one fifty].
+---
+o And [c Lesley Haddon-Cole], [p twenty Wisteria Street].
+b Her shower screen's rollers were shot.
+w Put [q eight] [m rollers] on it, [a thirty two] for the lot.
+$ [h One hour], [r eighty] again.
+$ [x Ten percent] GST for the both.
+
+# d-086 | UK
+o [c Mrs Bhattacharya], flat above the [p bakery on Silver Street], sash windows.
+b Cords gone on two of them.
+w Re-corded both with [q twelve] metres of [m sash cord], [e eighty five pence] a metre.
+$ [h Three hours].
+---
+o Then [c Ravenscourt Dental].
+b Reception door was catching on the floor.
+w Planed the bottom off it
+w and fitted [q a] [m brush strip], [a eleven ninety nine].
+$ [h Forty five minutes].
+$ I charge [r thirty six] an hour, both the same,
+$ and [k parking] was [g seven pounds] at the dentist.
+$ [x No VAT].
+
+# d-087 | US
+o Doing the septic pair. [c Buddy Lafferty], [p Old Mill Road].
+w Pumped a thousand gallons.
+b Baffle's crumbling.
+$ [f Three twenty five].
+t [n Buddy] wants a quote on the baffle by [u Wednesday].
+---
+o Then the [c Sundown RV Resort].
+b Lift station alarm was going off, pump one was burned up.
+w Swapped in [q a] [m grinder pump], [a eleven hundred],
+w and [q two] [m float switches] at [e thirty nine].
+$ [h Five hours], [r one thirty].
+$ [k Crane truck], [g two seventy five].
+$ Tax [x six percent] on the resort only.
+
+# d-088 | IE
+o This was [d Saturday]. [c Oonagh Tierney], [p seventeen Whitethorn Drive].
+w Painted the box room, two coats.
+$ [q Five] litres of [m matt emulsion], [a thirty eight euro].
+$ [f One sixty] for the labour.
+b There's a crack coming down from the window.
+---
+o And after that a small one for her sister, [c Majella], [p Bayview].
+w Painted the front door,
+$ [q one] tin of [m gloss], [a nineteen fifty].
+$ [f Seventy], and mind you put them on separate bills because they don't talk.
+
+# d-089 | AU
+o Righto, tests and tags, two sites. [c Kookaburra Childcare], [p Rowan Road].
+w Tested thirty one items.
+b The toaster failed and so did the laminator.
+$ [f One hundred and five].
+---
+o [c Dimitriou Joinery], [p shed nine, Foundry Lane].
+b The bench saw had no working emergency stop.
+w Fitted [q an] [m emergency stop button], [a forty seven],
+w tested the rest of it.
+$ [h Two hours] at [r eighty eight],
+$ [g thirty] for [k travel].
+t [n Nick] has to sort the guard on the thicknesser by [u next Friday].
+
+# d-090 | US
+o Late one. [c Ms Halvorsen], [p sixty six Marigold Way], [d Tuesday].
+b Ceiling fan was wobbling like crazy, bracket had pulled loose.
+w Put in [q a] [m fan brace], [a twenty three].
+$ [h An hour].
+---
+o Then [c Percy Washington], [p two fifteen Marigold], same street.
+w Mounted his TV
+w and hid the wires in [q a] [m cable raceway], [a eighteen].
+$ [h Ninety minutes].
+$ My rate for both is fifty five, no, [r sixty], it went up the first of the month.
+$ And [g ten] each for [k gas].
+
+# d-091 | UK
+o Done.
+$ Two hours. Well, [h two hours ten].
+w New [m ballcock], [a eleven quid].
+b Overflow had been running down the wall, plaster's blown.
+o Loft tank this was. [d Today].
+$ [r Forty] an hour.
+t Lagging wants doing, [n I]'ll fetch some [u Monday].
+$ [x No VAT].
+o Oh, name, [c Entwistle]. [p Bank Top], the end one with the green gate and that dog.
+b Stop tap in the lane's buried under tarmac too.
+
+# d-092 | AU
+b Gearbox leaking.
+b Mounts stuffed.
+w Did [q two] [m engine mounts], [e sixty six],
+w did [q a] [m gearbox seal], [a nineteen].
+$ [q Three] litres [m gear oil], [a forty].
+$ [h Three hours].
+$ [r Ninety].
+o Hilux, white one, belongs to [c Mulga Creek Rural Supplies].
+t Timing belt's due, [n they] should book it [u before harvest].
+$ Bit of rag and cleaner, no charge.
+$ [x Ten percent] GST.
+o That's about it. Dropped the keys in the box.
+
+# d-093 | US
+$ [f Two hundred] even, that's what we said.
+w Hauled the old couch out, the fridge, bunch of paint cans.
+b Raccoons had been in there, it's a mess behind the drywall.
+o I mean it was a garage cleanout, I should've started with that.
+w Swept up,
+w put down [q three] bags of [m absorbent], [e nine] a bag, on the oil spot.
+$ [k Dump], [g fifty two].
+o [p Corner of Third and Laurel].
+t [n She] needs somebody for the raccoons like yesterday.
+o She being [c Mrs Castellanos-Webb].
+
+# d-094 | IE
+o Bit all over the place with this one.
+$ [k Parking], [g three euro].
+w New [m handle] on the back door, [a twenty four].
+$ I was there [h forty minutes].
+o Lovely woman, gave me tart.
+b The lock's stiff, the whole mechanism is worn.
+w Oiled it.
+t But it'll want replacing by [u Christmas].
+$ [r Fifty] an hour is what I told her.
+o Where was it, [p number thirty, Marian Avenue].
+o [c Geraldine Cusack], that's it. [d Yesterday] evening.
+
+# d-095 | UK
+b Rotten sill, both ends.
+w Cut it back, spliced a bit in.
+$ [q One] length of [m hardwood], [a twenty eight forty],
+$ [q a] tub of [m two part filler], [a sixteen].
+b Paint's flaking on the whole front, mind.
+$ [f One hundred and thirty five].
+o Not today, this, [d Friday].
+o It's [p the vicarage], but the bill goes to [c the Diocese of Wexcombe], they were funny about that last time.
+$ VAT [x twenty percent].
+t [n I]'m to paint it [u when it warms up].
+
+# d-096 | US
+o Generator thing.
+w Changed the oil,
+w new [m air filter], [a twenty one], new [m battery], [a eighty four].
+b Transfer switch is sticking.
+$ [h Hour and a half].
+o Dog tried to eat my boot.
+$ Rate is [r one ten].
+$ [k Mileage], [g twenty two fifty].
+o It's that ranch out past the grain elevator, [p Dry Fork Ranch].
+o [c The Nakamuras].
+t [n I]'ll order a switch and get it in [u before storm season].
+
+# d-097 | AU
+$ [q Forty] [m pavers], [e three sixty].
+w Laid those.
+$ [q Six] bags [m bedding sand], [a thirty].
+b Ant nest under half of it, sinking.
+w Compacted it properly this time.
+$ [h Seven hours], me and the young fella together.
+$ [r Forty eight] an hour.
+o [d Monday] and a bit of [d Tuesday].
+t Needs a sweep of jointing sand, [n young fella] can do that [u Friday].
+o Lady's name's [c Xanthe Burridge]. Side path, [p nineteen Correa Court].
+$ GST [x ten].
+
+# d-098 | IE
+w Swapped the belt on it,
+$ [m belt] was [a thirteen euro].
+o Treadmill, I'm talking about.
+b Deck's worn through on one side as well.
+w Two rowers serviced.
+w Bike number four got [q a] new [m pedal set], [a twenty two].
+$ In at [h ten], out at [h ten past twelve].
+$ [r Fifty] an hour.
+b Someone has been pulling the emergency cords off.
+o All this is [c Ironclad Gym] in [p the Docklands Centre].
+t [n Their manager] is to order the deck [u this week].
+$ VAT [x twenty three].
+
+# d-099 | UK
+o Boat. Diesel heater.
+b Wouldn't fire, glow pin gone.
+w New [m glow pin], [a thirty four],
+w new [m burner gauze], [a twelve].
+w Bled it through.
+$ [h Two hours] near enough. [r Forty five].
+b Flue lagging's come adrift, bit hot near the locker.
+w Wrapped it.
+o [p Lock thirty, the towpath side].
+o Narrowboat's called the Dawdling Duchess, bloke's [c Barnaby Sproat].
+t CO alarm out of date, [n he]'s to get one [u today], I told him.
+$ [x No VAT].
+
+# d-100 | US
+$ Materials first. [q Two] sheets of [m drywall], [e fifteen eighty].
+$ [q One] bucket of [m joint compound], [a seventeen].
+$ [q One] roll of [m mesh tape], [a six fifty].
+b Doorknob hole, plus a bigger one, fist size, I didn't ask.
+w Cut it out, patched it, taped it.
+t Second coat [u tomorrow].
+o It's the dorm. [p Room three oh four, Whitcomb Hall].
+$ [h Two hours], [r fifty eight].
+o So the customer's [c Ashgrove College], facilities.
+$ [x No tax], they're exempt.
+
+# d-101 | AU
+o Mrs, uh, it'll come to me.
+b Blocked again, the outside one.
+w Rodded it. Got a nappy out.
+w Put [q a] new [m inspection cover] on, [a thirty three].
+$ [f One eighty], fixed.
+$ No, no travel, she's round the corner.
+b The pipe's cracked further down though, saw it on the camera.
+t [n Council] has to look at that, [u within the fortnight].
+o [c Mrs Tuckerman]! There you go. [p Six Boronia Street].
+o Must've been [d Wednesday]. Yep.
+
+# d-102 | UK
+w Hoovered, mopped, bins.
+w Did the fridge.
+b Milk in there was a month out of date
+b and she's not been taking her tablets, box was full.
+$ [h Hour and a half].
+$ [q A] pack of [m bin liners], [a two pounds twenty].
+o Bus was late, not that you need that.
+$ [r Fifteen fifty] an hour.
+t [n Her son] wants ringing [u tonight] about the tablets.
+o [c Edna Philpott]. [p Sheltered place, Almond Court, number eight].
+o This was [d today], the twelve o'clock one.
+
+# d-103 | IE
+o Go on, quick one.
+w [q Two] [m tyres], [e fifty five euro], fitted and balanced.
+b Track rod end's gone on the left.
+w Did that too, [q one] [m track rod end], [a nineteen].
+$ [q Four] [m valves], nothing for them.
+$ [h An hour].
+$ [r Sixty two].
+$ [k Tyre levy], [g five sixty].
+o It's the parish minibus, so bill [c Ballinode Active Retirement].
+t [n Father Hugh] is to bring it back for the tracking [u after the weekend].
+$ VAT's [x twenty three].
+
+# d-104 | US
+b No heat upstairs.
+b Zone valve stuck shut.
+w Changed it, so [q one] [m zone valve], [a ninety four].
+w Bled the baseboards.
+o It was like nineteen degrees out, my hands.
+$ Got there [h five fifteen], left at [h quarter of seven].
+$ [r One twenty five].
+$ [k Holiday rate], add [g a hundred].
+b Expansion tank's waterlogged too.
+t [n Rudy]'s doing the tank [u first week of January].
+o Where, [p Tamarack Street], brick duplex, left side.
+o It's under [c Fitzgibbon].
+
+# d-105 | UK
+$ [g Sixty] for the [k scaffold tower], before I forget.
+w Repointed the gable, top half.
+$ [q Seven] bags of [m lime mortar], [e twelve forty].
+b Bees in it. Actual bees.
+w Left that corner alone.
+$ [f Four hundred and eighty] is what we shook on.
+o Nice view from up there.
+t Corner needs doing in [u October], once they've gone.
+o [d All of last week], pretty much.
+o [p Pilgrim's Barn], for [c Rupert Ingleby-Shaw].
+$ Plus VAT, [x twenty percent].
+
+# d-106 | AU
+o Um, okay, dishwasher, the commercial one.
+b Rinse arm blocked solid, scale everywhere.
+w Pulled it, soaked it.
+$ [q Two] bottles [m descaler], [e eleven].
+w New [m rinse jets], [q six] of them, [a twenty seven] the lot.
+$ [r Eighty two] an hour, and I did [h an hour twenty].
+b Water softener's empty, that's why.
+t [n Chef] should fill it, [u every Sunday], I showed him.
+$ [k Tolls], [g nine dollars].
+o [p Pier Nineteen]. The place is [c Salt and Sorrow], don't ask me.
+
+# d-107 | US
+o Twelve chain saws and a leaf blower, that's the pile.
+w Sharpened all the saws.
+b Two had cracked bar covers, one's got no brake.
+w Rebuilt the carb on the blower, [q one] [m carb kit], [a fourteen thirty].
+w [q Three] new [m chains], [e twenty two].
+$ [f One fifty] for the batch.
+o Dropped them back [d Thursday] with the guy at the gate.
+t The one with no brake, [n somebody] needs to scrap it [u now], seriously.
+o Oh, that's all [c Cedar County Parks Department].
+$ [x No tax].
+
+# d-108 | IE
+b Damp in the press under the stairs.
+b Tray under the freezer cracked.
+o No, the freezer itself is grand.
+w Put in [q a] new [m drip tray], [a eighteen euro].
+w Dried it out, took up a bit of lino.
+$ [h An hour and a quarter], [r forty six].
+o Himself was asleep the whole time.
+t [n The daughter]'s going to paint in there at [u Easter].
+o [p Abbeyquarter], [p the bungalow].
+o That's [c Mr Scully], [c Vincent Scully]. [d Tuesday] just gone.
+
+# d-109 | UK
+o Aerial.
+w New one up, [q one] [m digital aerial], [a thirty nine].
+w [q Fifteen] metres of [m coax], [e sixty five pence].
+b Old mast had rusted through, lucky it didn't come down on someone.
+w [q One] [m steel mast], [a twenty six].
+$ [f Eighty] fitting.
+$ And [g ten] for [k taking the old one].
+o Signal's perfect in every room now.
+b Couple of slates slipped near the chimney.
+t [n I]'ll mention it to our Keith at [u the weekend].
+o [p Two Jubilee Cottages], [c Mrs Hargrave-Lunt], [d this morning].
+
+# d-110 | AU
+$ Okay so [h nine hours], [r fifty two].
+o Doesn't matter which day, put [d yesterday].
+w Slashed the firebreak, both sides.
+w Burnt out a bearing, so [q one] [m slasher bearing], [a thirty seven], that's on them, they agreed.
+b Fence is down by the dam.
+b Lantana's getting into the gully.
+$ [k Float], [g one hundred and sixty].
+t [n The owners] want to spray that in [u autumn].
+o [p Lot seven, Razorback Road].
+o Can't pronounce it. [c Wojciechowski]. Something like that. No, that's right.
+
+# d-111 | US
+o Ice machine.
+b Slime in the bin, that's a health code thing.
+w Cleaned and sanitized the whole unit.
+w [q One] [m water filter], [a sixty four fifty].
+w [q One] [m inlet valve], [a thirty two].
+o [p Terminal B], past security, took forever to get in.
+$ [h Two hours], don't count the line at security.
+$ [r One fifteen].
+$ [k Airport badge fee], [g thirty five].
+t [n Night crew] need to wipe that bin down [u every week].
+o [c Tailwind Tavern].
+$ Tax [x eight and a half].
+
+# d-112 | UK
+b Gate motor dead, water in the control box.
+w Dried it, new [m control board], [a one hundred and twelve].
+w New [m gland], [a one twenty].
+o One pound twenty that is, not a hundred and twenty.
+$ [h Two and a quarter hours], [r fifty eight].
+b Left gate's dropped a touch.
+o Intercom's fine.
+t [n Residents] want new fobs by [u the end of March].
+o It's [p Sovereign Wharf], so [c Sovereign Wharf Management].
+$ [x Twenty percent].
+o [d Second of the month], this.
+
+# d-113 | IE
+w Cleared the gutters. Got a tennis ball and a dead crow.
+b Joint's leaking over the front door.
+w Sealed it, [q one] tube of [m gutter sealant], [a eight euro].
+w And [q two] [m brackets], [e three twenty].
+$ [f Ninety five] all in for the labour.
+o Didn't need the big ladder in the end.
+b Moss is brutal on the north side.
+t [n We]'ll treat that in [u the spring].
+o [c Colm Rafferty's] mother's house, so him that's paying. [p Fourteen Fairgreen].
+o [d Today], just now.
+
+# d-114 | US
+o Wheelchair lift on a van.
+b Hydraulic hose blew, fluid all over the floor.
+w [q One] [m hydraulic hose], [a fifty three].
+w [q Two] quarts of [m fluid], [e seven].
+$ [h Hour forty].
+w Cycled it ten times, holds good.
+b Remote's battery door is missing, he's got it taped.
+$ [g Thirty] [k mobile service].
+$ [r Ninety two] is the hourly.
+o [p Parking lot of the VA on Clement].
+o For [c Sergeant Luis Barrientos]. Great guy.
+$ [x No tax].
+
+# d-115 | AU
+o Right. Before I lose signal.
+w Two bores tested, one flushed.
+$ [q One] [m foot valve], [a sixty eight].
+$ [q Ten] metres [m poly pipe], [e four fifteen].
+b Second bore's sucking sand.
+$ [h Six hours]. [r One hundred].
+$ [k Travel], [g two hundred and twenty], it's four hours each way.
+o Stayed at the pub.
+t [n The driller] needs to look at number two [u next month].
+o [c Outback Mission Trust], [p Yarrawonga Outstation].
+$ GST, [x ten percent].
+
+# d-116 | UK
+o Hiya, it's for [c Mrs Greatorex], [p five Lapwing Mews], [d today].
+b Her bathroom light pull had snapped off inside.
+w Fitted [q a] new [m pull switch], [a seven pounds].
+o Next door told her a hundred and fifty for the same thing, cheeky beggar.
+o The rest of the electrics are sound, board's nearly new.
+$ I'm [r forty two] an hour plus VAT,
+o and I'll let you know the hours when I've looked at my phone.
+o Her number's oh seven seven, double four, something, it's on the sheet.
+o I'm away at my sister's Friday so don't ring me.
+
+# d-117 | US
+o Okay so [c Glenda Ostrowski], [p thirty two Foxglove Court].
+b Her faucet had a slow drip
+w and I put in [q a] [m repair kit], [a eighteen dollars].
+$ [h Forty five minutes].
+o Last year we charged her eighty five for the same kind of visit, but that was last year, let me check with Tony what it is now.
+o Water pressure's good, heater's good, no complaints.
+o She asked what a whole new bathroom runs and I said maybe twelve, fifteen thousand, I really don't know.
+o Anyway, my kid's got a game at six, gotta run.
+
+# d-118 | AU
+o Yeah hi, just the garden for [c Marjorie Eastwick], [p sixteen Grevillea Rise].
+w Trimmed the hedge
+w and weeded the front beds.
+b The retic's leaking at the back tap.
+o Bloke up the road reckons he could redo the retic for nine hundred, I dunno.
+o She might want mulch, could be ten bags, could be twenty, we'll see.
+o Lawn's looking a treat.
+$ It's [f one hundred and ten] for the visit.
+o GST, whatever, the office sorts that.
+o I've got the dentist Wednesday, two o'clock, wish me luck.
+
+# d-119 | IE
+o This is about [c Eamon Lavelle], the range in the kitchen at [p Mweelin].
+w I serviced it
+w and replaced the [m baffle plate], [a forty four euro].
+o The flue's perfect, no bother there.
+o A new range would be, what, three thousand, four thousand? Don't write that down.
+o His brother paid two hundred for his service last winter, he was telling me.
+$ I'll be charging Eamon [f one twenty].
+$ That's plus VAT.
+o Ring him on the landline, it's the one ending in four four nine.
+o I was meant to be in Galway today for the match.
+
+# d-120 | UK
+o Survey note, [c Mr Achebe], buying [p forty nine Priory Gate], visited [d this morning].
+b Some movement in the bay window, crack about five mil.
+b The flat roof is ponding.
+o The main roof is in good order, so are the floors.
+o Agent says it was rewired about ten years ago, for what that's worth.
+o Number fifty one went for four hundred and ten thousand, he tells me.
+o Could be ten grand to underpin, could be nothing, I'm not going to guess in writing.
+t [n A structural engineer] should look at the bay [u before exchange].
+$ My fee's [f four hundred and fifty].
+
+# d-121 | US
+o Hey, it's Luis, I'm at [c Tidewater Animal Hospital], [p four hundred Kingfisher Way].
+b The exam room door was dragging.
+w Swapped [q three] [m hinges], [e six seventy five] each.
+o They have about thirty doors in here and the others all swing fine.
+o Home Depot wanted twelve bucks for those same hinges, by the way, crazy.
+o Hours, I don't have my sheet on me, I'll text you.
+$ Rate's [r sixty four], same as always.
+o They've got a gal who does the taxes, ask her if they're exempt.
+o I'm taking Monday off, it's our anniversary.
+
+# d-122 | AU
+o So [c Stavros Kouris], [p twenty eight Tallowwood Street], air con service [d this arvo].
+w Cleaned the filters and washed the coils.
+o Gas pressures were spot on, didn't need any.
+b The outdoor unit's sitting on a cracked slab.
+o He got a quote off some other mob, two thousand eight hundred for a new system, reckons that's cheap.
+o I told him it's got five years left in it, give or take.
+$ Service is [f one sixty five].
+o Used to be one forty when Dad ran it.
+o Now, his mobile's oh four one two, no, I'll send it through.
+o Off to the footy, talk later.
+
+# d-123 | UK
+o Cleaning at [c Wetherby Tax Advisers], [p top floor, Corn Exchange].
+w Did the desks, the carpets and the loos.
+b The hand dryer in the gents is dead.
+o The cleaner they had before was on eleven pounds an hour, Janice told me, no wonder she left.
+$ I was in from [h six] till [h eight].
+o Haven't agreed the new rate yet so leave that blank.
+o Kitchen was spotless for once.
+o They've asked about windows, might be thirty quid extra, might not happen.
+o Alarm code's four nine one six, don't put that on the invoice.
+
+# d-124 | IE
+o Right, [c Sinéad Molloy-Burke], [p the Coach House, Castle Road], her washing machine.
+b The door seal was torn.
+w I fitted [q a] new [m door seal], [a thirty seven euro].
+o The motor's fine, bearings are fine, I'd say it has years in it.
+o She was offered sixty for it on the internet and she turned it down.
+$ I was there [h fifty minutes].
+o As for the rate, herself in the office agreed something with her, I don't know what.
+o I thought about charging for the ferry, but no.
+o I'm collecting the kids at three so I'll do the rest after.
+
+# d-125 | US
+o Voicemail to self. [c Nadia Petrosyan], [p one twenty Wisconsin, apartment nine].
+b Smoke detector was chirping, and the one in the bedroom's expired.
+w Put in [q two] [m smoke detectors], [e twenty four ninety nine] each.
+o Her landlord charged the last tenant three hundred for that, can you believe it.
+o Building's from nineteen twenty something, the wiring's surprisingly okay.
+$ It's [f sixty] for the visit plus tax.
+o She thinks she'll do the kitchen lights in the summer, I wouldn't hold my breath.
+o Pick up milk. And call Mom, five five five, oh one eight two, new number.
+
+# d-126 | UK
+o Roof job at [c Mr Tunnicliffe's], [p Moorside View].
+w Replaced [q nine] [m slates], [e four pounds twenty] each,
+w and re-bedded two ridge tiles.
+o Lead's fine, chimney's fine, I checked the lot.
+o His neighbour had his whole roof done for six and a half grand, and it's not even straight.
+$ Nothing for the ladder, I'd one on the van.
+o I reckoned a day for it beforehand but I'll have to tot up what we actually did.
+$ It'll be [r forty seven] an hour, plus VAT.
+o We're off to Tenerife on the ninth, so get it out before then if you can.
+
+# d-127 | AU
+o Vet nurse asked me to look at the kennel door, that's [c Paws on Parade], [p Lonsdale Road].
+b Latch had snapped.
+w Put on [q a] [m slide bolt], [a thirteen dollars].
+o Took no time at all, so I won't bother with labour.
+o They paid two hundred and forty for that door new, apparently.
+o Six other kennels, all good.
+o She said the fence might need doing, five or six panels, maybe a grand, just thinking out loud.
+o I rode past the old place on the way, they've knocked it down.
+o My beer fridge has carked it too, anyone selling one?
+
+# d-128 | US
+o Alright, [c Coach Bernadette Lyle], [p Westlake High gymnasium], bleachers.
+b Row four has a loose plank
+b and one of the wheels is flat spotted.
+w Tightened the plank with [q four] [m lag bolts], [a five dollars] for all of them.
+o Rows one through three are solid.
+o A new wheel, I think I saw one for around seventy, don't quote me.
+o The district paid some outfit nine thousand to inspect these in twenty nineteen.
+$ I did [h an hour].
+o Rate's whatever's in the contract.
+t [n I]'ll look up the wheel [u tonight].
+o Then I'm watching the game, so nobody call.
+
+# d-129 | IE
+o Now, [c Killian Dunphy's] van, starter trouble, [d yesterday].
+b The starter motor was burnt out.
+w I put in [q a] reconditioned [m starter motor], [a one hundred and thirty euro].
+o A new one from the dealer was three ninety, so he did well.
+o Battery tested good, alternator tested good.
+o He got four thousand for his last van and thinks this one's worth six. It is not.
+$ [h Two hours] on it.
+o I'd usually say fifty an hour, but he's the wife's cousin, so I'll have to think about it.
+o NCT is on the fourteenth, he's sorted for that.
+o I'm on holidays from the twentieth.
+
+# d-130 | UK
+o Last one, [c Orchard Lea Residents' Association], [p the bin store, Orchard Lea].
+b The hasp had been forced and the door's split.
+w Fitted [q a] new [m hasp and staple], [a nine pounds eighty],
+w and glued and clamped the door.
+o Bikes next to it hadn't been touched, everything else was secure.
+o One of them said the police reckon it's kids, three or four of them.
+o Another firm quoted three hundred for a steel door, they told me, that's theirs not ours.
+$ I'll call it [f fifty five].
+o Whether there's VAT on that, ask Pauline.
+o I might pop to the allotment while it's dry.

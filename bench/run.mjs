@@ -1,5 +1,5 @@
 // The full test: plays every note's sound file through the published site's own AI worker, in a real browser, and saves what came out.
-//   npm run build && node bench/run.mjs tune|final [--part 1/2] [--out file.json]
+//   npm run build && node bench/run.mjs tune|more|final|final2 [--part 1/2] [--out file.json]
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cpus } from "node:os";
 import { preview } from "vite";
@@ -9,7 +9,8 @@ const set = process.argv[2],
   here = new URL("./", import.meta.url);
 const [p, of] = (arg("--part") ?? "0/1").split("/").map(Number),
   out = arg("--out") ?? new URL(`../reports/${set}-heard.json`, import.meta.url);
-if (set === "final" && !arg("--out") && existsSync(out)) throw new Error("The final set has been run already. It is meant to be run once.");
+if (set.startsWith("final") && !arg("--out") && existsSync(out))
+  throw new Error("This final set has been run already. It is meant to be run once.");
 const notes = JSON.parse(readFileSync(new URL(`${set}/notes.json`, here))).filter((_, i) => i % of === p);
 const site = await preview({ preview: { port: 4300 + p, strictPort: true }, logLevel: "error" }),
   base = `http://localhost:${4300 + p}/saydone/`;

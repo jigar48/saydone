@@ -2,9 +2,8 @@
 import * as ort from "onnxruntime-web/wasm";
 import { makeEar } from "./hear/ear.ts";
 import { Splitter } from "./hear/split.ts";
-import { makeMind, makeSorter } from "./read/mind.ts";
+import { makeMarker, type Marker } from "./read/marks.ts";
 import { readNote } from "./read/note.ts";
-import type { Weights } from "./read/sorter.ts";
 import type { Job, Word } from "./types.ts";
 
 export type ToWorker =
@@ -23,7 +22,7 @@ export type FromWorker =
 const say = (m: FromWorker) => postMessage(m);
 const PARTS = 4,
   SIZE = { speech: 131652171, mind: 34014426, words: 2846066, other: 200000 };
-let ear: Awaited<ReturnType<typeof makeEar>>, sort: ReturnType<typeof makeSorter>;
+let ear: Awaited<ReturnType<typeof makeEar>>, mark: Marker;
 
 async function load(base: string) {
   const all = Object.values(SIZE).reduce((a, b) => a + b);
@@ -58,18 +57,7 @@ async function load(base: string) {
     at += part.length;
   }
   ear = await makeEar(ort, model, await json("models/speech/pieces.json"), await text("models/speech/words.txt"));
-  const mind = await makeMind(ort, await get("models/language/model.bin"), await text("models/language/vocab.txt"));
-  const weights: Weights = {
-    ...(await json<Weights>("models/language/sorter.json")),
-    data: new Int8Array((await get("models/language/sorter.bin")).buffer),
-  };
-  // The same sentence is looked at again each time more words arrive, so remember it.
-  const seen = new Map<string, Float32Array>();
-  sort = makeSorter(async (s) => {
-    const kept = seen.get(s) ?? (await mind(s));
-    seen.set(s, kept);
-    return kept;
-  }, weights);
+  mark = await makeMarker(ort, await get("models/language/model.bin"), await text("models/language/vocab.txt"));
   say({ is: "ready" });
 }
 
@@ -97,7 +85,7 @@ async function hear(pieces: { sound: Float32Array; at: number }[], final: boolea
 async function read(final: boolean) {
   const mine = note,
     began = performance.now(),
-    jobs = await readNote(words, recorded, sort);
+    jobs = await readNote(words, recorded, mark);
   if (final) seconds += (performance.now() - began) / 1000;
   if (mine === note) say({ is: "jobs", note, jobs, final, seconds });
 }

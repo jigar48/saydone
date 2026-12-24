@@ -1,8 +1,10 @@
 // Marks what the app made of a set and writes the report.   node bench/report.mjs tune|final [heard.json] [--dry]
 import { readFileSync, writeFileSync } from "node:fs";
 import { FIELDS, scoreNote, tally } from "./score.mjs";
+// Add --as <name> to write the report under another name.
 const set = process.argv[2],
   from = process.argv[3]?.endsWith(".json") ? process.argv[3] : new URL(`../reports/${set}-heard.json`, import.meta.url);
+const as = process.argv.includes("--as") ? process.argv[process.argv.indexOf("--as") + 1] : set;
 const run = JSON.parse(readFileSync(from)),
   notes = JSON.parse(readFileSync(new URL(`${set}/notes.json`, import.meta.url))).filter((n) => run.notes[n.id]);
 const info = (id) => JSON.parse(readFileSync(new URL(`${set}/audio/${id}.json`, import.meta.url)));
@@ -122,7 +124,7 @@ const times = marked.map((m) => m.seconds).sort((a, b) => a - b),
     nothing: "Nothing useful",
   };
 const out = [
-  `# ${set === "final" ? "Final test" : "Tuning set"}`,
+  `# ${{ final: "First final test, version 1", final2: as.endsWith("v1") ? "The new test notes, with the old version 1" : "Final test, version 2", tune: "Tuning set", more: "Extra practice set" }[set] ?? set}`,
   "",
   `${marked.length} notes, ${Math.round(sum(marked, (m) => m.length) / 60)} minutes of computer-made speech. ${run.machine}, Chromium ${run.browser}.`,
   "",
@@ -173,7 +175,7 @@ const out = [
 const all = tally(every),
   short = out.split("## Every invented")[0];
 if (!process.argv.includes("--dry")) {
-  writeFileSync(new URL(`../reports/${set}.md`, import.meta.url), out);
+  writeFileSync(new URL(`../reports/${as}.md`, import.meta.url), out);
   const numbers = {
     notes: marked.length,
     details: all.correct + all.wrong + all.missed,
@@ -184,6 +186,6 @@ if (!process.argv.includes("--dry")) {
     wordErrorRate: wer(marked),
     secondsPerNote: Number(times[Math.floor(times.length / 2)].toFixed(1)),
   };
-  writeFileSync(new URL(`../reports/${set}.json`, import.meta.url), JSON.stringify(numbers, null, 2) + "\n");
+  writeFileSync(new URL(`../reports/${as}.json`, import.meta.url), JSON.stringify(numbers, null, 2) + "\n");
 }
 console.log(short);
