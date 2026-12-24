@@ -12,7 +12,7 @@ import { settle } from "./settle.ts";
 import { sentences, tokens, type Token } from "./tokens.ts";
 
 /** How sure the model must be. Set on the practice notes. */
-export const LIMIT = { tag: 0.5, ask: 0.75, begin: 0.5, clause: 0.5, stop: 0.3, job: 0.5, item: 0.45, askItem: 0.6 };
+export const LIMIT = { tag: 0.5, ask: 0.9, begin: 0.5, clause: 0.5, stop: 0.3, job: 0.5, item: 0.45, askItem: 0.8 };
 
 /** Words that can say when something is to be done. */
 const TIMELY =
@@ -248,6 +248,24 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
         if (none < 0.6 && !job.date) job.date = ask(said(d.day, d), 0.8 - none / 2);
       }
     hours(get("hours"));
+    if (!job.hours) {
+      // "Two hours" was said and nothing else claims it: offer it, but ask.
+      const loose = nums.filter((n) => {
+        const c = n.from >= from && n.to <= to && n.kind === "hours" && n.value >= 0.25 && n.value <= 16 ? clauseAt(n.from) : undefined;
+        return (
+          c &&
+          c.kind !== "task" &&
+          c.kind !== "problem" &&
+          [0, TAGS.indexOf("hours")].includes(top(m[n.from]!.tag)) &&
+          !/^(ago|late|later|early|away|drive|notice|before|earlier|sleep|from|of)$/.test(t[n.to + 1]?.w ?? "")
+        );
+      });
+      if (loose.length === 1)
+        job.hours = {
+          ...said(loose[0]!.value, ...(was.has(loose[0]!) ? [was.get(loose[0]!)!, loose[0]!] : [loose[0]!])),
+          check: "Is this how long the job took?",
+        };
+    }
     const hourly = (r: Run) => (worth(r)?.n.per === "hour" ? 1 : 0),
       rate = get("rate").sort((a, b) => hourly(b) - hourly(a) || b.sure - a.sure)[0],
       flat = get("fixed").sort((a, b) => b.sure - a.sure)[0];
@@ -306,7 +324,8 @@ export async function readNote(words: Word[], recorded: string, mark: Marker): P
         (job.hours ? 0.5 : 0) +
         (job.problems.length ? 0.4 : 0) +
         (job.tasks.length ? 0.4 : 0);
-    return evidence >= 1.5 ? { job, from } : null;
+    // A name, or work that was done, has to be in it: a place and a time alone is just someone chatting.
+    return evidence >= 1.5 && (best || solid || job.rate || job.parts.some((p) => p.price)) ? { job, from } : null;
 
     function hours(list: Run[]) {
       type Bit = { r: Run; n: Num; at: Num[] };

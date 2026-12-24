@@ -21,7 +21,7 @@ export type FromWorker =
 
 const say = (m: FromWorker) => postMessage(m);
 const PARTS = 4,
-  SIZE = { speech: 131652171, mind: 34014426, words: 2846066, other: 200000 };
+  SIZE = { speech: 131652171, mind: 33980406, words: 2846066, other: 240520 };
 let ear: Awaited<ReturnType<typeof makeEar>>, mark: Marker;
 
 async function load(base: string) {
@@ -66,7 +66,9 @@ let note = 0,
   words: Word[] = [],
   splitter = new Splitter(),
   heard = 0,
-  seconds = 0;
+  seconds = 0,
+  readAt = 0,
+  readTook = 0;
 
 async function hear(pieces: { sound: Float32Array; at: number }[], final: boolean) {
   const mine = note,
@@ -77,7 +79,8 @@ async function hear(pieces: { sound: Float32Array; at: number }[], final: boolea
     words.push(...more);
     heard = p.at + p.sound.length / 16000;
     say({ is: "words", note, words: more, upTo: heard });
-    if (!(final && p === pieces[pieces.length - 1])) await read(false);
+    // Filling in while someone still talks is a preview. It may take a fifth of the time at most, so slow devices keep up.
+    if (!(final && p === pieces[pieces.length - 1]) && performance.now() - readAt > 4 * readTook) await read(false);
   }
   seconds += (performance.now() - began) / 1000;
   if (final) await read(true);
@@ -86,7 +89,9 @@ async function read(final: boolean) {
   const mine = note,
     began = performance.now(),
     jobs = await readNote(words, recorded, mark);
-  if (final) seconds += (performance.now() - began) / 1000;
+  readAt = performance.now();
+  readTook = readAt - began;
+  if (final) seconds += readTook / 1000;
   if (mine === note) say({ is: "jobs", note, jobs, final, seconds });
 }
 
