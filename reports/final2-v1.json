@@ -1,0 +1,10 @@
+{
+  "notes": 110,
+  "details": 1631,
+  "correct": 903,
+  "wrong": 169,
+  "missed": 559,
+  "invented": 242,
+  "wordErrorRate": "10.0%",
+  "secondsPerNote": 1.5
+}
