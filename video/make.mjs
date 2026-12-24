@@ -26,12 +26,12 @@ const run = (args) =>
     ),
   );
 const X264 = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-r", String(FPS)];
-const r = JSON.parse(readFileSync(join(root, "reports/final.json"), "utf8")),
+const r = JSON.parse(readFileSync(join(root, "reports/final2.json"), "utf8")),
   n = (x) => x.toLocaleString("en-US");
 const WORDS = {
   big: `${Math.round((100 * r.correct) / r.details)}% right`,
-  line: `${n(r.correct)} of ${n(r.details)} details, in ${r.notes} new test notes`,
-  small: `${r.wrong} wrong, ${r.missed} missed, ${r.invented} invented. Computer-made voices, which are easier than real ones. It is a first draft, so check it before you use it.`,
+  line: `${n(r.correct)} of ${n(r.details)} details, in ${r.notes} new test notes, run once`,
+  small: `${r.wrong} wrong, ${r.missed} missed, ${r.invented} invented. Computer-made voices, which are easier than real ones. A first draft to check, not finished paperwork.`,
   by: "Built by Jigar Prajapati",
   link: "jigar48.github.io/automatewithjigar",
 };
