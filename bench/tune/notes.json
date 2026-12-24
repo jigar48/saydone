@@ -1,0 +1,6656 @@
+[
+ {
+  "id": "clear-01",
+  "group": "clear",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-01-13",
+  "say": "Okay, so that's me finished at Mrs Ashdown's, twenty-two Cobbler's Row. Went out this morning because she had no hot water at all. Turned out the diverter valve had stuck, so I've swapped that for a new one, sixty-four pounds, and I bled the radiators while I was there because two of them were cold at the top. Took me three hours all in, at forty-eight pounds an hour. The pressure gauge is still reading a bit low, so I'll pop back on Thursday and check it. Oh, and the flue wants looking at before next winter, it's rusted right round the collar.",
+  "jobs": [
+   {
+    "customer": [
+     "Mrs Ashdown",
+     "Ashdown"
+    ],
+    "place": [
+     "22 Cobbler's Row",
+     "22 Cobblers Row"
+    ],
+    "date": "2026-01-13",
+    "hours": 3,
+    "work": [
+     {
+      "text": "swapped the diverter valve",
+      "need": [
+       "swap",
+       "valve"
+      ]
+     },
+     {
+      "text": "bled the radiators",
+      "need": [
+       "bled",
+       "radiator"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "no hot water",
+      "need": [
+       "hot",
+       "water"
+      ]
+     },
+     {
+      "text": "diverter valve had stuck",
+      "need": [
+       "valve",
+       "stuck"
+      ]
+     },
+     {
+      "text": "two radiators cold at the top",
+      "need": [
+       "cold",
+       "top"
+      ]
+     },
+     {
+      "text": "pressure gauge reading low",
+      "need": [
+       "pressure",
+       "low"
+      ]
+     },
+     {
+      "text": "flue rusted round the collar",
+      "need": [
+       "flue",
+       "rust"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "diverter valve",
+      "need": [
+       "valve"
+      ],
+      "qty": 1,
+      "price": 64,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "pop back and check the pressure gauge",
+      "need": [
+       "check"
+      ],
+      "who": "me",
+      "due": "2026-01-15"
+     },
+     {
+      "text": "get the flue looked at",
+      "need": [
+       "flue"
+      ],
+      "who": null,
+      "due": "before next winter"
+     }
+    ],
+    "rate": 48,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "clear-02",
+  "group": "clear",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-02-18",
+  "say": "Hiya, it's Wednesday and I've just locked up at the Pennywell Dental Practice on Quarry Street. Did the full clean, so I hoovered the waiting room, mopped both surgeries and wiped down all the blinds in reception. I was there from six till quarter past eight. The soap dispenser in the staff toilet is leaking all over the worktop, somebody needs to fix that. I used two bottles of the floor cleaner, and we're nearly out of bin liners, so I'll bring some more on Monday. That's the usual fixed price, fifty-five pounds, no VAT.",
+  "jobs": [
+   {
+    "customer": [
+     "Pennywell Dental Practice",
+     "Pennywell Dental"
+    ],
+    "place": [
+     "Quarry Street"
+    ],
+    "date": "2026-02-18",
+    "hours": 2.25,
+    "work": [
+     {
+      "text": "hoovered the waiting room",
+      "need": [
+       "hoover",
+       "waiting"
+      ]
+     },
+     {
+      "text": "mopped both surgeries",
+      "need": [
+       "mop",
+       "surger"
+      ]
+     },
+     {
+      "text": "wiped down the blinds in reception",
+      "need": [
+       "wip",
+       "blinds"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "soap dispenser in the staff toilet is leaking",
+      "need": [
+       "dispenser",
+       "leak"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "floor cleaner",
+      "need": [
+       "floor",
+       "cleaner"
+      ],
+      "qty": 2,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "fix the soap dispenser",
+      "need": [
+       "fix"
+      ],
+      "who": null,
+      "due": null
+     },
+     {
+      "text": "bring more bin liners",
+      "need": [
+       "bring"
+      ],
+      "who": "me",
+      "due": "2026-02-23"
+     }
+    ],
+    "rate": null,
+    "fixed": 55,
+    "fees": [],
+    "tax": 0,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "nearly out of bin liners",
+      "need": [
+       "bin",
+       "liners"
+      ]
+     },
+     {
+      "text": "did the full clean",
+      "need": [
+       "full",
+       "clean"
+      ]
+     },
+     {
+      "text": "locked up",
+      "need": [
+       "locked"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clear-03",
+  "group": "clear",
+  "trade": "electrician",
+  "region": "US",
+  "recorded": "2026-03-05",
+  "say": "So this is the write-up for Curtis Oakley over at three eighteen Juniper Drive. I was out there yesterday. He'd been losing power in the garage every time the freezer kicked on. I tested the circuit, and what I found was a loose neutral in the panel, and the breaker was worn out too. I tightened up the neutral and replaced the breaker. The breaker was eighteen dollars. Four hours on site at ninety-five an hour, plus a sixty dollar service call. Sales tax is seven percent. Curtis still needs to clear the junk away from that panel, he said he'd do it by Saturday. And I have to email him a photo of the old breaker.",
+  "jobs": [
+   {
+    "customer": [
+     "Curtis Oakley",
+     "Oakley",
+     "Curtis"
+    ],
+    "place": [
+     "318 Juniper Drive"
+    ],
+    "date": "2026-03-04",
+    "hours": 4,
+    "work": [
+     {
+      "text": "tested the circuit",
+      "need": [
+       "test",
+       "circuit"
+      ]
+     },
+     {
+      "text": "tightened the neutral",
+      "need": [
+       "tighten",
+       "neutral"
+      ]
+     },
+     {
+      "text": "replaced the breaker",
+      "need": [
+       "replac",
+       "breaker"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "losing power in the garage",
+      "need": [
+       "losing",
+       "power"
+      ]
+     },
+     {
+      "text": "loose neutral in the panel",
+      "need": [
+       "loose",
+       "neutral"
+      ]
+     },
+     {
+      "text": "breaker was worn out",
+      "need": [
+       "breaker",
+       "worn"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "breaker",
+      "need": [
+       "breaker"
+      ],
+      "qty": 1,
+      "price": 18,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "clear the junk away from the panel",
+      "need": [
+       "clear",
+       "junk"
+      ],
+      "who": "Curtis",
+      "due": "2026-03-07"
+     },
+     {
+      "text": "email a photo of the old breaker",
+      "need": [
+       "email",
+       "photo"
+      ],
+      "who": "me",
+      "due": null
+     }
+    ],
+    "rate": 95,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "service call",
+      "need": [
+       "service"
+      ],
+      "price": 60
+     }
+    ],
+    "tax": 7,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "clear-04",
+  "group": "clear",
+  "trade": "carer",
+  "region": "UK",
+  "recorded": "2026-04-21",
+  "say": "Just finished my visit with Mr Pemberton at Flat six, Larch House. I helped him wash and get dressed this morning, made him porridge, and gave him his tablets with a glass of water. He's got a red patch on his left heel that wasn't there last week, so I've put some barrier cream on it. He was a bit low today, he didn't want to talk much. I was with him for an hour and a quarter. The district nurse needs to look at that heel tomorrow, and I'm going to ring his daughter tonight to let her know.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Pemberton",
+     "Pemberton"
+    ],
+    "place": [
+     "Flat 6, Larch House",
+     "Flat 6 Larch House",
+     "6 Larch House"
+    ],
+    "date": "2026-04-21",
+    "hours": 1.25,
+    "work": [
+     {
+      "text": "helped him wash and get dressed",
+      "need": [
+       "wash|dressed"
+      ]
+     },
+     {
+      "text": "made him porridge",
+      "need": [
+       "porridge"
+      ]
+     },
+     {
+      "text": "gave him his tablets",
+      "need": [
+       "tablets"
+      ]
+     },
+     {
+      "text": "put barrier cream on the heel",
+      "need": [
+       "cream"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "red patch on his left heel",
+      "need": [
+       "red",
+       "heel"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "barrier cream",
+      "need": [
+       "cream"
+      ],
+      "qty": null,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "look at the heel",
+      "need": [
+       "look",
+       "heel"
+      ],
+      "who": "district nurse",
+      "due": "2026-04-22"
+     },
+     {
+      "text": "ring his daughter",
+      "need": [
+       "ring",
+       "daughter"
+      ],
+      "who": "me",
+      "due": "2026-04-21"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "he was a bit low",
+      "need": [
+       "low"
+      ]
+     },
+     {
+      "text": "didn't want to talk much",
+      "need": [
+       "talk"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clear-05",
+  "group": "clear",
+  "trade": "gardener",
+  "region": "UK",
+  "recorded": "2026-05-15",
+  "say": "Notes for the Fairbrothers, that's Orchard End on Tanyard Lane. Today I cut the front and back lawns, edged the borders and took down that dead cherry by the shed. The stump's still in, mind. I'll need to hire a grinder for that, sometime in June. Started at eight, knocked off at one. I put down three bags of bark at six pounds fifty a bag. My rate's twenty-eight pounds an hour, and there's fifteen pounds for taking the green waste to the tip. One thing I spotted, the fence panel behind the greenhouse has rotted through at the bottom.",
+  "jobs": [
+   {
+    "customer": [
+     "The Fairbrothers",
+     "Fairbrothers",
+     "Fairbrother"
+    ],
+    "place": [
+     "Orchard End, Tanyard Lane",
+     "Orchard End on Tanyard Lane",
+     "Orchard End",
+     "Tanyard Lane"
+    ],
+    "date": "2026-05-15",
+    "hours": 5,
+    "work": [
+     {
+      "text": "cut the front and back lawns",
+      "need": [
+       "cut",
+       "lawn"
+      ]
+     },
+     {
+      "text": "edged the borders",
+      "need": [
+       "edg",
+       "border"
+      ]
+     },
+     {
+      "text": "took down the dead cherry",
+      "need": [
+       "took",
+       "cherry"
+      ]
+     },
+     {
+      "text": "put down bark",
+      "need": [
+       "bark"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "fence panel has rotted through",
+      "need": [
+       "fence",
+       "rot"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "bark",
+      "need": [
+       "bark"
+      ],
+      "qty": 3,
+      "price": 6.5,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "hire a grinder for the stump",
+      "need": [
+       "grinder"
+      ],
+      "who": "me",
+      "due": "sometime in June"
+     }
+    ],
+    "rate": 28,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "taking green waste to the tip",
+      "need": [
+       "waste"
+      ],
+      "price": 15
+     }
+    ],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "stump is still in",
+      "need": [
+       "stump"
+      ]
+     },
+     {
+      "text": "dead cherry",
+      "need": [
+       "dead",
+       "cherry"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clear-06",
+  "group": "clear",
+  "trade": "site inspector",
+  "region": "UK",
+  "recorded": "2026-06-24",
+  "say": "This is the inspection at Hollins Wharf, plot nine, for Brackendale Homes. Walked round it this afternoon with the site manager, Denise. Checked the roof trusses and the fire stopping on the first floor. The trusses are fine. The fire stopping isn't, there's a gap around the soil pipe you could put your fist through. Also there's no handrail on the temporary stairs, which is a real worry. Denise is going to get the handrail up by the end of the day tomorrow. The gap around the pipe has to be sealed before the plasterers start. I'll write to Brackendale by the end of the week. I was there two and a half hours.",
+  "jobs": [
+   {
+    "customer": [
+     "Brackendale Homes",
+     "Brackendale"
+    ],
+    "place": [
+     "Plot 9, Hollins Wharf",
+     "Hollins Wharf, plot 9",
+     "Hollins Wharf plot 9",
+     "Hollins Wharf"
+    ],
+    "date": "2026-06-24",
+    "hours": 2.5,
+    "work": [
+     {
+      "text": "checked the roof trusses",
+      "need": [
+       "check",
+       "truss"
+      ]
+     },
+     {
+      "text": "checked the fire stopping",
+      "need": [
+       "check",
+       "fire"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "gap around the soil pipe in the fire stopping",
+      "need": [
+       "gap",
+       "pipe"
+      ]
+     },
+     {
+      "text": "no handrail on the temporary stairs",
+      "need": [
+       "handrail",
+       "stairs"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "get the handrail up",
+      "need": [
+       "handrail"
+      ],
+      "who": "Denise",
+      "due": "2026-06-25"
+     },
+     {
+      "text": "seal the gap around the pipe",
+      "need": [
+       "seal"
+      ],
+      "who": null,
+      "due": "before the plasterers start"
+     },
+     {
+      "text": "write to Brackendale",
+      "need": [
+       "write"
+      ],
+      "who": "me",
+      "due": "2026-06-26"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "walked round the site",
+      "need": [
+       "walked"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clear-07",
+  "group": "clear",
+  "trade": "handyman",
+  "region": "US",
+  "recorded": "2026-09-29",
+  "say": "Finished up at the Delgado place, that's forty-one Kettle Creek Road. I hung two interior doors, patched the hole in the laundry room drywall, and put a new handle on the patio slider. The handle ran me twenty-six dollars. They're paying a flat three hundred and forty for the labor. While I was in there I noticed the dryer vent isn't hooked up to anything, it's just blowing lint inside the wall, and that's a fire hazard. Mr Delgado wants that taken care of, so I'm going back next Tuesday to run a proper duct. And his wife is going to pick out the paint color for the patch.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Delgado",
+     "Delgado"
+    ],
+    "place": [
+     "41 Kettle Creek Road"
+    ],
+    "date": null,
+    "hours": null,
+    "work": [
+     {
+      "text": "hung two interior doors",
+      "need": [
+       "hung",
+       "door"
+      ]
+     },
+     {
+      "text": "patched the hole in the drywall",
+      "need": [
+       "patch",
+       "drywall"
+      ]
+     },
+     {
+      "text": "put a new handle on the patio slider",
+      "need": [
+       "handle",
+       "slider"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "dryer vent isn't hooked up, blowing lint inside the wall",
+      "need": [
+       "vent"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "slider handle",
+      "need": [
+       "handle"
+      ],
+      "qty": 1,
+      "price": 26,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "go back to run a proper duct",
+      "need": [
+       "duct"
+      ],
+      "who": "me",
+      "due": "2026-10-06"
+     },
+     {
+      "text": "pick out the paint color",
+      "need": [
+       "paint"
+      ],
+      "who": "Mr Delgado's wife",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": 340,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": [
+     {
+      "text": "interior doors",
+      "need": [
+       "doors"
+      ]
+     },
+     {
+      "text": "hole in the laundry room drywall",
+      "need": [
+       "hole"
+      ]
+     },
+     {
+      "text": "fire hazard",
+      "need": [
+       "fire",
+       "hazard"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "noise-01",
+  "group": "noise",
+  "trade": "roofer",
+  "region": "UK",
+  "recorded": "2026-01-28",
+  "say": "Alright, quick one from the van. I've been up at Saint Aldhelm's church hall on Beacon Hill today, sorting that leak over the kitchen. Six slates had slipped, so I refixed four and replaced two. New slates were nine pounds each. The lead flashing round the chimney has split as well, and I've only taped that up for now. It needs doing properly, I'll book the scaffold for February. Reckon it was five hours up there in total, at thirty-five pounds an hour. The caretaker, Winston, is going to empty the buckets and dry out the ceiling void tomorrow.",
+  "jobs": [
+   {
+    "customer": [
+     "Saint Aldhelm's church hall",
+     "St Aldhelm's church hall",
+     "Saint Aldhelm's",
+     "St Aldhelm's",
+     "St Aldhelms"
+    ],
+    "place": [
+     "Beacon Hill"
+    ],
+    "date": "2026-01-28",
+    "hours": 5,
+    "work": [
+     {
+      "text": "refixed four slates",
+      "need": [
+       "refix"
+      ]
+     },
+     {
+      "text": "replaced two slates",
+      "need": [
+       "replac",
+       "two|slates"
+      ]
+     },
+     {
+      "text": "taped up the lead flashing",
+      "need": [
+       "tap"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "leak over the kitchen",
+      "need": [
+       "leak",
+       "kitchen"
+      ]
+     },
+     {
+      "text": "six slates had slipped",
+      "need": [
+       "slate",
+       "slip"
+      ]
+     },
+     {
+      "text": "lead flashing has split",
+      "need": [
+       "flashing",
+       "split"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "slates",
+      "need": [
+       "slate"
+      ],
+      "qty": 2,
+      "price": 9,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "book the scaffold",
+      "need": [
+       "scaffold"
+      ],
+      "who": "me",
+      "due": "February"
+     },
+     {
+      "text": "empty the buckets",
+      "need": [
+       "bucket"
+      ],
+      "who": "Winston",
+      "due": "2026-01-29"
+     },
+     {
+      "text": "dry out the ceiling void",
+      "need": [
+       "dry"
+      ],
+      "who": "Winston",
+      "due": "2026-01-29"
+     }
+    ],
+    "rate": 35,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "flashing needs doing properly",
+      "need": [
+       "doing",
+       "properly"
+      ]
+     },
+     {
+      "text": "tape",
+      "need": [
+       "tap"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "noise-02",
+  "group": "noise",
+  "trade": "plumber",
+  "region": "US",
+  "recorded": "2026-02-05",
+  "say": "Hey, this is for the invoice on Rosalind Teague, twenty-nine Harbor Loop. Kitchen sink was backing up into the dishwasher. I snaked the drain about thirty feet and pulled out a wad of grease and a spoon. Then I put in a new trap, fourteen dollars, and a new garbage disposal, that one was one hundred sixty-five dollars. Labor is two hours at one ten an hour. That was on Tuesday, by the way. She's got galvanized pipe under the house and it's corroding pretty bad. I'll put together a quote for that and get it to her by the end of the month.",
+  "jobs": [
+   {
+    "customer": [
+     "Rosalind Teague",
+     "Rosalind Teeg",
+     "Rosalind Teigue",
+     "Teague",
+     "Rosalind"
+    ],
+    "place": [
+     "29 Harbor Loop",
+     "29 Harbour Loop"
+    ],
+    "date": "2026-02-03",
+    "hours": 2,
+    "work": [
+     {
+      "text": "snaked the drain",
+      "need": [
+       "snak",
+       "drain"
+      ]
+     },
+     {
+      "text": "put in a new trap",
+      "need": [
+       "trap"
+      ]
+     },
+     {
+      "text": "put in a new garbage disposal",
+      "need": [
+       "disposal"
+      ]
+     },
+     {
+      "text": "pulled out a wad of grease",
+      "need": [
+       "grease"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "kitchen sink backing up into the dishwasher",
+      "need": [
+       "sink",
+       "back"
+      ]
+     },
+     {
+      "text": "galvanized pipe is corroding",
+      "need": [
+       "pipe",
+       "corrod"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "trap",
+      "need": [
+       "trap"
+      ],
+      "qty": 1,
+      "price": 14,
+      "each": false
+     },
+     {
+      "name": "garbage disposal",
+      "need": [
+       "disposal"
+      ],
+      "qty": 1,
+      "price": 165,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "put together a quote for the pipe",
+      "need": [
+       "quote"
+      ],
+      "who": "me",
+      "due": "2026-02-28"
+     }
+    ],
+    "rate": 110,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "noise-03",
+  "group": "noise",
+  "trade": "tiler",
+  "region": "UK",
+  "recorded": "2026-03-20",
+  "say": "Friday, half past four, just loading up. I've done day one in the bathroom at Gareth Penhale's, seven Slipway Cottages. Took the old tiles off, boarded the shower wall and got the first four rows on. Used two tubs of adhesive at twenty-two pounds a tub and one roll of waterproof tape. The floor's not level, it drops about an inch towards the door, so I'm going to have to put a levelling compound down on Monday before I can carry on. Gareth has to choose the grout colour this weekend. I started at eight and stopped at four with no lunch.",
+  "jobs": [
+   {
+    "customer": [
+     "Gareth Penhale",
+     "Gareth Penhail",
+     "Penhale",
+     "Gareth"
+    ],
+    "place": [
+     "7 Slipway Cottages"
+    ],
+    "date": "2026-03-20",
+    "hours": 8,
+    "work": [
+     {
+      "text": "took the old tiles off",
+      "need": [
+       "old",
+       "tile"
+      ]
+     },
+     {
+      "text": "boarded the shower wall",
+      "need": [
+       "board",
+       "shower"
+      ]
+     },
+     {
+      "text": "put the first four rows of tiles on",
+      "need": [
+       "rows"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "floor is not level",
+      "need": [
+       "floor",
+       "level"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "adhesive",
+      "need": [
+       "adhesive"
+      ],
+      "qty": 2,
+      "price": 22,
+      "each": true
+     },
+     {
+      "name": "waterproof tape",
+      "need": [
+       "tape"
+      ],
+      "qty": 1,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "put levelling compound down",
+      "need": [
+       "level",
+       "compound"
+      ],
+      "who": "me",
+      "due": "2026-03-23"
+     },
+     {
+      "text": "choose the grout colour",
+      "need": [
+       "grout"
+      ],
+      "who": "Gareth",
+      "due": "this weekend"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "noise-04",
+  "group": "noise",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-05-07",
+  "say": "Can you hear me over this extractor? Right. End of tenancy clean, eleven B Marlowe Terrace, for Tideway Lettings. I scrubbed the oven, defrosted the freezer, washed the skirting boards and shampooed the carpet in the big bedroom. There's a burn mark on the kitchen worktop and a cracked tile behind the loo, neither of those was me. It took six hours in the end. It's a set price of one hundred and eighty pounds plus twelve pounds for parking. VAT is twenty percent. I need to drop the keys back at their office first thing tomorrow. Someone from Tideway has got to sort the smoke alarm, it was hanging off the ceiling.",
+  "jobs": [
+   {
+    "customer": [
+     "Tideway Lettings",
+     "Tideway"
+    ],
+    "place": [
+     "11B Marlowe Terrace",
+     "11 B Marlowe Terrace"
+    ],
+    "date": null,
+    "hours": 6,
+    "work": [
+     {
+      "text": "scrubbed the oven",
+      "need": [
+       "scrub",
+       "oven"
+      ]
+     },
+     {
+      "text": "defrosted the freezer",
+      "need": [
+       "defrost",
+       "freezer"
+      ]
+     },
+     {
+      "text": "washed the skirting boards",
+      "need": [
+       "wash",
+       "skirting"
+      ]
+     },
+     {
+      "text": "shampooed the carpet",
+      "need": [
+       "shampoo",
+       "carpet"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "burn mark on the kitchen worktop",
+      "need": [
+       "burn",
+       "worktop"
+      ]
+     },
+     {
+      "text": "cracked tile behind the loo",
+      "need": [
+       "crack",
+       "tile"
+      ]
+     },
+     {
+      "text": "smoke alarm hanging off the ceiling",
+      "need": [
+       "smoke",
+       "alarm"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "drop the keys back at the office",
+      "need": [
+       "keys"
+      ],
+      "who": "me",
+      "due": "2026-05-08"
+     },
+     {
+      "text": "sort the smoke alarm",
+      "need": [
+       "sort",
+       "alarm"
+      ],
+      "who": "Tideway",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": 180,
+    "fees": [
+     {
+      "name": "parking",
+      "need": [
+       "parking"
+      ],
+      "price": 12
+     }
+    ],
+    "tax": 20,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "end of tenancy clean",
+      "need": [
+       "tenancy"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "noise-05",
+  "group": "noise",
+  "trade": "mechanic",
+  "region": "US",
+  "recorded": "2026-07-16",
+  "say": "Okay, shop's loud today, bear with me. This is the mobile job for Lonnie Baskerville, his white pickup, out at the Cedar Flats feed store. I drove over there this morning because it wouldn't start. Battery was dead and one of the terminals was all corroded. I cleaned the terminals and put in a new battery, a hundred and thirty-five dollars. Also changed the oil, used six quarts, and that was eight dollars a quart. Mileage charge is twenty-five bucks. The front brake pads are getting real thin, so Lonnie needs to bring it in to the shop in the next couple of weeks. I'm going to order the pads today.",
+  "jobs": [
+   {
+    "customer": [
+     "Lonnie Baskerville",
+     "Lonny Baskerville",
+     "Baskerville",
+     "Lonnie"
+    ],
+    "place": [
+     "Cedar Flats feed store",
+     "Cedar Flats"
+    ],
+    "date": "2026-07-16",
+    "hours": null,
+    "work": [
+     {
+      "text": "cleaned the terminals",
+      "need": [
+       "clean",
+       "terminal"
+      ]
+     },
+     {
+      "text": "put in a new battery",
+      "need": [
+       "battery"
+      ]
+     },
+     {
+      "text": "changed the oil",
+      "need": [
+       "chang",
+       "oil"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "truck wouldn't start",
+      "need": [
+       "start"
+      ]
+     },
+     {
+      "text": "battery was dead",
+      "need": [
+       "battery",
+       "dead"
+      ]
+     },
+     {
+      "text": "terminal corroded",
+      "need": [
+       "terminal",
+       "corrod"
+      ]
+     },
+     {
+      "text": "front brake pads getting thin",
+      "need": [
+       "brake",
+       "thin"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "battery",
+      "need": [
+       "battery"
+      ],
+      "qty": 1,
+      "price": 135,
+      "each": false
+     },
+     {
+      "name": "oil",
+      "need": [
+       "oil|quart"
+      ],
+      "qty": 6,
+      "price": 8,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "bring the truck in to the shop",
+      "need": [
+       "bring"
+      ],
+      "who": "Lonnie",
+      "due": "in the next couple of weeks"
+     },
+     {
+      "text": "order the brake pads",
+      "need": [
+       "order",
+       "pads"
+      ],
+      "who": "me",
+      "due": "2026-07-16"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "mileage",
+      "need": [
+       "mileage"
+      ],
+      "price": 25
+     }
+    ],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "noise-06",
+  "group": "noise",
+  "trade": "carer",
+  "region": "UK",
+  "recorded": "2026-10-12",
+  "say": "Evening call with Mrs Olufemi, Bramble Court, number seventeen. It's Monday the twelfth. She'd not eaten her lunch, it was still on the side, so I warmed up some soup and sat with her while she had it. I changed her bedding, emptied the commode and checked her blood sugar, which was eleven point two. The key safe is jammed, I had to knock on the neighbour's door to get in. Could the office get a locksmith out this week, please? I was there forty-five minutes. She's running out of the medium gloves too, so I'll bring a box on Wednesday.",
+  "jobs": [
+   {
+    "customer": [
+     "Mrs Olufemi",
+     "Olufemi"
+    ],
+    "place": [
+     "17 Bramble Court",
+     "Bramble Court number 17",
+     "Bramble Court"
+    ],
+    "date": "2026-10-12",
+    "hours": 0.75,
+    "work": [
+     {
+      "text": "warmed up some soup",
+      "need": [
+       "soup"
+      ]
+     },
+     {
+      "text": "changed her bedding",
+      "need": [
+       "chang",
+       "bed"
+      ]
+     },
+     {
+      "text": "emptied the commode",
+      "need": [
+       "commode"
+      ]
+     },
+     {
+      "text": "checked her blood sugar",
+      "need": [
+       "check",
+       "blood"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "had not eaten her lunch",
+      "need": [
+       "eaten|lunch"
+      ]
+     },
+     {
+      "text": "key safe is jammed",
+      "need": [
+       "key",
+       "jam"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "get a locksmith out",
+      "need": [
+       "locksmith"
+      ],
+      "who": "the office",
+      "due": "this week"
+     },
+     {
+      "text": "bring a box of gloves",
+      "need": [
+       "bring"
+      ],
+      "who": "me",
+      "due": "2026-10-14"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "sat with her",
+      "need": [
+       "sat"
+      ]
+     },
+     {
+      "text": "running out of medium gloves",
+      "need": [
+       "gloves"
+      ]
+     },
+     {
+      "text": "blood sugar was eleven point two",
+      "need": [
+       "sugar"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "noise-07",
+  "group": "noise",
+  "trade": "carpenter",
+  "region": "UK",
+  "recorded": "2026-11-19",
+  "say": "Hold on, let me shut this door. Okay. Kitchen for Priya Wadsworth at the Old Forge, Netherby. Been here since Tuesday but this is just today's note. Fitted the last three wall units, hung all the doors and cut the hole for the hob. Seven hours today at forty-two pounds an hour. I used a box of hinges, that was thirty-six pounds, and some soft-close runners, I've not got the receipt for those yet. One of the end panels came with a big scratch down it, so I need to ring the supplier in the morning. Then the electrician, Tomasz, is connecting the hob next Wednesday.",
+  "jobs": [
+   {
+    "customer": [
+     "Priya Wadsworth",
+     "Pria Wadsworth",
+     "Wadsworth",
+     "Priya"
+    ],
+    "place": [
+     "The Old Forge, Netherby",
+     "Old Forge, Netherby",
+     "The Old Forge",
+     "Old Forge"
+    ],
+    "date": "2026-11-19",
+    "hours": 7,
+    "work": [
+     {
+      "text": "fitted the last three wall units",
+      "need": [
+       "fit",
+       "units"
+      ]
+     },
+     {
+      "text": "hung the doors",
+      "need": [
+       "hung",
+       "door"
+      ]
+     },
+     {
+      "text": "cut the hole for the hob",
+      "need": [
+       "cut",
+       "hob"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "end panel came with a big scratch",
+      "need": [
+       "panel",
+       "scratch"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "hinges",
+      "need": [
+       "hinge"
+      ],
+      "qty": 1,
+      "price": 36,
+      "each": false
+     },
+     {
+      "name": "soft-close runners",
+      "need": [
+       "runner"
+      ],
+      "qty": null,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "ring the supplier",
+      "need": [
+       "ring",
+       "supplier"
+      ],
+      "who": "me",
+      "due": "2026-11-20"
+     },
+     {
+      "text": "connect the hob",
+      "need": [
+       "connect",
+       "hob"
+      ],
+      "who": "Tomasz",
+      "due": "2026-11-25"
+     }
+    ],
+    "rate": 42,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "haven't got the receipt yet",
+      "need": [
+       "receipt"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "accent-01",
+  "group": "accent",
+  "trade": "electrician",
+  "region": "UK",
+  "recorded": "2026-01-22",
+  "say": "Afternoon. Job at the Copper Kettle cafe, sixty-three Station Parade. They rang because half the downstairs lights were out. I traced it to a junction box above the counter where the connections had burned. I remade that joint, put a new box on, four pounds fifty, and changed five of the downlights at seven pounds each. That was today, ten o'clock till half past one. Labour is forty pounds an hour. The emergency light over the back door failed its test, so that'll need replacing. The owner, Francesca, wants to get another price first, she'll let me know by next Friday.",
+  "jobs": [
+   {
+    "customer": [
+     "Copper Kettle cafe",
+     "The Copper Kettle cafe",
+     "Copper Kettle"
+    ],
+    "place": [
+     "63 Station Parade"
+    ],
+    "date": "2026-01-22",
+    "hours": 3.5,
+    "work": [
+     {
+      "text": "traced the fault to a junction box",
+      "need": [
+       "trac",
+       "junction"
+      ]
+     },
+     {
+      "text": "remade the joint",
+      "need": [
+       "remade",
+       "joint"
+      ]
+     },
+     {
+      "text": "put a new junction box on",
+      "need": [
+       "box"
+      ]
+     },
+     {
+      "text": "changed five downlights",
+      "need": [
+       "chang",
+       "downlight"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "half the downstairs lights were out",
+      "need": [
+       "lights",
+       "out"
+      ]
+     },
+     {
+      "text": "connections in the junction box had burned",
+      "need": [
+       "connection",
+       "burn"
+      ]
+     },
+     {
+      "text": "emergency light failed its test",
+      "need": [
+       "emergency",
+       "fail"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "junction box",
+      "need": [
+       "box"
+      ],
+      "qty": 1,
+      "price": 4.5,
+      "each": false
+     },
+     {
+      "name": "downlights",
+      "need": [
+       "downlight"
+      ],
+      "qty": 5,
+      "price": 7,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "replace the emergency light",
+      "need": [
+       "replac"
+      ],
+      "who": null,
+      "due": null
+     },
+     {
+      "text": "let me know about the emergency light",
+      "need": [
+       "know"
+      ],
+      "who": "Francesca",
+      "due": "2026-01-30"
+     }
+    ],
+    "rate": 40,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "get another price",
+      "need": [
+       "price"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "accent-02",
+  "group": "accent",
+  "trade": "painter",
+  "region": "US",
+  "recorded": "2026-02-24",
+  "say": "Hi there, this is my note for the Birchwood Senior Center on Lowell Avenue. We finished the hallway yesterday. We sanded the trim, primed the water stains and put two coats of eggshell on the walls. I went through five gallons of paint at thirty-two dollars a gallon. The whole hallway is a fixed bid, nine hundred and fifty dollars. Now, there is still a damp spot by the drinking fountain, and it will come back through the paint if nobody fixes the pipe. Their maintenance man, Alvin, is going to open the wall next week. Then I will touch up the paint.",
+  "jobs": [
+   {
+    "customer": [
+     "Birchwood Senior Center",
+     "Birchwood Senior Centre",
+     "Birchwood"
+    ],
+    "place": [
+     "Lowell Avenue"
+    ],
+    "date": "2026-02-23",
+    "hours": null,
+    "work": [
+     {
+      "text": "sanded the trim",
+      "need": [
+       "sand",
+       "trim"
+      ]
+     },
+     {
+      "text": "primed the water stains",
+      "need": [
+       "prim",
+       "stain"
+      ]
+     },
+     {
+      "text": "put two coats of eggshell on the walls",
+      "need": [
+       "coats"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "damp spot by the drinking fountain",
+      "need": [
+       "damp"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "paint",
+      "need": [
+       "paint"
+      ],
+      "qty": 5,
+      "price": 32,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "open the wall",
+      "need": [
+       "open",
+       "wall"
+      ],
+      "who": "Alvin",
+      "due": "next week"
+     },
+     {
+      "text": "touch up the paint",
+      "need": [
+       "touch",
+       "paint"
+      ],
+      "who": "me",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": 950,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": [
+     {
+      "text": "water stains",
+      "need": [
+       "water",
+       "stain"
+      ]
+     },
+     {
+      "text": "fix the pipe",
+      "need": [
+       "pipe"
+      ]
+     },
+     {
+      "text": "finished the hallway",
+      "need": [
+       "hallway"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "accent-03",
+  "group": "accent",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-04-14",
+  "say": "Hello, I am at Mister Sandhu's house, one hundred and four Vicarage Road. The toilet upstairs was running all the time and the floor was wet. I changed the fill valve, nineteen pounds, and I put a new washer on the cistern bolt, that is only sixty pence. Then I checked the water meter and it has stopped spinning, so that is good. One and a half hours. I charge a forty pound call-out and then thirty-six pounds an hour. The floorboards beside the toilet are soft, he must get a joiner to look at them soon. I have to send him the guarantee paper for the valve tonight.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Sandhu",
+     "Mister Sandhu",
+     "Sandhu"
+    ],
+    "place": [
+     "104 Vicarage Road"
+    ],
+    "date": null,
+    "hours": 1.5,
+    "work": [
+     {
+      "text": "changed the fill valve",
+      "need": [
+       "chang",
+       "valve"
+      ]
+     },
+     {
+      "text": "put a new washer on the cistern bolt",
+      "need": [
+       "washer"
+      ]
+     },
+     {
+      "text": "checked the water meter",
+      "need": [
+       "check",
+       "meter"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "toilet running all the time",
+      "need": [
+       "toilet",
+       "running"
+      ]
+     },
+     {
+      "text": "floor was wet",
+      "need": [
+       "floor",
+       "wet"
+      ]
+     },
+     {
+      "text": "floorboards beside the toilet are soft",
+      "need": [
+       "floorboard",
+       "soft"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "fill valve",
+      "need": [
+       "valve"
+      ],
+      "qty": 1,
+      "price": 19,
+      "each": false
+     },
+     {
+      "name": "washer",
+      "need": [
+       "washer"
+      ],
+      "qty": 1,
+      "price": 0.6,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "get a joiner to look at the floorboards",
+      "need": [
+       "joiner"
+      ],
+      "who": "Mr Sandhu",
+      "due": "soon"
+     },
+     {
+      "text": "send the guarantee for the valve",
+      "need": [
+       "guarantee"
+      ],
+      "who": "me",
+      "due": "2026-04-14"
+     }
+    ],
+    "rate": 36,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "call-out",
+      "need": [
+       "call"
+      ],
+      "price": 40
+     }
+    ],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "accent-04",
+  "group": "accent",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-06-08",
+  "say": "Good evening, Ana here. Today I was at the Harcourt family house, two Lime Kiln Close, from one o'clock until four. I cleaned the three bathrooms, I ironed the shirts and I washed the inside of the windows downstairs. I am sorry, I broke a small blue vase in the hall. I told Mrs Harcourt and she was very kind about it. The vacuum cleaner has no suction, I think the filter is blocked, so please can somebody buy a new filter before my next visit. I charge sixteen pounds an hour. Next time I will do the fridge.",
+  "jobs": [
+   {
+    "customer": [
+     "The Harcourt family",
+     "Harcourt family",
+     "Mrs Harcourt",
+     "Harcourt"
+    ],
+    "place": [
+     "2 Lime Kiln Close",
+     "2 Limekiln Close"
+    ],
+    "date": "2026-06-08",
+    "hours": 3,
+    "work": [
+     {
+      "text": "cleaned the three bathrooms",
+      "need": [
+       "clean",
+       "bathroom"
+      ]
+     },
+     {
+      "text": "ironed the shirts",
+      "need": [
+       "iron",
+       "shirt"
+      ]
+     },
+     {
+      "text": "washed the inside of the windows",
+      "need": [
+       "wash",
+       "window"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "broke a small blue vase",
+      "need": [
+       "vase"
+      ]
+     },
+     {
+      "text": "vacuum cleaner has no suction",
+      "need": [
+       "vacuum",
+       "suction"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "buy a new filter",
+      "need": [
+       "buy",
+       "filter"
+      ],
+      "who": null,
+      "due": "before my next visit"
+     },
+     {
+      "text": "do the fridge",
+      "need": [
+       "fridge"
+      ],
+      "who": "me",
+      "due": "next time"
+     }
+    ],
+    "rate": 16,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "filter is blocked",
+      "need": [
+       "filter",
+       "block"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "accent-05",
+  "group": "accent",
+  "trade": "landscaper",
+  "region": "US",
+  "recorded": "2026-08-11",
+  "say": "Good morning. This is about Wednesday last week, I forgot to make the note. Customer is Harriet Boone, eighty-five Saddle Ridge Lane. We dug the trench along the driveway, laid forty feet of drain pipe and covered it with gravel. The pipe was two dollars a foot. The gravel was one hundred ten dollars for the load. We found an old sprinkler line, it was broken already, full of roots. I capped it. Total time was nine hours. Harriet asked about sod for the front, so I need to measure that on Thursday. My cousin Ramiro will pick up the rented trencher and return it tomorrow.",
+  "jobs": [
+   {
+    "customer": [
+     "Harriet Boone",
+     "Harriet Boon",
+     "Boone",
+     "Harriet"
+    ],
+    "place": [
+     "85 Saddle Ridge Lane"
+    ],
+    "date": "2026-08-05",
+    "hours": 9,
+    "work": [
+     {
+      "text": "dug the trench along the driveway",
+      "need": [
+       "dug",
+       "trench"
+      ]
+     },
+     {
+      "text": "laid forty feet of drain pipe",
+      "need": [
+       "laid",
+       "pipe"
+      ]
+     },
+     {
+      "text": "covered it with gravel",
+      "need": [
+       "gravel"
+      ]
+     },
+     {
+      "text": "capped the old sprinkler line",
+      "need": [
+       "cap"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "old sprinkler line was broken, full of roots",
+      "need": [
+       "sprinkler",
+       "broken"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "drain pipe",
+      "need": [
+       "pipe"
+      ],
+      "qty": 40,
+      "price": 2,
+      "each": true
+     },
+     {
+      "name": "gravel",
+      "need": [
+       "gravel"
+      ],
+      "qty": null,
+      "price": 110,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "measure the front for sod",
+      "need": [
+       "measure"
+      ],
+      "who": "me",
+      "due": "2026-08-13"
+     },
+     {
+      "text": "return the rented trencher",
+      "need": [
+       "trencher"
+      ],
+      "who": "Ramiro",
+      "due": "2026-08-12"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "accent-06",
+  "group": "accent",
+  "trade": "locksmith",
+  "region": "UK",
+  "recorded": "2026-09-17",
+  "say": "Now then, this was a lockout for a Mister Cadwallader, nine Chapel Bank. Got the shout about seven this morning, he'd snapped his key off in the front door. I drew out the broken bit, but the cylinder was knackered, so I fitted a new one, anti-snap, forty-five quid, and cut him two spare keys at five quid each. I was only there an hour. It's eighty for the emergency call-out and fifty quid an hour on top of that. Back door's only got the one bolt on it and it's loose. He'd like that upgraded, so I'll give him a ring in two weeks.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Cadwallader",
+     "Mister Cadwallader",
+     "Cadwallader",
+     "Cadwalader"
+    ],
+    "place": [
+     "9 Chapel Bank"
+    ],
+    "date": "2026-09-17",
+    "hours": 1,
+    "work": [
+     {
+      "text": "drew out the broken key",
+      "need": [
+       "drew",
+       "broken"
+      ]
+     },
+     {
+      "text": "fitted a new cylinder",
+      "need": [
+       "fit",
+       "cylinder|new"
+      ]
+     },
+     {
+      "text": "cut two spare keys",
+      "need": [
+       "cut",
+       "key"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "key snapped off in the front door",
+      "need": [
+       "snap",
+       "key"
+      ]
+     },
+     {
+      "text": "cylinder was knackered",
+      "need": [
+       "cylinder",
+       "knackered"
+      ]
+     },
+     {
+      "text": "back door bolt is loose",
+      "need": [
+       "bolt",
+       "loose"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "anti-snap cylinder",
+      "need": [
+       "cylinder"
+      ],
+      "qty": 1,
+      "price": 45,
+      "each": false
+     },
+     {
+      "name": "spare keys",
+      "need": [
+       "key"
+      ],
+      "qty": 2,
+      "price": 5,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "ring him about upgrading the back door",
+      "need": [
+       "ring"
+      ],
+      "who": "me",
+      "due": "2026-10-01"
+     }
+    ],
+    "rate": 50,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "emergency call-out",
+      "need": [
+       "call"
+      ],
+      "price": 80
+     }
+    ],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "lockout",
+      "need": [
+       "lockout"
+      ]
+     },
+     {
+      "text": "upgrade the back door bolt",
+      "need": [
+       "upgrad"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "accent-07",
+  "group": "accent",
+  "trade": "pest controller",
+  "region": "US",
+  "recorded": "2026-12-09",
+  "say": "Alrighty, Wednesday afternoon, just wrapped up at Tillman's Bakery, five twenty Depot Street. They been seeing mice in the flour room. I set eight snap traps and sealed up a gap under the loading door with steel wool. Traps are three dollars each. I found droppings behind the mixer and a chewed bag of sugar. The night crew has got to quit propping that door open, I already told the manager. I'll come back on Monday to check the traps. It's a flat one seventy-five for the treatment, that's dollars, and tax on top is six and a half percent.",
+  "jobs": [
+   {
+    "customer": [
+     "Tillman's Bakery",
+     "Tillmans Bakery",
+     "Tilman's Bakery",
+     "Tillman's"
+    ],
+    "place": [
+     "520 Depot Street"
+    ],
+    "date": "2026-12-09",
+    "hours": null,
+    "work": [
+     {
+      "text": "set eight snap traps",
+      "need": [
+       "set",
+       "trap"
+      ]
+     },
+     {
+      "text": "sealed up a gap under the loading door",
+      "need": [
+       "seal",
+       "gap"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "mice in the flour room",
+      "need": [
+       "mice"
+      ]
+     },
+     {
+      "text": "droppings behind the mixer",
+      "need": [
+       "dropping"
+      ]
+     },
+     {
+      "text": "chewed bag of sugar",
+      "need": [
+       "chew"
+      ]
+     },
+     {
+      "text": "night crew propping the door open",
+      "need": [
+       "propping"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "snap traps",
+      "need": [
+       "trap"
+      ],
+      "qty": 8,
+      "price": 3,
+      "each": true
+     },
+     {
+      "name": "steel wool",
+      "need": [
+       "steel",
+       "wool"
+      ],
+      "qty": null,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "check the traps",
+      "need": [
+       "check",
+       "trap"
+      ],
+      "who": "me",
+      "due": "2026-12-14"
+     }
+    ],
+    "rate": null,
+    "fixed": 175,
+    "fees": [],
+    "tax": 6.5,
+    "currency": "USD",
+    "optional": [
+     {
+      "text": "quit propping the door open",
+      "need": [
+       "quit"
+      ]
+     },
+     {
+      "text": "gap under the loading door",
+      "need": [
+       "gap"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fast-01",
+  "group": "fast",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-01-09",
+  "say": "Right, quick as I can because I'm on a yellow line. Mrs Winterbourne, thirty-one Dovecote Avenue, leaking shower. The seal on the tray had gone and it was dripping through to the dining room ceiling. I raked out the old silicone, resealed the lot and changed the shower hose. Hose was twelve pounds, silicone was eight. An hour and three quarters today at forty-four pounds an hour. The ceiling's stained but it's sound. Her son's painting that himself at the weekend. I've got to go back next Monday and run the shower for ten minutes to make sure it's holding.",
+  "jobs": [
+   {
+    "customer": [
+     "Mrs Winterbourne",
+     "Winterbourne",
+     "Winterborne",
+     "Winterbourn"
+    ],
+    "place": [
+     "31 Dovecote Avenue",
+     "31 Dovecot Avenue"
+    ],
+    "date": "2026-01-09",
+    "hours": 1.75,
+    "work": [
+     {
+      "text": "raked out the old silicone",
+      "need": [
+       "rak",
+       "silicone"
+      ]
+     },
+     {
+      "text": "resealed the shower tray",
+      "need": [
+       "reseal"
+      ]
+     },
+     {
+      "text": "changed the shower hose",
+      "need": [
+       "chang",
+       "hose"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "leaking shower",
+      "need": [
+       "leak",
+       "shower"
+      ]
+     },
+     {
+      "text": "seal on the tray had gone",
+      "need": [
+       "seal",
+       "gone"
+      ]
+     },
+     {
+      "text": "dripping through to the dining room ceiling",
+      "need": [
+       "drip",
+       "ceiling"
+      ]
+     },
+     {
+      "text": "ceiling is stained",
+      "need": [
+       "ceiling",
+       "stain"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "shower hose",
+      "need": [
+       "hose"
+      ],
+      "qty": 1,
+      "price": 12,
+      "each": false
+     },
+     {
+      "name": "silicone",
+      "need": [
+       "silicone"
+      ],
+      "qty": null,
+      "price": 8,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "paint the ceiling",
+      "need": [
+       "paint"
+      ],
+      "who": "Mrs Winterbourne's son",
+      "due": "at the weekend"
+     },
+     {
+      "text": "go back and run the shower",
+      "need": [
+       "run",
+       "shower"
+      ],
+      "who": "me",
+      "due": "2026-01-12"
+     }
+    ],
+    "rate": 44,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "fast-02",
+  "group": "fast",
+  "trade": "hvac technician",
+  "region": "US",
+  "recorded": "2026-03-31",
+  "say": "Service ticket for Gus Lindqvist, seven oh two Pinecrest Court, came in this morning, no heat upstairs. I pulled the panel, cleaned the flame sensor, swapped the ignitor and changed both filters. Ignitor's fifty-eight dollars, filters are eleven dollars each. Two and a quarter hours. Diagnostic fee's eighty-nine dollars. The blower motor's noisy, bearings are on their way out, he knows about it. I'm supposed to send him a price on a new motor by Friday, and he's gonna check whether his warranty's still good. Labor's a hundred and five an hour. That's it, I'm heading to lunch.",
+  "jobs": [
+   {
+    "customer": [
+     "Gus Lindqvist",
+     "Gus Lindquist",
+     "Lindqvist",
+     "Lindquist",
+     "Gus"
+    ],
+    "place": [
+     "702 Pinecrest Court",
+     "702 Pine Crest Court"
+    ],
+    "date": "2026-03-31",
+    "hours": 2.25,
+    "work": [
+     {
+      "text": "cleaned the flame sensor",
+      "need": [
+       "clean",
+       "sensor"
+      ]
+     },
+     {
+      "text": "swapped the ignitor",
+      "need": [
+       "swap",
+       "ignit"
+      ]
+     },
+     {
+      "text": "changed both filters",
+      "need": [
+       "chang",
+       "filter"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "no heat upstairs",
+      "need": [
+       "no",
+       "heat"
+      ]
+     },
+     {
+      "text": "blower motor is noisy",
+      "need": [
+       "motor",
+       "nois"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "ignitor",
+      "need": [
+       "ignit"
+      ],
+      "qty": 1,
+      "price": 58,
+      "each": false
+     },
+     {
+      "name": "filters",
+      "need": [
+       "filter"
+      ],
+      "qty": 2,
+      "price": 11,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "send a price on a new motor",
+      "need": [
+       "send",
+       "price"
+      ],
+      "who": "me",
+      "due": "2026-04-03"
+     },
+     {
+      "text": "check whether the warranty is still good",
+      "need": [
+       "warranty"
+      ],
+      "who": "Gus",
+      "due": null
+     }
+    ],
+    "rate": 105,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "diagnostic fee",
+      "need": [
+       "diagnostic"
+      ],
+      "price": 89
+     }
+    ],
+    "tax": null,
+    "currency": "USD",
+    "optional": [
+     {
+      "text": "pulled the panel",
+      "need": [
+       "panel"
+      ]
+     },
+     {
+      "text": "bearings on their way out",
+      "need": [
+       "bearing"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fast-03",
+  "group": "fast",
+  "trade": "window cleaner",
+  "region": "UK",
+  "recorded": "2026-04-23",
+  "say": "Thursday round, this one's just for the Merrivale Hotel, sea front, they want it wrote up separate. Did all the front windows, the conservatory roof and the glass in the lobby. Two panes on the second floor have blown, all misted up inside. And some clown's parked a skip under the fire escape so I couldn't get at the east side. Manager's called Rupert, he's having the skip shifted by Tuesday, and I'll come back and finish the east side next Thursday. It's ninety-five pounds for the job, no VAT on it, and I need paying by the end of the month because he's already late with the last one.",
+  "jobs": [
+   {
+    "customer": [
+     "Merrivale Hotel",
+     "The Merrivale Hotel",
+     "Merrivale"
+    ],
+    "place": [
+     "sea front",
+     "seafront",
+     "the sea front"
+    ],
+    "date": "2026-04-23",
+    "hours": null,
+    "work": [
+     {
+      "text": "cleaned the front windows",
+      "need": [
+       "front",
+       "window"
+      ]
+     },
+     {
+      "text": "cleaned the conservatory roof",
+      "need": [
+       "conservatory"
+      ]
+     },
+     {
+      "text": "cleaned the glass in the lobby",
+      "need": [
+       "glass|lobby"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "two panes on the second floor have blown",
+      "need": [
+       "pane",
+       "blown"
+      ]
+     },
+     {
+      "text": "skip parked under the fire escape, couldn't get at the east side",
+      "need": [
+       "skip"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "have the skip shifted",
+      "need": [
+       "skip",
+       "shift"
+      ],
+      "who": "Rupert",
+      "due": "2026-04-28"
+     },
+     {
+      "text": "come back and finish the east side",
+      "need": [
+       "finish",
+       "east"
+      ],
+      "who": "me",
+      "due": "2026-04-30"
+     }
+    ],
+    "rate": null,
+    "fixed": 95,
+    "fees": [],
+    "tax": 0,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "needs paying by the end of the month",
+      "need": [
+       "paying"
+      ]
+     },
+     {
+      "text": "late with the last payment",
+      "need": [
+       "late"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fast-04",
+  "group": "fast",
+  "trade": "handyman",
+  "region": "UK",
+  "recorded": "2026-07-07",
+  "say": "Two seconds, let me find my list. Yeah, so, Beatrix Lomax, fifty-eight Tollgate Road, all done this afternoon. I've put up four shelves in the study, fixed the squeaky stair, rehung the bathroom door and mounted the telly. Brackets were three pounds fifty each and I used eight. Bracket for the telly was twenty-four pounds. Three hours at twenty-five pounds an hour, parking was six pounds. The stair wasn't the only one, by the way, there's a cracked tread further up and it's going to go. I'm bringing a new tread on the sixteenth. She's emptying the understairs cupboard on Sunday.",
+  "jobs": [
+   {
+    "customer": [
+     "Beatrix Lomax",
+     "Beatrix Lomacks",
+     "Lomax",
+     "Beatrix"
+    ],
+    "place": [
+     "58 Tollgate Road"
+    ],
+    "date": "2026-07-07",
+    "hours": 3,
+    "work": [
+     {
+      "text": "put up four shelves",
+      "need": [
+       "shelves"
+      ]
+     },
+     {
+      "text": "fixed the squeaky stair",
+      "need": [
+       "fix",
+       "stair"
+      ]
+     },
+     {
+      "text": "rehung the bathroom door",
+      "need": [
+       "rehung",
+       "door"
+      ]
+     },
+     {
+      "text": "mounted the telly",
+      "need": [
+       "mount",
+       "telly"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "squeaky stair",
+      "need": [
+       "squeaky"
+      ]
+     },
+     {
+      "text": "cracked tread further up the stairs",
+      "need": [
+       "crack",
+       "tread"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "shelf brackets",
+      "need": [
+       "bracket"
+      ],
+      "qty": 8,
+      "price": 3.5,
+      "each": true
+     },
+     {
+      "name": "telly bracket",
+      "need": [
+       "bracket",
+       "telly"
+      ],
+      "qty": 1,
+      "price": 24,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "bring a new tread",
+      "need": [
+       "tread"
+      ],
+      "who": "me",
+      "due": "2026-07-16"
+     },
+     {
+      "text": "empty the understairs cupboard",
+      "need": [
+       "cupboard"
+      ],
+      "who": "Beatrix",
+      "due": "2026-07-12"
+     }
+    ],
+    "rate": 25,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "parking",
+      "need": [
+       "parking"
+      ],
+      "price": 6
+     }
+    ],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "fast-05",
+  "group": "fast",
+  "trade": "site inspector",
+  "region": "US",
+  "recorded": "2026-08-26",
+  "say": "Field report, Westbrook Library extension, client is Carrow County. On site at seven thirty, off at eleven. I checked the footing forms, measured the rebar spacing and looked at the silt fence. Rebar's at eighteen inches in the north footing and the drawings say twelve, so that's a fail. Silt fence is down along the creek side. The contractor, Bolt and Baker, has to fix the rebar before the pour on Friday, no exceptions. I'm sending the county the photos tonight and I'll reinspect tomorrow morning. Also, they've got no first aid kit in the trailer, I told the foreman.",
+  "jobs": [
+   {
+    "customer": [
+     "Carrow County",
+     "Caro County",
+     "Carrow"
+    ],
+    "place": [
+     "Westbrook Library extension",
+     "Westbrook Library",
+     "Westbrook"
+    ],
+    "date": null,
+    "hours": 3.5,
+    "work": [
+     {
+      "text": "checked the footing forms",
+      "need": [
+       "check",
+       "footing"
+      ]
+     },
+     {
+      "text": "measured the rebar spacing",
+      "need": [
+       "measur",
+       "rebar"
+      ]
+     },
+     {
+      "text": "looked at the silt fence",
+      "need": [
+       "look",
+       "silt"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "rebar spacing is eighteen inches, drawings say twelve",
+      "need": [
+       "rebar"
+      ]
+     },
+     {
+      "text": "silt fence is down",
+      "need": [
+       "silt",
+       "down"
+      ]
+     },
+     {
+      "text": "no first aid kit in the trailer",
+      "need": [
+       "first",
+       "aid"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "fix the rebar",
+      "need": [
+       "fix",
+       "rebar"
+      ],
+      "who": "Bolt and Baker",
+      "due": "2026-08-28"
+     },
+     {
+      "text": "send the county the photos",
+      "need": [
+       "send",
+       "photo"
+      ],
+      "who": "me",
+      "due": "2026-08-26"
+     },
+     {
+      "text": "reinspect",
+      "need": [
+       "reinspect"
+      ],
+      "who": "me",
+      "due": "2026-08-27"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "fast-06",
+  "group": "fast",
+  "trade": "dog groomer",
+  "region": "UK",
+  "recorded": "2026-10-02",
+  "say": "Friday's last one, thank goodness, then I'm off. Mobile groom for Mrs Appleyard's two spaniels, at home, fourteen Weir Cottages. Bathed both of them, clipped them out, trimmed the nails and cleaned the ears. Biscuit's got a sore left ear, really red, smells a bit, so Mrs Appleyard's taking him to the vet tomorrow. Toffee was good as gold. Thirty-two pounds a dog, sixty-four pounds the lot, and a fiver for travel. I used half a bottle of the oatmeal shampoo. I'll ring next week to book them in again for November.",
+  "jobs": [
+   {
+    "customer": [
+     "Mrs Appleyard",
+     "Appleyard"
+    ],
+    "place": [
+     "14 Weir Cottages"
+    ],
+    "date": "2026-10-02",
+    "hours": null,
+    "work": [
+     {
+      "text": "bathed both dogs",
+      "need": [
+       "bath"
+      ]
+     },
+     {
+      "text": "clipped them out",
+      "need": [
+       "clip"
+      ]
+     },
+     {
+      "text": "trimmed the nails",
+      "need": [
+       "trim",
+       "nail"
+      ]
+     },
+     {
+      "text": "cleaned the ears",
+      "need": [
+       "clean",
+       "ear"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "Biscuit has a sore left ear",
+      "need": [
+       "sore",
+       "ear"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "oatmeal shampoo",
+      "need": [
+       "shampoo"
+      ],
+      "qty": null,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "take Biscuit to the vet",
+      "need": [
+       "vet"
+      ],
+      "who": "Mrs Appleyard",
+      "due": "2026-10-03"
+     },
+     {
+      "text": "ring to book them in for November",
+      "need": [
+       "ring|book"
+      ],
+      "who": "me",
+      "due": "next week"
+     }
+    ],
+    "rate": null,
+    "fixed": 64,
+    "fees": [
+     {
+      "name": "travel",
+      "need": [
+       "travel"
+      ],
+      "price": 5
+     }
+    ],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "fast-07",
+  "group": "fast",
+  "trade": "electrician",
+  "region": "UK",
+  "recorded": "2026-11-24",
+  "say": "Okay okay, before I forget, Ingleby Farm, that's the Suttons, did it yesterday, outdoor supply to the milking shed. Ran twenty metres of armoured cable at four pounds twenty a metre, fitted a new weatherproof socket, sixteen pounds, tested it all and labelled up the board. Six hours at thirty-nine pounds an hour, and VAT at twenty percent. Problem is the earth rod's reading way too high, I'm not happy with it. So I'm putting a second rod in on Friday. And Mr Sutton needs to keep the cows out of the yard that morning, or I'm not going anywhere near it.",
+  "jobs": [
+   {
+    "customer": [
+     "The Suttons",
+     "Suttons",
+     "Mr Sutton",
+     "Sutton"
+    ],
+    "place": [
+     "Ingleby Farm"
+    ],
+    "date": "2026-11-23",
+    "hours": 6,
+    "work": [
+     {
+      "text": "ran twenty metres of armoured cable",
+      "need": [
+       "ran",
+       "cable"
+      ]
+     },
+     {
+      "text": "fitted a weatherproof socket",
+      "need": [
+       "fit",
+       "socket"
+      ]
+     },
+     {
+      "text": "tested it all",
+      "need": [
+       "test"
+      ]
+     },
+     {
+      "text": "labelled up the board",
+      "need": [
+       "label",
+       "board"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "earth rod reading too high",
+      "need": [
+       "earth",
+       "high"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "armoured cable",
+      "need": [
+       "cable"
+      ],
+      "qty": 20,
+      "price": 4.2,
+      "each": true
+     },
+     {
+      "name": "weatherproof socket",
+      "need": [
+       "socket"
+      ],
+      "qty": 1,
+      "price": 16,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "put a second earth rod in",
+      "need": [
+       "second",
+       "rod"
+      ],
+      "who": "me",
+      "due": "2026-11-27"
+     },
+     {
+      "text": "keep the cows out of the yard",
+      "need": [
+       "cows"
+      ],
+      "who": "Mr Sutton",
+      "due": "2026-11-27"
+     }
+    ],
+    "rate": 39,
+    "fixed": null,
+    "fees": [],
+    "tax": 20,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "pauses-01",
+  "group": "pauses",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-02-10",
+  "say": "Um, right. So that was, er, Mrs [pause 1.5] Mrs Threadgold, at, um, nineteen, nineteen Poplar Grove. Boiler was, er, was locking out. I've, um, I've replaced the pressure sensor, that was [pause 2] twenty-seven pounds, and I, er, topped the system up. What else, what else. [pause 1.5] Oh yeah, the condensate pipe's not lagged, so it's, um, it's going to freeze if it gets cold. I'll, er, I'll come back on [pause 1.5] on Friday and lag that. Two, um, two and a half hours this morning. And my rate's, er, forty-six pounds an hour. I think that's, yeah, that's everything.",
+  "jobs": [
+   {
+    "customer": [
+     "Mrs Threadgold",
+     "Threadgold"
+    ],
+    "place": [
+     "19 Poplar Grove"
+    ],
+    "date": "2026-02-10",
+    "hours": 2.5,
+    "work": [
+     {
+      "text": "replaced the pressure sensor",
+      "need": [
+       "replac",
+       "sensor"
+      ]
+     },
+     {
+      "text": "topped the system up",
+      "need": [
+       "topped",
+       "system"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "boiler was locking out",
+      "need": [
+       "boiler",
+       "locking"
+      ]
+     },
+     {
+      "text": "condensate pipe is not lagged",
+      "need": [
+       "condensate",
+       "lag"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "pressure sensor",
+      "need": [
+       "sensor"
+      ],
+      "qty": 1,
+      "price": 27,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "come back and lag the condensate pipe",
+      "need": [
+       "lag"
+      ],
+      "who": "me",
+      "due": "2026-02-13"
+     }
+    ],
+    "rate": 46,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "pauses-02",
+  "group": "pauses",
+  "trade": "carer",
+  "region": "UK",
+  "recorded": "2026-03-18",
+  "say": "Hello, um, it's, er, it's just me with the notes for Dorothy. Dorothy Blenkinsop. [pause 1.5] So I got there at, um, at nine and I left at, er, [pause 2] at ten thirty. That's this morning. I gave her a shower and I, um, I, I did her hair, and we, er, we went through her exercises. She, um, she said her hip was hurting. [pause 1.5] And the, the bath mat's worn, it's, you know, it's slippy, so that needs, um, needs replacing. Her niece, er, [pause 1.5] Yvonne, is getting a new one on, on Saturday. And I need to, um, I need to tell the physio about the hip.",
+  "jobs": [
+   {
+    "customer": [
+     "Dorothy Blenkinsop",
+     "Blenkinsop",
+     "Blenkinsopp",
+     "Dorothy"
+    ],
+    "place": null,
+    "date": "2026-03-18",
+    "hours": 1.5,
+    "work": [
+     {
+      "text": "gave her a shower",
+      "need": [
+       "shower"
+      ]
+     },
+     {
+      "text": "did her hair",
+      "need": [
+       "hair"
+      ]
+     },
+     {
+      "text": "went through her exercises",
+      "need": [
+       "exercises"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "hip was hurting",
+      "need": [
+       "hip",
+       "hurt"
+      ]
+     },
+     {
+      "text": "bath mat is worn and slippy",
+      "need": [
+       "mat",
+       "worn|slippy"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "get a new bath mat",
+      "need": [
+       "get",
+       "new"
+      ],
+      "who": "Yvonne",
+      "due": "2026-03-21"
+     },
+     {
+      "text": "tell the physio about the hip",
+      "need": [
+       "physio"
+      ],
+      "who": "me",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "bath mat needs replacing",
+      "need": [
+       "replacing"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pauses-03",
+  "group": "pauses",
+  "trade": "handyman",
+  "region": "US",
+  "recorded": "2026-04-08",
+  "say": "Uh, okay, so, uh, this is, [pause 1.5] this is for the Vandermeers. Uh, six, six forty Quail Hollow Road. I, uh, I rebuilt the back steps today. Used, um, used five, [pause 2] five treated boards, and those were, uh, seventeen dollars apiece. And, uh, a box of deck screws, that was [pause 1.5] twelve dollars. I was there, uh, let me think, [pause 2] six hours. At, um, at fifty-five an hour. The, uh, the handrail's still wobbly, I didn't, I didn't get to it. So I'm, uh, I'm gonna do that tomorrow. And Mrs Vandermeer's, uh, she's gonna, um, stain the boards when it, when it warms up.",
+  "jobs": [
+   {
+    "customer": [
+     "The Vandermeers",
+     "Vandermeers",
+     "Vandermeer",
+     "Vandermere"
+    ],
+    "place": [
+     "640 Quail Hollow Road"
+    ],
+    "date": "2026-04-08",
+    "hours": 6,
+    "work": [
+     {
+      "text": "rebuilt the back steps",
+      "need": [
+       "rebuil",
+       "step"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "handrail is still wobbly",
+      "need": [
+       "handrail",
+       "wobbly"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "treated boards",
+      "need": [
+       "board"
+      ],
+      "qty": 5,
+      "price": 17,
+      "each": true
+     },
+     {
+      "name": "deck screws",
+      "need": [
+       "screw"
+      ],
+      "qty": 1,
+      "price": 12,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "fix the wobbly handrail",
+      "need": [
+       "handrail|do"
+      ],
+      "who": "me",
+      "due": "2026-04-09"
+     },
+     {
+      "text": "stain the boards",
+      "need": [
+       "stain"
+      ],
+      "who": "Mrs Vandermeer",
+      "due": "when it warms up"
+     }
+    ],
+    "rate": 55,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "pauses-04",
+  "group": "pauses",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-06-19",
+  "say": "So, er, Friday, um, Friday's clean. It was the, the, um, [pause 1.5] the scout hut. On, er, Furlong Lane. I, I swept the, the main hall, and I, um, scrubbed the, [pause 1.5] what d'you call it, the kitchen floor. Then I, er, I emptied all the bins. Three, um, [pause 1.5] three hours it was. At, er, at fourteen, [pause 2] fourteen pounds fifty an hour. There's a, um, there's a window in the, in the store room that won't shut. It's, er, it's not safe, that. So the committee, [pause 1.5] the committee ought to, um, get somebody to fix it. And I'll, er, I'll wash the curtains, um, next month.",
+  "jobs": [
+   {
+    "customer": [
+     "The scout hut",
+     "scout hut"
+    ],
+    "place": [
+     "Furlong Lane"
+    ],
+    "date": "2026-06-19",
+    "hours": 3,
+    "work": [
+     {
+      "text": "swept the main hall",
+      "need": [
+       "swept",
+       "hall"
+      ]
+     },
+     {
+      "text": "scrubbed the kitchen floor",
+      "need": [
+       "scrub",
+       "floor"
+      ]
+     },
+     {
+      "text": "emptied the bins",
+      "need": [
+       "empt",
+       "bin"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "store room window won't shut",
+      "need": [
+       "window",
+       "shut"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "fix the store room window",
+      "need": [
+       "fix"
+      ],
+      "who": "the committee",
+      "due": null
+     },
+     {
+      "text": "wash the curtains",
+      "need": [
+       "curtain"
+      ],
+      "who": "me",
+      "due": "next month"
+     }
+    ],
+    "rate": 14.5,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "pauses-05",
+  "group": "pauses",
+  "trade": "electrician",
+  "region": "UK",
+  "recorded": "2026-08-14",
+  "say": "Right, so, [pause 2] sorry, I'm just, um, I'm just looking at the, er, the board. Okay. Unit, unit twelve, Speedwell Business Park. Customer's, er, [pause 1.5] customer's Lanternfish Prints. So I, um, I put in a new, [pause 1.5] a new consumer unit, a hundred and, er, a hundred and forty-two pounds, and I, I tested all the, the circuits. One of the, um, the ring main's got, er, got a broken ring. I haven't, um, I haven't fixed that. I'll, er, I'll do it on [pause 1.5] Wednesday. It's, um, it's four hundred pounds, er, fixed, for the labour. Plus, plus VAT, um, at twenty percent. That was, er, yesterday I did it.",
+  "jobs": [
+   {
+    "customer": [
+     "Lanternfish Prints",
+     "Lantern Fish Prints",
+     "Lanternfish Prince",
+     "Lanternfish"
+    ],
+    "place": [
+     "Unit 12, Speedwell Business Park",
+     "Unit 12 Speedwell Business Park",
+     "Speedwell Business Park"
+    ],
+    "date": "2026-08-13",
+    "hours": null,
+    "work": [
+     {
+      "text": "put in a new consumer unit",
+      "need": [
+       "consumer"
+      ]
+     },
+     {
+      "text": "tested all the circuits",
+      "need": [
+       "test",
+       "circuit"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "ring main has a broken ring",
+      "need": [
+       "ring",
+       "broken"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "consumer unit",
+      "need": [
+       "consumer"
+      ],
+      "qty": 1,
+      "price": 142,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "fix the broken ring",
+      "need": [
+       "do|fix"
+      ],
+      "who": "me",
+      "due": "2026-08-19"
+     }
+    ],
+    "rate": null,
+    "fixed": 400,
+    "fees": [],
+    "tax": 20,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "pauses-06",
+  "group": "pauses",
+  "trade": "pool technician",
+  "region": "US",
+  "recorded": "2026-09-10",
+  "say": "Um, hey. It's, uh, it's Thursday, and I just, [pause 1.5] just did the pool at, uh, at Marguerite Sloan's. That's, um, twenty-two, [pause 2] twenty-two oh four Heron Way. So I, uh, I vacuumed it, and I, um, I brushed the tile, and, uh, I backwashed the, the filter. I put in, um, [pause 1.5] four pounds of shock. The, the water was, uh, was pretty green when I got there. And the, um, the pump lid's got a, [pause 1.5] a hairline crack in it. I gotta, uh, gotta order a new lid, um, tonight. She, uh, she needs to run the pump, like, all night. It's, uh, it's eighty-five dollars, same as, um, same as always.",
+  "jobs": [
+   {
+    "customer": [
+     "Marguerite Sloan",
+     "Margarite Sloan",
+     "Marguerite Sloane",
+     "Sloan",
+     "Marguerite"
+    ],
+    "place": [
+     "2204 Heron Way"
+    ],
+    "date": "2026-09-10",
+    "hours": null,
+    "work": [
+     {
+      "text": "vacuumed the pool",
+      "need": [
+       "vacuum"
+      ]
+     },
+     {
+      "text": "brushed the tile",
+      "need": [
+       "brush",
+       "tile"
+      ]
+     },
+     {
+      "text": "backwashed the filter",
+      "need": [
+       "backwash",
+       "filter"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "water was pretty green",
+      "need": [
+       "water",
+       "green"
+      ]
+     },
+     {
+      "text": "hairline crack in the pump lid",
+      "need": [
+       "lid",
+       "crack"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "shock",
+      "need": [
+       "shock"
+      ],
+      "qty": 4,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "order a new pump lid",
+      "need": [
+       "order",
+       "lid"
+      ],
+      "who": "me",
+      "due": "2026-09-10"
+     },
+     {
+      "text": "run the pump all night",
+      "need": [
+       "run",
+       "pump"
+      ],
+      "who": "Marguerite Sloan",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": 85,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "pauses-07",
+  "group": "pauses",
+  "trade": "painter",
+  "region": "UK",
+  "recorded": "2026-10-27",
+  "say": "Er, okay, where was I. [pause 2] Yes. So the, um, the Nettlefold job. Thirty-three, er, Barleycorn Street. Today I, I filled the, the cracks in the, um, the bedroom ceiling, and I, er, I gave it one coat. One coat of, [pause 1.5] of white emulsion. The, the window frame's, um, it's rotten. Properly rotten. I put my, er, my scraper straight through it. So, um, [pause 1.5] so Mr Nettlefold's going to, er, to ring a joiner. I'll do the, the second coat, um, [pause 2] tomorrow. I was there from, er, from half eight till, um, till half twelve. The paint was, er, [pause 1.5] twenty-nine pounds, um, for the tin.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Nettlefold",
+     "Nettlefold"
+    ],
+    "place": [
+     "33 Barleycorn Street"
+    ],
+    "date": "2026-10-27",
+    "hours": 4,
+    "work": [
+     {
+      "text": "filled the cracks in the bedroom ceiling",
+      "need": [
+       "fill",
+       "crack"
+      ]
+     },
+     {
+      "text": "gave the ceiling one coat of emulsion",
+      "need": [
+       "coat"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "window frame is rotten",
+      "need": [
+       "window",
+       "rotten"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "white emulsion",
+      "need": [
+       "emulsion|paint"
+      ],
+      "qty": null,
+      "price": 29,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "ring a joiner",
+      "need": [
+       "joiner"
+      ],
+      "who": "Mr Nettlefold",
+      "due": null
+     },
+     {
+      "text": "do the second coat",
+      "need": [
+       "second",
+       "coat"
+      ],
+      "who": "me",
+      "due": "2026-10-28"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "cracks in the bedroom ceiling",
+      "need": [
+       "crack"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "corrections-01",
+  "group": "corrections",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-01-20",
+  "say": "Job sheet for Mr Holloway. No, sorry, it's Galloway, Mr Galloway with a G. Address is eight Windmill Rise. I changed the kitchen mixer tap today and cleared the waste. The tap was fifty-two pounds, no wait, I got it on offer, it was forty-seven. Took two hours, no, make that three, because the old one was seized solid. Forty-five pounds an hour. I told him I'd be back on Wednesday to do the outside tap, actually no, Wednesday's the hospital, so it'll be Friday. He's got no shut-off valve on that outside pipe either, just so it's written down somewhere.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Galloway",
+     "Galloway"
+    ],
+    "place": [
+     "8 Windmill Rise"
+    ],
+    "date": "2026-01-20",
+    "hours": 3,
+    "work": [
+     {
+      "text": "changed the kitchen mixer tap",
+      "need": [
+       "chang",
+       "tap"
+      ]
+     },
+     {
+      "text": "cleared the waste",
+      "need": [
+       "clear",
+       "waste"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "old tap was seized solid",
+      "need": [
+       "seized"
+      ]
+     },
+     {
+      "text": "no shut-off valve on the outside pipe",
+      "need": [
+       "valve"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "mixer tap",
+      "need": [
+       "tap"
+      ],
+      "qty": 1,
+      "price": 47,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "do the outside tap",
+      "need": [
+       "outside",
+       "tap"
+      ],
+      "who": "me",
+      "due": "2026-01-23"
+     }
+    ],
+    "rate": 45,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "corrections-02",
+  "group": "corrections",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-03-12",
+  "say": "Morning. I'm doing yesterday's note for the Tamsin Reeve house, number five Gorse Hill. I did the kitchen and the hallway. I didn't do the hallway, what am I saying, I did the kitchen and the utility room, three hours. I used one tub of descaler, three pounds eighty. The utility tap drips. Tamsin's asked for the windows next time, so I need to take my ladder with me on Tuesday. Hang on, I've just looked at the diary. I said three hours before, didn't I? That was Monday's house, sorry. It was two hours at Gorse Hill, fifteen pounds an hour. And it isn't number five, that's her sister. Tamsin's at number nine.",
+  "jobs": [
+   {
+    "customer": [
+     "Tamsin Reeve",
+     "Tamsin Reeves",
+     "Reeve",
+     "Tamsin"
+    ],
+    "place": [
+     "9 Gorse Hill"
+    ],
+    "date": "2026-03-11",
+    "hours": 2,
+    "work": [
+     {
+      "text": "cleaned the kitchen",
+      "need": [
+       "kitchen"
+      ]
+     },
+     {
+      "text": "cleaned the utility room",
+      "need": [
+       "utility"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "utility tap drips",
+      "need": [
+       "tap",
+       "drip"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "descaler",
+      "need": [
+       "descaler"
+      ],
+      "qty": 1,
+      "price": 3.8,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "take the ladder",
+      "need": [
+       "ladder"
+      ],
+      "who": "me",
+      "due": "2026-03-17"
+     }
+    ],
+    "rate": 15,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "do the windows next time",
+      "need": [
+       "windows"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "corrections-03",
+  "group": "corrections",
+  "trade": "electrician",
+  "region": "US",
+  "recorded": "2026-04-17",
+  "say": "Friday, finishing up for Desmond Faulk at eleven sixty Larkspur Avenue. I installed two ceiling fans. Correction, three, there was one in the sunroom too. Fans were his, so don't bill those. I supplied the wall controls at twenty-two dollars each, three of them. Scratch that, I'm looking at the receipt, they were twenty-four each. Labor's a flat four hundred. The attic wiring's got mouse damage near the hatch. My helper Jordan was going to write that up, but he's on vacation, so I'll do it myself, on Monday. Oh, and before I said four hundred flat? The office says it's three seventy-five for three fans. Go with three seventy-five.",
+  "jobs": [
+   {
+    "customer": [
+     "Desmond Faulk",
+     "Desmond Falk",
+     "Desmond Fawk",
+     "Faulk",
+     "Desmond"
+    ],
+    "place": [
+     "1160 Larkspur Avenue"
+    ],
+    "date": "2026-04-17",
+    "hours": null,
+    "work": [
+     {
+      "text": "installed three ceiling fans",
+      "need": [
+       "install",
+       "fan"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "mouse damage to the attic wiring",
+      "need": [
+       "wiring|attic",
+       "mouse|damage"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "wall controls",
+      "need": [
+       "control"
+      ],
+      "qty": 3,
+      "price": 24,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "write up the attic wiring damage",
+      "need": [
+       "write"
+      ],
+      "who": "me",
+      "due": "2026-04-20"
+     }
+    ],
+    "rate": null,
+    "fixed": 375,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "corrections-04",
+  "group": "corrections",
+  "trade": "gardener",
+  "region": "UK",
+  "recorded": "2026-06-02",
+  "say": "Right, the Ruddock garden, thirty Millpond Way. I trimmed the hedge along the road and planted six lavenders, no, I tell a lie, it was eight, two trays of four. They were four pounds each. The hedge has got box moth in the, not box moth, it's not even box, it's blackfly, on the new growth. I'll spray it next week. Four hours' work this afternoon, or was it, I got there at one and left at half four, so three and a half. Call it three and a half. Twenty-four an hour. Mr Ruddock said he'd water the lavenders. No, she did, Mrs Ruddock, every evening until it rains.",
+  "jobs": [
+   {
+    "customer": [
+     "Ruddock",
+     "Mrs Ruddock",
+     "Mr Ruddock",
+     "The Ruddocks"
+    ],
+    "place": [
+     "30 Millpond Way",
+     "30 Mill Pond Way"
+    ],
+    "date": "2026-06-02",
+    "hours": 3.5,
+    "work": [
+     {
+      "text": "trimmed the hedge",
+      "need": [
+       "trim",
+       "hedge"
+      ]
+     },
+     {
+      "text": "planted eight lavenders",
+      "need": [
+       "plant",
+       "lavender"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "blackfly on the hedge",
+      "need": [
+       "blackfly|black"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "lavenders",
+      "need": [
+       "lavender"
+      ],
+      "qty": 8,
+      "price": 4,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "spray the hedge",
+      "need": [
+       "spray"
+      ],
+      "who": "me",
+      "due": "next week"
+     },
+     {
+      "text": "water the lavenders",
+      "need": [
+       "water"
+      ],
+      "who": "Mrs Ruddock",
+      "due": "every evening until it rains"
+     }
+    ],
+    "rate": 24,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "corrections-05",
+  "group": "corrections",
+  "trade": "site inspector",
+  "region": "US",
+  "recorded": "2026-07-22",
+  "say": "Site visit this morning, Quayside Landing, for Alder and Finch Developments. I inspected the scaffold and the ground floor blockwork. There's three ties missing on the east face. West face, excuse me, west, the side by the water. And one course of blocks is out of line above the garage. I was there an hour. Well, more like an hour and a half with the paperwork, put an hour and a half. The scaffolders need to fit the ties by tomorrow night. Then Imran's rebuilding that course of blocks. Wait, Imran's on another site now. It's Callum who's doing it, by next Wednesday. I'll issue the report on Friday, or rather Thursday, I'm off Friday.",
+  "jobs": [
+   {
+    "customer": [
+     "Alder and Finch Developments",
+     "Alder and Finch",
+     "Alder & Finch"
+    ],
+    "place": [
+     "Quayside Landing"
+    ],
+    "date": "2026-07-22",
+    "hours": 1.5,
+    "work": [
+     {
+      "text": "inspected the scaffold",
+      "need": [
+       "inspect",
+       "scaffold"
+      ]
+     },
+     {
+      "text": "inspected the ground floor blockwork",
+      "need": [
+       "inspect",
+       "block"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "three scaffold ties missing on the west face",
+      "need": [
+       "ties",
+       "missing"
+      ]
+     },
+     {
+      "text": "course of blocks out of line above the garage",
+      "need": [
+       "blocks",
+       "line"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "fit the missing ties",
+      "need": [
+       "fit",
+       "ties"
+      ],
+      "who": "the scaffolders",
+      "due": "2026-07-23"
+     },
+     {
+      "text": "rebuild the course of blocks",
+      "need": [
+       "rebuil"
+      ],
+      "who": "Callum",
+      "due": "2026-07-29"
+     },
+     {
+      "text": "issue the report",
+      "need": [
+       "report"
+      ],
+      "who": "me",
+      "due": "2026-07-23"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "corrections-06",
+  "group": "corrections",
+  "trade": "appliance repair",
+  "region": "US",
+  "recorded": "2026-10-20",
+  "say": "So today's repair was a dishwasher, for Nadine Trujillo, over on Basswood Drive, number four seventeen. Four seventy, excuse me, four seven zero. It wasn't draining. I cleaned out the filter and replaced the drain pump. Pump's sixty-eight dollars. Trip charge is thirty-five dollars. Forget the trip charge, actually, I was already in the neighborhood, so let's not bill that. I was there one hour, and it's ninety dollars an hour. The door gasket's torn at the corner. I'll order one, and Nadine'll call me when, no, that's not right, the store calls her when it arrives. Tax is eight percent. No, that's the old rate. Eight and a half now.",
+  "jobs": [
+   {
+    "customer": [
+     "Nadine Trujillo",
+     "Trujillo",
+     "Nadine"
+    ],
+    "place": [
+     "470 Basswood Drive"
+    ],
+    "date": "2026-10-20",
+    "hours": 1,
+    "work": [
+     {
+      "text": "cleaned out the filter",
+      "need": [
+       "clean",
+       "filter"
+      ]
+     },
+     {
+      "text": "replaced the drain pump",
+      "need": [
+       "replac",
+       "pump"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "dishwasher wasn't draining",
+      "need": [
+       "drain"
+      ]
+     },
+     {
+      "text": "door gasket is torn",
+      "need": [
+       "gasket",
+       "torn"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "drain pump",
+      "need": [
+       "pump"
+      ],
+      "qty": 1,
+      "price": 68,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "order a door gasket",
+      "need": [
+       "order"
+      ],
+      "who": "me",
+      "due": null
+     },
+     {
+      "text": "call Nadine when the gasket arrives",
+      "need": [
+       "call"
+      ],
+      "who": "the store",
+      "due": "when it arrives"
+     }
+    ],
+    "rate": 90,
+    "fixed": null,
+    "fees": [],
+    "tax": 8.5,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "corrections-07",
+  "group": "corrections",
+  "trade": "decorator",
+  "region": "UK",
+  "recorded": "2026-12-03",
+  "say": "This is for Colette Marsden, two Abbot's Yard. We papered the chimney breast and glossed the skirting on Monday. Hang about, Monday we were at the school. It was Tuesday. Five rolls of paper at thirty pounds a roll. Did I say five? We only opened four, so charge her for four, the other one's going back. I need to return that to the shop by Saturday. It took seven hours, and she's agreed two hundred pounds for the labour. There's damp coming through by the window, low down. She'll get a damp man in after Christmas. In the new year, she said, sorry, not straight after Christmas.",
+  "jobs": [
+   {
+    "customer": [
+     "Colette Marsden",
+     "Collette Marsden",
+     "Marsden",
+     "Colette"
+    ],
+    "place": [
+     "2 Abbot's Yard",
+     "2 Abbots Yard",
+     "2 Abbott's Yard"
+    ],
+    "date": "2026-12-01",
+    "hours": 7,
+    "work": [
+     {
+      "text": "papered the chimney breast",
+      "need": [
+       "paper",
+       "chimney"
+      ]
+     },
+     {
+      "text": "glossed the skirting",
+      "need": [
+       "gloss",
+       "skirting"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "damp coming through by the window",
+      "need": [
+       "damp",
+       "window"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "wallpaper",
+      "need": [
+       "paper|roll"
+      ],
+      "qty": 4,
+      "price": 30,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "return the spare roll to the shop",
+      "need": [
+       "return"
+      ],
+      "who": "me",
+      "due": "2026-12-05"
+     },
+     {
+      "text": "get a damp man in",
+      "need": [
+       "damp",
+       "man"
+      ],
+      "who": "Colette Marsden",
+      "due": "in the new year"
+     }
+    ],
+    "rate": null,
+    "fixed": 200,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "missing-01",
+  "group": "missing",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-01-29",
+  "say": "Just been out to a lady up near the reservoir, didn't catch her name, the office will have it. Outside tap had burst with the frost. I cut out the bad bit of pipe and soldered in a new piece, and fitted a new tap while I was at it. I'll let you know the hours when I've looked at my phone. She asked if sixty quid would cover it and I said I'd have to get back to her. It'll be plus VAT, obviously. The pipe wants lagging as well, or it'll only go again. I said I'd do that, but we haven't fixed a day.",
+  "jobs": [
+   {
+    "customer": null,
+    "place": [
+     "near the reservoir",
+     "the reservoir"
+    ],
+    "date": null,
+    "hours": null,
+    "work": [
+     {
+      "text": "cut out the bad pipe",
+      "need": [
+       "cut",
+       "pipe"
+      ]
+     },
+     {
+      "text": "soldered in a new piece of pipe",
+      "need": [
+       "solder"
+      ]
+     },
+     {
+      "text": "fitted a new tap",
+      "need": [
+       "fit",
+       "tap"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "outside tap had burst with the frost",
+      "need": [
+       "tap",
+       "burst"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "pipe",
+      "need": [
+       "pipe|piece"
+      ],
+      "qty": 1,
+      "price": null,
+      "each": false
+     },
+     {
+      "name": "tap",
+      "need": [
+       "tap"
+      ],
+      "qty": 1,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "lag the pipe",
+      "need": [
+       "lag"
+      ],
+      "who": "me",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "let you know the hours",
+      "need": [
+       "hours"
+      ]
+     },
+     {
+      "text": "get back to her about the price",
+      "need": [
+       "back"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "missing-02",
+  "group": "missing",
+  "trade": "carer",
+  "region": "UK",
+  "recorded": "2026-03-03",
+  "say": "Visit's done for this evening. She was in good spirits, bless her, singing along to the radio. I made her tea, that was a cheese omelette, and she ate the lot. I helped her upstairs and put her cream on. No falls, no accidents, nothing to worry about on that side. The only thing is, she told me she'd had a dizzy spell on Sunday and hadn't told anybody. Somebody ought to ring the surgery about that. She'd usually have the four o'clock slot, but I was running late with the one before, so it was a bit after. The logbook's nearly full, so she'll be needing a new one soon.",
+  "jobs": [
+   {
+    "customer": null,
+    "place": null,
+    "date": "2026-03-03",
+    "hours": null,
+    "work": [
+     {
+      "text": "made her tea, an omelette",
+      "need": [
+       "made",
+       "tea|omelette"
+      ]
+     },
+     {
+      "text": "helped her upstairs",
+      "need": [
+       "help",
+       "upstairs"
+      ]
+     },
+     {
+      "text": "put her cream on",
+      "need": [
+       "cream"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "dizzy spell on Sunday",
+      "need": [
+       "dizzy"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "ring the surgery",
+      "need": [
+       "ring",
+       "surgery"
+      ],
+      "who": null,
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "cream",
+      "need": [
+       "cream"
+      ]
+     },
+     {
+      "text": "logbook nearly full",
+      "need": [
+       "logbook"
+      ]
+     },
+     {
+      "text": "needs a new logbook",
+      "need": [
+       "new"
+      ]
+     },
+     {
+      "text": "running late",
+      "need": [
+       "late"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "missing-03",
+  "group": "missing",
+  "trade": "electrician",
+  "region": "US",
+  "recorded": "2026-05-20",
+  "say": "Okay, this one was the guy with the barn, off County Road Nine. Name's on the work order, I don't have it in front of me. We ran a new line out to the barn and hung four shop lights. He bought the lights himself. I used some conduit, I don't remember how much, and a twenty amp breaker. Started around eight, and I honestly couldn't tell you when we wrapped up. He kept asking what it would run him, was it five hundred, was it six hundred, and I told him he'd get a bill. Inspector still has to sign off on it. I need to call the county and set that up.",
+  "jobs": [
+   {
+    "customer": null,
+    "place": [
+     "County Road 9",
+     "County Road Nine"
+    ],
+    "date": null,
+    "hours": null,
+    "work": [
+     {
+      "text": "ran a new line out to the barn",
+      "need": [
+       "line",
+       "barn"
+      ]
+     },
+     {
+      "text": "hung four shop lights",
+      "need": [
+       "hung",
+       "light"
+      ]
+     }
+    ],
+    "problems": [],
+    "parts": [
+     {
+      "name": "conduit",
+      "need": [
+       "conduit"
+      ],
+      "qty": null,
+      "price": null,
+      "each": false
+     },
+     {
+      "name": "twenty amp breaker",
+      "need": [
+       "breaker"
+      ],
+      "qty": 1,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "sign off on the work",
+      "need": [
+       "sign"
+      ],
+      "who": "the inspector",
+      "due": null
+     },
+     {
+      "text": "call the county to set up the inspection",
+      "need": [
+       "call",
+       "county"
+      ],
+      "who": "me",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "shop lights",
+      "need": [
+       "light"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "missing-04",
+  "group": "missing",
+  "trade": "gardener",
+  "region": "UK",
+  "recorded": "2026-06-16",
+  "say": "All done at Kingfisher Lodge. I mowed, strimmed round the pond and pulled out as much of the bindweed as I could, but it's all through the rose bed and it'll be back. Used a fair bit of weedkiller on the drive. There's something wrong with the pond pump as well, it's making a grinding noise. They want a quote for a new patio, I said somewhere between two and three thousand, don't hold me to it. The mower needs sharpening, but that's my problem, not theirs. Usual rate, whatever we agreed last year, I can't remember off the top of my head.",
+  "jobs": [
+   {
+    "customer": null,
+    "place": [
+     "Kingfisher Lodge"
+    ],
+    "date": null,
+    "hours": null,
+    "work": [
+     {
+      "text": "mowed",
+      "need": [
+       "mow"
+      ]
+     },
+     {
+      "text": "strimmed round the pond",
+      "need": [
+       "strim"
+      ]
+     },
+     {
+      "text": "pulled out bindweed",
+      "need": [
+       "pull",
+       "bindweed"
+      ]
+     },
+     {
+      "text": "put weedkiller on the drive",
+      "need": [
+       "weedkiller"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "bindweed all through the rose bed",
+      "need": [
+       "bindweed"
+      ]
+     },
+     {
+      "text": "pond pump making a grinding noise",
+      "need": [
+       "pump"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "weedkiller",
+      "need": [
+       "weedkiller"
+      ],
+      "qty": null,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "quote for a new patio",
+      "need": [
+       "patio"
+      ]
+     },
+     {
+      "text": "mower needs sharpening",
+      "need": [
+       "mower"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "missing-05",
+  "group": "missing",
+  "trade": "handyman",
+  "region": "US",
+  "recorded": "2026-08-04",
+  "say": "Hey, it's me again. I went by the Abernathy place and took care of the gate. The hinge had snapped clean off, so I put on two heavy-duty hinges and rehung it. It closes fine now. I was gonna do the mailbox too but it started pouring, so that's still to do. Mrs Abernathy's neighbor came over, a Mr Quist, and wanted to know if I'd do his fence for three hundred bucks. I told him I'd think about it. I don't have the hours for you, I left my watch in the truck. And I need to look up what those hinges cost, because I lost the receipt.",
+  "jobs": [
+   {
+    "customer": [
+     "Mrs Abernathy",
+     "Abernathy",
+     "Abernethy"
+    ],
+    "place": null,
+    "date": null,
+    "hours": null,
+    "work": [
+     {
+      "text": "put on two heavy-duty hinges",
+      "need": [
+       "hinges"
+      ]
+     },
+     {
+      "text": "rehung the gate",
+      "need": [
+       "rehung"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "gate hinge had snapped off",
+      "need": [
+       "hinge",
+       "snap"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "heavy-duty hinges",
+      "need": [
+       "hinge"
+      ],
+      "qty": 2,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "do the mailbox",
+      "need": [
+       "mailbox"
+      ],
+      "who": null,
+      "due": null
+     },
+     {
+      "text": "look up what the hinges cost",
+      "need": [
+       "look",
+       "cost"
+      ],
+      "who": "me",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": [
+     {
+      "text": "think about doing Mr Quist's fence",
+      "need": [
+       "fence"
+      ]
+     },
+     {
+      "text": "lost the receipt",
+      "need": [
+       "receipt"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "missing-06",
+  "group": "missing",
+  "trade": "site inspector",
+  "region": "UK",
+  "recorded": "2026-09-23",
+  "say": "Second visit to the flats on Cinder Lane. They've still not sorted the damp proofing on the back wall, which I flagged up in August. I checked the loft insulation and that's fine, it's what's on the drawings. I took some photos. The foreman wasn't about, and the lad I spoke to reckoned they were waiting on a delivery, could be Thursday, could be the week after, he didn't know. There's a skip blocking the fire exit too. So the damp proofing's got to be finished before anybody signs anything. I don't know who we're invoicing on this one, the developer's changed hands since last time.",
+  "jobs": [
+   {
+    "customer": null,
+    "place": [
+     "The flats, Cinder Lane",
+     "The flats on Cinder Lane",
+     "Cinder Lane"
+    ],
+    "date": null,
+    "hours": null,
+    "work": [
+     {
+      "text": "checked the loft insulation",
+      "need": [
+       "check",
+       "insulation"
+      ]
+     },
+     {
+      "text": "took some photos",
+      "need": [
+       "photo"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "damp proofing on the back wall still not sorted",
+      "need": [
+       "damp"
+      ]
+     },
+     {
+      "text": "skip blocking the fire exit",
+      "need": [
+       "skip"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "finish the damp proofing",
+      "need": [
+       "damp"
+      ],
+      "who": null,
+      "due": "before anybody signs anything"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "missing-07",
+  "group": "missing",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-11-11",
+  "say": "Hi love, only me. Did the lady with the three cats this afternoon. Two hours, same as usual. I changed the beds, did the ironing and gave the bathroom a good going over. She was out, so I couldn't ask her about the money. My cousin charges eighteen pounds an hour for the same thing, so maybe I should be putting mine up, I don't know. What I did notice is the shower screen's come loose at the bottom, and I didn't want to touch it in case it went. Can you tell her? And I've used up the last of the bathroom spray, so that needs getting.",
+  "jobs": [
+   {
+    "customer": null,
+    "place": null,
+    "date": "2026-11-11",
+    "hours": 2,
+    "work": [
+     {
+      "text": "changed the beds",
+      "need": [
+       "chang",
+       "bed"
+      ]
+     },
+     {
+      "text": "did the ironing",
+      "need": [
+       "ironing"
+      ]
+     },
+     {
+      "text": "cleaned the bathroom",
+      "need": [
+       "bathroom"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "shower screen has come loose",
+      "need": [
+       "screen",
+       "loose"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "bathroom spray",
+      "need": [
+       "spray"
+      ],
+      "qty": null,
+      "price": null,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "tell her about the shower screen",
+      "need": [
+       "tell"
+      ],
+      "who": null,
+      "due": null
+     },
+     {
+      "text": "get more bathroom spray",
+      "need": [
+       "get"
+      ],
+      "who": null,
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "ask her about the money",
+      "need": [
+       "money"
+      ]
+     },
+     {
+      "text": "putting my price up",
+      "need": [
+       "putting"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "several-01",
+  "group": "several",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-02-20",
+  "say": "Two to write up today. First one was Mrs Kettlewell at six Saddlers Court. Her stopcock was weeping, so I repacked the gland, took me an hour. That's forty-two pounds an hour, and nothing for materials. Then straight on to the Crooked Heron on Bridge Street, where the gents was flooded. One of the urinals was blocked solid. I rodded it through and changed the flush pipe, nineteen pounds that was, and mopped the floor so they could open for lunch. Two and a half hours there, same forty-two pounds an hour, and I'm adding a twenty pound call-out because it was an emergency. Going back to Mrs Kettlewell, I promised I'd check that stopcock again on Tuesday. And the landlord at the Crooked Heron, Barney, is going to get the extractor fan seen to.",
+  "jobs": [
+   {
+    "customer": [
+     "Mrs Kettlewell",
+     "Kettlewell"
+    ],
+    "place": [
+     "6 Saddlers Court",
+     "6 Saddler's Court"
+    ],
+    "date": "2026-02-20",
+    "hours": 1,
+    "work": [
+     {
+      "text": "repacked the stopcock gland",
+      "need": [
+       "repack",
+       "gland"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "stopcock was weeping",
+      "need": [
+       "stopcock",
+       "weep"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "check the stopcock again",
+      "need": [
+       "check",
+       "stopcock"
+      ],
+      "who": "me",
+      "due": "2026-02-24"
+     }
+    ],
+    "rate": 42,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   },
+   {
+    "customer": [
+     "The Crooked Heron",
+     "Crooked Heron"
+    ],
+    "place": [
+     "Bridge Street"
+    ],
+    "date": "2026-02-20",
+    "hours": 2.5,
+    "work": [
+     {
+      "text": "rodded the urinal through",
+      "need": [
+       "rodded"
+      ]
+     },
+     {
+      "text": "changed the flush pipe",
+      "need": [
+       "chang",
+       "pipe"
+      ]
+     },
+     {
+      "text": "mopped the floor",
+      "need": [
+       "mop",
+       "floor"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "gents was flooded",
+      "need": [
+       "gents",
+       "flood"
+      ]
+     },
+     {
+      "text": "urinal was blocked",
+      "need": [
+       "urinal",
+       "block"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "flush pipe",
+      "need": [
+       "pipe"
+      ],
+      "qty": 1,
+      "price": 19,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "get the extractor fan seen to",
+      "need": [
+       "fan"
+      ],
+      "who": "Barney",
+      "due": null
+     }
+    ],
+    "rate": 42,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "emergency call-out",
+      "need": [
+       "call"
+      ],
+      "price": 20
+     }
+    ],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "several-02",
+  "group": "several",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-04-28",
+  "say": "Tuesday's houses. I started off at the Oyelaran family's, thirteen Elder Close, half nine till half eleven. I did all the floors and cleaned the inside of the oven. They've got no washing-up liquid left, so they'll need to buy some. After lunch I went to Miss Dunstable's flat, that's Flat two, the Old Granary. I was there an hour and a half. I dusted, I hoovered and I turned the mattress for her. The hoover there is on its last legs, there's a burning smell every time you switch it on. I told her not to use it. Her brother is dropping off a different one on Sunday. The Oyelarans pay thirty pounds for the visit and Miss Dunstable pays twenty-four.",
+  "jobs": [
+   {
+    "customer": [
+     "The Oyelaran family",
+     "Oyelaran family",
+     "The Oyelarans",
+     "Oyelarans",
+     "Oyelaran"
+    ],
+    "place": [
+     "13 Elder Close"
+    ],
+    "date": "2026-04-28",
+    "hours": 2,
+    "work": [
+     {
+      "text": "did all the floors",
+      "need": [
+       "floor"
+      ]
+     },
+     {
+      "text": "cleaned the inside of the oven",
+      "need": [
+       "clean",
+       "oven"
+      ]
+     }
+    ],
+    "problems": [],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "buy washing-up liquid",
+      "need": [
+       "washing",
+       "liquid"
+      ],
+      "who": "The Oyelaran family",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": 30,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "no washing-up liquid left",
+      "need": [
+       "washing"
+      ]
+     }
+    ]
+   },
+   {
+    "customer": [
+     "Miss Dunstable",
+     "Dunstable"
+    ],
+    "place": [
+     "Flat 2, the Old Granary",
+     "Flat 2 The Old Granary",
+     "The Old Granary",
+     "Old Granary"
+    ],
+    "date": "2026-04-28",
+    "hours": 1.5,
+    "work": [
+     {
+      "text": "dusted",
+      "need": [
+       "dust"
+      ]
+     },
+     {
+      "text": "hoovered",
+      "need": [
+       "hoover"
+      ]
+     },
+     {
+      "text": "turned the mattress",
+      "need": [
+       "turn",
+       "mattress"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "hoover has a burning smell",
+      "need": [
+       "burning"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "drop off a different hoover",
+      "need": [
+       "drop"
+      ],
+      "who": "Miss Dunstable's brother",
+      "due": "2026-05-03"
+     }
+    ],
+    "rate": null,
+    "fixed": 24,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "hoover on its last legs",
+      "need": [
+       "legs"
+      ]
+     },
+     {
+      "text": "not to use the hoover",
+      "need": [
+       "use"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "several-03",
+  "group": "several",
+  "trade": "hvac technician",
+  "region": "US",
+  "recorded": "2026-05-13",
+  "say": "Three stops, so let me run through them. Stop one, Orson Fitch, two eleven Canyon View. I cleaned the condenser coils, one hour. Stop two was Prairie Dog Books on Main Street. Their thermostat was dead, so I put in a new one, seventy-nine dollars, and that took an hour and a half. I've got to email them the manual. Stop three, the Lundgren house, eighteen Aspen Trail. They had water dripping from the air handler. I cleared the drain line, half an hour, easy. But the drain pan is rusted, and I'm swapping that out on Monday. Everybody gets the same rate, one hundred dollars an hour. All three of these were yesterday, not today.",
+  "jobs": [
+   {
+    "customer": [
+     "Orson Fitch",
+     "Fitch",
+     "Orson"
+    ],
+    "place": [
+     "211 Canyon View"
+    ],
+    "date": "2026-05-12",
+    "hours": 1,
+    "work": [
+     {
+      "text": "cleaned the condenser coils",
+      "need": [
+       "clean",
+       "coil"
+      ]
+     }
+    ],
+    "problems": [],
+    "parts": [],
+    "tasks": [],
+    "rate": 100,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   },
+   {
+    "customer": [
+     "Prairie Dog Books"
+    ],
+    "place": [
+     "Main Street"
+    ],
+    "date": "2026-05-12",
+    "hours": 1.5,
+    "work": [
+     {
+      "text": "put in a new thermostat",
+      "need": [
+       "put",
+       "new|thermostat"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "thermostat was dead",
+      "need": [
+       "thermostat",
+       "dead"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "thermostat",
+      "need": [
+       "thermostat"
+      ],
+      "qty": 1,
+      "price": 79,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "email them the manual",
+      "need": [
+       "email",
+       "manual"
+      ],
+      "who": "me",
+      "due": null
+     }
+    ],
+    "rate": 100,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   },
+   {
+    "customer": [
+     "Lundgren",
+     "The Lundgrens",
+     "Lundgrens"
+    ],
+    "place": [
+     "18 Aspen Trail"
+    ],
+    "date": "2026-05-12",
+    "hours": 0.5,
+    "work": [
+     {
+      "text": "cleared the drain line",
+      "need": [
+       "clear",
+       "drain"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "water dripping from the air handler",
+      "need": [
+       "water",
+       "drip"
+      ]
+     },
+     {
+      "text": "drain pan is rusted",
+      "need": [
+       "pan",
+       "rust"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "swap out the drain pan",
+      "need": [
+       "swap"
+      ],
+      "who": "me",
+      "due": "2026-05-18"
+     }
+    ],
+    "rate": 100,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "several-04",
+  "group": "several",
+  "trade": "carer",
+  "region": "UK",
+  "recorded": "2026-07-01",
+  "say": "Morning calls, Wednesday. I went to Mr Haverstock first, number nine Sorrel Way, and I was with him for forty-five minutes. I gave him a wash and a shave, did his breakfast and changed the dressing on his elbow. He's got a cough that I don't like the sound of. I'm going to phone the doctor about that this afternoon. Then it was Mrs Bellweather at Tern Cottage. I got her up, helped her into her chair and gave her her eye drops. Her walking frame has lost one of the rubber feet, and it could easily slip. Her daughter Philippa is ordering a new one. I was only there half an hour because she wanted to watch the tennis.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Haverstock",
+     "Haverstock"
+    ],
+    "place": [
+     "9 Sorrel Way"
+    ],
+    "date": "2026-07-01",
+    "hours": 0.75,
+    "work": [
+     {
+      "text": "gave him a wash and a shave",
+      "need": [
+       "wash|shave"
+      ]
+     },
+     {
+      "text": "did his breakfast",
+      "need": [
+       "breakfast"
+      ]
+     },
+     {
+      "text": "changed the dressing on his elbow",
+      "need": [
+       "chang",
+       "dressing"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "cough",
+      "need": [
+       "cough"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "phone the doctor about the cough",
+      "need": [
+       "phone",
+       "doctor"
+      ],
+      "who": "me",
+      "due": "2026-07-01"
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": [
+     {
+      "text": "shave",
+      "need": [
+       "shave"
+      ]
+     }
+    ]
+   },
+   {
+    "customer": [
+     "Mrs Bellweather",
+     "Bellweather",
+     "Bellwether"
+    ],
+    "place": [
+     "Tern Cottage",
+     "Turn Cottage"
+    ],
+    "date": "2026-07-01",
+    "hours": 0.5,
+    "work": [
+     {
+      "text": "got her up",
+      "need": [
+       "got"
+      ]
+     },
+     {
+      "text": "helped her into her chair",
+      "need": [
+       "help",
+       "chair"
+      ]
+     },
+     {
+      "text": "gave her her eye drops",
+      "need": [
+       "drops"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "walking frame has lost a rubber foot",
+      "need": [
+       "frame|rubber|feet"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "order a new rubber foot",
+      "need": [
+       "order"
+      ],
+      "who": "Philippa",
+      "due": null
+     }
+    ],
+    "rate": null,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": null,
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "several-05",
+  "group": "several",
+  "trade": "electrician",
+  "region": "UK",
+  "recorded": "2026-09-08",
+  "say": "Okay, two jobs, and don't mix them up like last time. The first is Hugo Penrith, seventy-one Laburnum Road. I did him on Monday. I fitted an outside light and a sensor, the light was thirty-three pounds and the sensor was fifteen. Two hours, thirty-eight pounds an hour. The second one was this morning, Saint Brannock's Nursery on Glebe Street. That was their safety check, it's a fixed one hundred and twenty pounds. I tested every socket in the building, and two of them failed, both in the baby room. I've taped those two off. I'm going back to replace them on Saturday, when there's no kids in. And Hugo still has to cut that branch back, or his sensor will be going off all night.",
+  "jobs": [
+   {
+    "customer": [
+     "Hugo Penrith",
+     "Penrith",
+     "Hugo"
+    ],
+    "place": [
+     "71 Laburnum Road"
+    ],
+    "date": "2026-09-07",
+    "hours": 2,
+    "work": [
+     {
+      "text": "fitted an outside light and a sensor",
+      "need": [
+       "fit",
+       "light"
+      ]
+     }
+    ],
+    "problems": [],
+    "parts": [
+     {
+      "name": "outside light",
+      "need": [
+       "light"
+      ],
+      "qty": 1,
+      "price": 33,
+      "each": false
+     },
+     {
+      "name": "sensor",
+      "need": [
+       "sensor"
+      ],
+      "qty": 1,
+      "price": 15,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "cut the branch back",
+      "need": [
+       "branch"
+      ],
+      "who": "Hugo",
+      "due": null
+     }
+    ],
+    "rate": 38,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "fitted a sensor",
+      "need": [
+       "sensor"
+      ]
+     }
+    ]
+   },
+   {
+    "customer": [
+     "Saint Brannock's Nursery",
+     "St Brannock's Nursery",
+     "Saint Brannocks",
+     "St Brannocks"
+    ],
+    "place": [
+     "Glebe Street"
+    ],
+    "date": "2026-09-08",
+    "hours": null,
+    "work": [
+     {
+      "text": "tested every socket",
+      "need": [
+       "test",
+       "socket"
+      ]
+     },
+     {
+      "text": "taped off the two sockets",
+      "need": [
+       "tap"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "two sockets failed",
+      "need": [
+       "two",
+       "fail"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "replace the two failed sockets",
+      "need": [
+       "replac"
+      ],
+      "who": "me",
+      "due": "2026-09-12"
+     }
+    ],
+    "rate": null,
+    "fixed": 120,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "safety check",
+      "need": [
+       "safety"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "several-06",
+  "group": "several",
+  "trade": "landscaper",
+  "region": "US",
+  "recorded": "2026-10-15",
+  "say": "Alright, Thursday wrap-up, two yards today. Over at Cordelia Vance's, three forty-two Mossy Oak Lane, we aerated the front lawn and spread seed. We used two bags of seed, thirty-six dollars a bag. We were there three hours. She's got grubs in the back corner, so I need to treat those before the first freeze. Then the other one was the Pinnacle Point Church. I don't have the street number, it's on Orchard Road. We blew the leaves and hauled them off, five hours, and there's a forty dollar dump fee on that one. The rate's fifty dollars an hour for the church, but Cordelia's on a flat two hundred. Oh, and the pastor's gonna mark the sprinkler heads for us by Tuesday, because Benny hit one with the mower.",
+  "jobs": [
+   {
+    "customer": [
+     "Cordelia Vance",
+     "Vance",
+     "Cordelia"
+    ],
+    "place": [
+     "342 Mossy Oak Lane"
+    ],
+    "date": "2026-10-15",
+    "hours": 3,
+    "work": [
+     {
+      "text": "aerated the front lawn",
+      "need": [
+       "aerat",
+       "lawn"
+      ]
+     },
+     {
+      "text": "spread seed",
+      "need": [
+       "spread",
+       "seed"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "grubs in the back corner",
+      "need": [
+       "grub"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "seed",
+      "need": [
+       "seed"
+      ],
+      "qty": 2,
+      "price": 36,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "treat the grubs",
+      "need": [
+       "treat"
+      ],
+      "who": "me",
+      "due": "before the first freeze"
+     }
+    ],
+    "rate": null,
+    "fixed": 200,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   },
+   {
+    "customer": [
+     "Pinnacle Point Church",
+     "The Pinnacle Point Church",
+     "Pinnacle Point"
+    ],
+    "place": [
+     "Orchard Road"
+    ],
+    "date": "2026-10-15",
+    "hours": 5,
+    "work": [
+     {
+      "text": "blew the leaves",
+      "need": [
+       "blew"
+      ]
+     },
+     {
+      "text": "hauled the leaves off",
+      "need": [
+       "haul"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "sprinkler head hit with the mower",
+      "need": [
+       "hit"
+      ]
+     }
+    ],
+    "parts": [],
+    "tasks": [
+     {
+      "text": "mark the sprinkler heads",
+      "need": [
+       "mark",
+       "sprinkler"
+      ],
+      "who": "the pastor",
+      "due": "2026-10-20"
+     }
+    ],
+    "rate": 50,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "dump fee",
+      "need": [
+       "dump"
+      ],
+      "price": 40
+     }
+    ],
+    "tax": null,
+    "currency": "USD",
+    "optional": [
+     {
+      "text": "leaves",
+      "need": [
+       "leaves"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "several-07",
+  "group": "several",
+  "trade": "handyman",
+  "region": "UK",
+  "recorded": "2026-11-26",
+  "say": "Bit of a mixed day. I had Mr and Mrs Pargeter in the morning, at twenty-seven Fuller's Walk. I boxed in the pipes under the sink and put a new catch on the garden gate, that was four pounds. It was two hours. Then from two till five I was at Rowan Tree Vets, on Canal Road. I assembled three desks and fixed a lock on the medicine cupboard. The lock was eleven pounds fifty. The ceiling in the corridor is bulging, there's water getting in somewhere above it, and that worries me. They need a roofer in, urgently. I'll text the practice manager a photo tonight. Both jobs are at twenty-six pounds an hour. The Pargeters would like a cat flap fitted in the spring, so I'll have to remember that one.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr and Mrs Pargeter",
+     "Pargeter",
+     "The Pargeters",
+     "Pargeters",
+     "Pargetter"
+    ],
+    "place": [
+     "27 Fuller's Walk",
+     "27 Fullers Walk"
+    ],
+    "date": "2026-11-26",
+    "hours": 2,
+    "work": [
+     {
+      "text": "boxed in the pipes under the sink",
+      "need": [
+       "box",
+       "pipe"
+      ]
+     },
+     {
+      "text": "put a new catch on the garden gate",
+      "need": [
+       "catch"
+      ]
+     }
+    ],
+    "problems": [],
+    "parts": [
+     {
+      "name": "gate catch",
+      "need": [
+       "catch"
+      ],
+      "qty": 1,
+      "price": 4,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "fit a cat flap",
+      "need": [
+       "cat",
+       "flap"
+      ],
+      "who": null,
+      "due": "in the spring"
+     }
+    ],
+    "rate": 26,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   },
+   {
+    "customer": [
+     "Rowan Tree Vets",
+     "Rowan Tree"
+    ],
+    "place": [
+     "Canal Road"
+    ],
+    "date": "2026-11-26",
+    "hours": 3,
+    "work": [
+     {
+      "text": "assembled three desks",
+      "need": [
+       "assembl",
+       "desk"
+      ]
+     },
+     {
+      "text": "fixed a lock on the medicine cupboard",
+      "need": [
+       "lock"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "corridor ceiling is bulging, water getting in above",
+      "need": [
+       "ceiling",
+       "bulg"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "lock",
+      "need": [
+       "lock"
+      ],
+      "qty": 1,
+      "price": 11.5,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "get a roofer in",
+      "need": [
+       "roofer"
+      ],
+      "who": null,
+      "due": "urgently"
+     },
+     {
+      "text": "text the practice manager a photo",
+      "need": [
+       "text",
+       "photo"
+      ],
+      "who": "me",
+      "due": "2026-11-26"
+     }
+    ],
+    "rate": 26,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "water getting in",
+      "need": [
+       "water"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "numbers-01",
+  "group": "numbers",
+  "trade": "plumber",
+  "region": "UK",
+  "recorded": "2026-02-03",
+  "say": "This is for Mr Thorne at fifteen Fifth Avenue, not fifty, fifteen. I put thirteen metres of copper pipe in under the floor this morning, at three pounds thirty a metre. I used forty clips as well, and the bag was fourteen pounds. I was there for four and a quarter hours, at forty pounds an hour. The pressure was down at nought point six when I arrived, and I took it up to one point four. The pump is about thirteen years old and it's humming. I need to go back on the thirteenth of February to swap that for him.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Thorne",
+     "Thorne",
+     "Thorn"
+    ],
+    "place": [
+     "15 Fifth Avenue",
+     "15 5th Avenue"
+    ],
+    "date": "2026-02-03",
+    "hours": 4.25,
+    "work": [
+     {
+      "text": "put in copper pipe under the floor",
+      "need": [
+       "copper|pipe"
+      ]
+     },
+     {
+      "text": "took the pressure up",
+      "need": [
+       "took",
+       "up"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "pump is humming",
+      "need": [
+       "pump",
+       "hum"
+      ]
+     },
+     {
+      "text": "pressure was down",
+      "need": [
+       "pressure",
+       "down"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "copper pipe",
+      "need": [
+       "pipe"
+      ],
+      "qty": 13,
+      "price": 3.3,
+      "each": true
+     },
+     {
+      "name": "pipe clips",
+      "need": [
+       "clip"
+      ],
+      "qty": 40,
+      "price": 14,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "swap the pump",
+      "need": [
+       "swap"
+      ],
+      "who": "me",
+      "due": "2026-02-13"
+     }
+    ],
+    "rate": 40,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "numbers-02",
+  "group": "numbers",
+  "trade": "electrician",
+  "region": "US",
+  "recorded": "2026-03-24",
+  "say": "Job for Roxanne Pettibone, nineteen ninety Sixteenth Street. That's one nine nine zero. I put in sixteen recessed lights upstairs yesterday, at fifteen dollars each, and two dimmers at nineteen ninety-nine each, dollars I mean. It was six and three quarter hours. I'm at sixty dollars an hour, six zero. The permit was fifty dollars. She has aluminum wiring in the den, which is a hazard, so that needs to get replaced sometime. The electrical inspector is coming on April the third, between nine and ten, and she has to let him in. I'll send the bill, with tax at six percent, in two weeks.",
+  "jobs": [
+   {
+    "customer": [
+     "Roxanne Pettibone",
+     "Roxanne Petty Bone",
+     "Pettibone",
+     "Roxanne"
+    ],
+    "place": [
+     "1990 Sixteenth Street",
+     "1990 16th Street"
+    ],
+    "date": "2026-03-23",
+    "hours": 6.75,
+    "work": [
+     {
+      "text": "put in sixteen recessed lights",
+      "need": [
+       "recessed",
+       "light"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "aluminum wiring in the den",
+      "need": [
+       "aluminum|aluminium",
+       "wiring"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "recessed lights",
+      "need": [
+       "light"
+      ],
+      "qty": 16,
+      "price": 15,
+      "each": true
+     },
+     {
+      "name": "dimmers",
+      "need": [
+       "dimmer"
+      ],
+      "qty": 2,
+      "price": 19.99,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "replace the aluminum wiring",
+      "need": [
+       "replac"
+      ],
+      "who": null,
+      "due": "sometime"
+     },
+     {
+      "text": "let the inspector in",
+      "need": [
+       "let"
+      ],
+      "who": "Roxanne Pettibone",
+      "due": "2026-04-03"
+     },
+     {
+      "text": "send the bill",
+      "need": [
+       "send",
+       "bill"
+      ],
+      "who": "me",
+      "due": "2026-04-07"
+     }
+    ],
+    "rate": 60,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "permit",
+      "need": [
+       "permit"
+      ],
+      "price": 50
+     }
+    ],
+    "tax": 6,
+    "currency": "USD",
+    "optional": [
+     {
+      "text": "dimmers",
+      "need": [
+       "dimmer"
+      ]
+     },
+     {
+      "text": "electrical inspector coming",
+      "need": [
+       "inspector"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "numbers-03",
+  "group": "numbers",
+  "trade": "painter",
+  "region": "UK",
+  "recorded": "2026-04-02",
+  "say": "Two forty Harbour Street, that's the address, two hundred and forty. It's for a Mr Gilchrist. I painted seventeen spindles and a handrail today. The gloss was one fifteen, that's pounds, for the big tin, and it's daylight robbery. Then the sandpaper was two pounds seventy. It came to seven and a half hours, and he's on eighteen pounds an hour. I counted thirty spindles in total, so there's thirteen still to do, and I'll do those next Thursday. One of the spindles is split near the bottom. Mr Gilchrist said he'd glue it himself before the weekend, so we shall see.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Gilchrist",
+     "Gilchrist"
+    ],
+    "place": [
+     "240 Harbour Street",
+     "240 Harbor Street"
+    ],
+    "date": "2026-04-02",
+    "hours": 7.5,
+    "work": [
+     {
+      "text": "painted seventeen spindles and a handrail",
+      "need": [
+       "paint",
+       "spindle"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "one spindle is split",
+      "need": [
+       "spindle",
+       "split"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "gloss",
+      "need": [
+       "gloss"
+      ],
+      "qty": null,
+      "price": 115,
+      "each": false
+     },
+     {
+      "name": "sandpaper",
+      "need": [
+       "sandpaper"
+      ],
+      "qty": null,
+      "price": 2.7,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "paint the other thirteen spindles",
+      "need": [
+       "do|paint"
+      ],
+      "who": "me",
+      "due": "2026-04-09"
+     },
+     {
+      "text": "glue the split spindle",
+      "need": [
+       "glue"
+      ],
+      "who": "Mr Gilchrist",
+      "due": "before the weekend"
+     }
+    ],
+    "rate": 18,
+    "fixed": null,
+    "fees": [],
+    "tax": null,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "painted a handrail",
+      "need": [
+       "handrail"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "numbers-04",
+  "group": "numbers",
+  "trade": "mechanic",
+  "region": "UK",
+  "recorded": "2026-06-11",
+  "say": "So, van service for Swiftwater Couriers, unit fourteen, Fortyfoot Lane. The van's done ninety thousand miles, or nineteen, I can't read my own writing, so check the dash. I changed the oil and the air filter and fitted two front tyres. The tyres were eighty pounds each. The air filter was eighteen. The oil was thirty-five pounds and I used five litres. Three and a quarter hours' labour at fifty pounds an hour, and VAT at twenty percent. The rear tyres are down to two millimetres. They need to book it back in by the thirtieth of June. I'll send a reminder on the thirteenth.",
+  "jobs": [
+   {
+    "customer": [
+     "Swiftwater Couriers",
+     "Swift Water Couriers",
+     "Swiftwater"
+    ],
+    "place": [
+     "Unit 14, Fortyfoot Lane",
+     "Unit 14 Fortyfoot Lane",
+     "Unit 14, Forty Foot Lane",
+     "14 Fortyfoot Lane"
+    ],
+    "date": null,
+    "hours": 3.25,
+    "work": [
+     {
+      "text": "changed the oil",
+      "need": [
+       "chang",
+       "oil"
+      ]
+     },
+     {
+      "text": "changed the air filter",
+      "need": [
+       "filter"
+      ]
+     },
+     {
+      "text": "fitted two front tyres",
+      "need": [
+       "fit",
+       "tyre|tire"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "rear tyres are down to two millimetres",
+      "need": [
+       "rear"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "front tyres",
+      "need": [
+       "tyre|tire"
+      ],
+      "qty": 2,
+      "price": 80,
+      "each": true
+     },
+     {
+      "name": "air filter",
+      "need": [
+       "filter"
+      ],
+      "qty": 1,
+      "price": 18,
+      "each": false
+     },
+     {
+      "name": "oil",
+      "need": [
+       "oil"
+      ],
+      "qty": 5,
+      "price": 35,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "book the van back in",
+      "need": [
+       "book"
+      ],
+      "who": "Swiftwater Couriers",
+      "due": "2026-06-30"
+     },
+     {
+      "text": "send a reminder",
+      "need": [
+       "reminder"
+      ],
+      "who": "me",
+      "due": "2026-06-13"
+     }
+    ],
+    "rate": 50,
+    "fixed": null,
+    "fees": [],
+    "tax": 20,
+    "currency": "GBP",
+    "optional": [
+     {
+      "text": "check the mileage on the dash",
+      "need": [
+       "dash"
+      ]
+     },
+     {
+      "text": "van service",
+      "need": [
+       "service"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "numbers-05",
+  "group": "numbers",
+  "trade": "tiler",
+  "region": "US",
+  "recorded": "2026-08-20",
+  "say": "Eighty-eight Eighth Row, for Annika Frost, and that's done as of today. I laid eighteen square yards of floor tile. The tiles were hers. I got through six bags of adhesive at sixteen dollars a bag, and three bags of grout at six dollars sixty. That's six dollars sixty each. I started at quarter to eight and finished at quarter past four, but I had half an hour for lunch, so call it eight hours. She has agreed one price for the labor, five hundred and fifteen dollars. There's a hollow-sounding tile by the door, just the one. I'll lift that and relay it on the thirty-first of August.",
+  "jobs": [
+   {
+    "customer": [
+     "Annika Frost",
+     "Anika Frost",
+     "Annica Frost",
+     "Frost",
+     "Annika"
+    ],
+    "place": [
+     "88 Eighth Row",
+     "88 8th Row"
+    ],
+    "date": "2026-08-20",
+    "hours": 8,
+    "work": [
+     {
+      "text": "laid eighteen square yards of floor tile",
+      "need": [
+       "laid",
+       "tile"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "hollow-sounding tile by the door",
+      "need": [
+       "hollow"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "adhesive",
+      "need": [
+       "adhesive"
+      ],
+      "qty": 6,
+      "price": 16,
+      "each": true
+     },
+     {
+      "name": "grout",
+      "need": [
+       "grout"
+      ],
+      "qty": 3,
+      "price": 6.6,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "lift and relay the hollow tile",
+      "need": [
+       "lift|relay"
+      ],
+      "who": "me",
+      "due": "2026-08-31"
+     }
+    ],
+    "rate": null,
+    "fixed": 515,
+    "fees": [],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "numbers-06",
+  "group": "numbers",
+  "trade": "roofer",
+  "region": "US",
+  "recorded": "2026-10-06",
+  "say": "Write this one up for Emmett Sizemore, sixty sixteen Ridge Road. The numbers are six zero one six. We replaced thirty shingles, and they were a dollar fifteen each. We used fourteen feet of flashing at four dollars a foot. A tube of sealant was seven fifty. It was five and three quarter hours on Monday. I charge seventy dollars an hour, and there's a ninety dollar disposal fee. The gutter on the north side is sagging in two places. Emmett wants a price for that, so I'll drop one off on Friday. My brother Wade needs to pick up the ladder tomorrow, we left it out back.",
+  "jobs": [
+   {
+    "customer": [
+     "Emmett Sizemore",
+     "Emmet Sizemore",
+     "Emmett Seismore",
+     "Sizemore",
+     "Emmett"
+    ],
+    "place": [
+     "6016 Ridge Road"
+    ],
+    "date": "2026-10-05",
+    "hours": 5.75,
+    "work": [
+     {
+      "text": "replaced thirty shingles",
+      "need": [
+       "replac",
+       "shingle"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "gutter on the north side is sagging",
+      "need": [
+       "gutter",
+       "sag"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "shingles",
+      "need": [
+       "shingle"
+      ],
+      "qty": 30,
+      "price": 1.15,
+      "each": true
+     },
+     {
+      "name": "flashing",
+      "need": [
+       "flashing"
+      ],
+      "qty": 14,
+      "price": 4,
+      "each": true
+     },
+     {
+      "name": "sealant",
+      "need": [
+       "sealant"
+      ],
+      "qty": 1,
+      "price": 7.5,
+      "each": false
+     }
+    ],
+    "tasks": [
+     {
+      "text": "drop off a price for the gutter",
+      "need": [
+       "price"
+      ],
+      "who": "me",
+      "due": "2026-10-09"
+     },
+     {
+      "text": "pick up the ladder",
+      "need": [
+       "ladder"
+      ],
+      "who": "Wade",
+      "due": "2026-10-07"
+     }
+    ],
+    "rate": 70,
+    "fixed": null,
+    "fees": [
+     {
+      "name": "disposal fee",
+      "need": [
+       "disposal"
+      ],
+      "price": 90
+     }
+    ],
+    "tax": null,
+    "currency": "USD",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "numbers-07",
+  "group": "numbers",
+  "trade": "gardener",
+  "region": "UK",
+  "recorded": "2026-12-02",
+  "say": "Hello, it's the Wetherby job, number seventy, Seventeen Acres. That's the name of the road, Seventeen Acres, so it's seventy Seventeen Acres. I planted fifty tulip bulbs, they were forty pence each, and fifteen box plants at five pounds fifty each. I was there from ten fifteen until twelve thirty. The rate's thirty pounds an hour, and I'm putting nought percent VAT because I'm not registered. That was today, the second. The water butt has split down the side. I'll bring a new one on the fourteenth. Mr Wetherby is going to move the old one out of the way before I get there.",
+  "jobs": [
+   {
+    "customer": [
+     "Mr Wetherby",
+     "Wetherby",
+     "Weatherby"
+    ],
+    "place": [
+     "70 Seventeen Acres",
+     "70 17 Acres"
+    ],
+    "date": "2026-12-02",
+    "hours": 2.25,
+    "work": [
+     {
+      "text": "planted fifty tulip bulbs",
+      "need": [
+       "plant",
+       "bulb|tulip"
+      ]
+     },
+     {
+      "text": "planted fifteen box plants",
+      "need": [
+       "box"
+      ]
+     }
+    ],
+    "problems": [
+     {
+      "text": "water butt has split",
+      "need": [
+       "butt",
+       "split"
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "name": "tulip bulbs",
+      "need": [
+       "bulb|tulip"
+      ],
+      "qty": 50,
+      "price": 0.4,
+      "each": true
+     },
+     {
+      "name": "box plants",
+      "need": [
+       "box"
+      ],
+      "qty": 15,
+      "price": 5.5,
+      "each": true
+     }
+    ],
+    "tasks": [
+     {
+      "text": "bring a new water butt",
+      "need": [
+       "bring"
+      ],
+      "who": "me",
+      "due": "2026-12-14"
+     },
+     {
+      "text": "move the old water butt out of the way",
+      "need": [
+       "move",
+       "old"
+      ],
+      "who": "Mr Wetherby",
+      "due": "before I get there"
+     }
+    ],
+    "rate": 30,
+    "fixed": null,
+    "fees": [],
+    "tax": 0,
+    "currency": "GBP",
+    "optional": []
+   }
+  ]
+ },
+ {
+  "id": "nothing-01",
+  "group": "nothing",
+  "trade": "plumber",
+  "region": "US",
+  "recorded": "2026-01-16",
+  "say": "Is this thing on? Testing, testing, one, two, three. Right, the little red light's come up, so I suppose it's listening to me. One, two, three, four, five. Mary had a little lamb. That'll do. Let me see if I can play that back.",
+  "jobs": []
+ },
+ {
+  "id": "nothing-02",
+  "group": "nothing",
+  "trade": "caregiver",
+  "region": "US",
+  "recorded": "2026-03-26",
+  "say": "Eggs, a half gallon of milk, a small loaf of rye, and some of those good cookies if they're on sale. Oh, and laundry soap, don't let me forget the laundry soap. Twelve dollars it was last time, can you believe that? And something for supper. Maybe fish sticks. The kids'll eat fish sticks.",
+  "jobs": []
+ },
+ {
+  "id": "nothing-03",
+  "group": "nothing",
+  "trade": "electrician",
+  "region": "US",
+  "recorded": "2026-05-28",
+  "say": "Man, this traffic. I have been sitting on the freeway for forty-five minutes and I've moved maybe two hundred yards. There's a guy in front of me eating a whole rotisserie chicken with his hands. At this rate I'll be home by Friday. Gary said take the back road, and did I listen to Gary? I did not listen to Gary. Never again.",
+  "jobs": []
+ },
+ {
+  "id": "nothing-04",
+  "group": "nothing",
+  "trade": "gardener",
+  "region": "UK",
+  "recorded": "2026-07-14",
+  "say": "Oh, who's a good boy? Who's a good boy, then? No. No, put it down. Drop it. Biscuit, drop it! That's my glove. Oh, for goodness' sake, he's off with it. Come here! Come here, you daft animal. I don't believe it, he's gone in the pond.",
+  "jobs": []
+ },
+ {
+  "id": "nothing-05",
+  "group": "nothing",
+  "trade": "handyman",
+  "region": "US",
+  "recorded": "2026-09-02",
+  "say": "Hey, Mom, it's me. Sorry I missed your call, I was up a ladder. Yeah, everybody's good. Tyler turned eleven on Saturday and he ate about six slices of cake. We're thinking of coming out for Thanksgiving, maybe stay four or five days, if Aunt Bev isn't already in the spare room. Anyway, call me when you get this. Not before seven, though. Love you. Bye.",
+  "jobs": []
+ },
+ {
+  "id": "nothing-06",
+  "group": "nothing",
+  "trade": "cleaner",
+  "region": "UK",
+  "recorded": "2026-10-23",
+  "say": "She'll be coming round the mountain when she comes, da da dum, when she comes. La la la, something something, six white horses. How does the rest of it go? Nan used to know every word of that. We used to sing it all the way to the seaside, three of us squashed in the back.",
+  "jobs": []
+ },
+ {
+  "id": "nothing-07",
+  "group": "nothing",
+  "trade": "builder",
+  "region": "UK",
+  "recorded": "2026-12-15",
+  "say": "No, listen, he was never offside. Never. He was a good two yards behind the last man, and the ref's stood right there looking straight at it. Ninety-third minute, as well. Three points thrown away. I paid thirty-eight quid for that ticket, plus the train. I said to Colin, that's me finished, I'm not going again. And then he goes and asks if I want one for the replay on Tuesday, and what do I say? Go on, then.",
+  "jobs": []
+ }
+]
