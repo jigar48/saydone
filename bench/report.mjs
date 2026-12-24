@@ -127,7 +127,7 @@ const out = [
   `${marked.length} notes, ${Math.round(sum(marked, (m) => m.length) / 60)} minutes of computer-made speech. ${run.machine}, Chromium ${run.browser}.`,
   "",
   `- Words heard right: **${(100 - (100 * sum(marked, (m) => m.errors)) / sum(marked, (m) => m.words)).toFixed(1)}%** (word error rate ${wer(marked)}, ${sum(marked, (m) => m.words)} words)`,
-  `- Time per note: **${times[Math.floor(times.length / 2)].toFixed(1)} s** in the middle, ${times[times.length - 1].toFixed(1)} s at most, for notes of ${(sum(marked, (m) => m.length) / marked.length).toFixed(0)} s on average. Loading the models took ${run.load.toFixed(1)} s.`,
+  `- Time per note: **${times[Math.floor(times.length / 2)].toFixed(1)} s** in the middle, ${times[times.length - 1].toFixed(1)} s at most, for notes of ${(sum(marked, (m) => m.length) / marked.length).toFixed(0)} s on average. Loading the models took ${run.load.toFixed(1)} s.${run.remark ? ` ${run.remark}` : ""}`,
   "",
   "| Field | Said in the notes | Correct | Wrong | Missed | Invented | Wrong or invented, but flagged “please check” | Correct, flagged anyway |",
   "|---|---|---|---|---|---|---|---|",
@@ -170,6 +170,20 @@ const out = [
   ),
   "",
 ].join("\n");
-if (process.argv.includes("--dry")) console.log(out.split("## Every invented")[0]);
-else writeFileSync(new URL(`../reports/${set}.md`, import.meta.url), out);
-if (!process.argv.includes("--dry")) console.log(out.split("## Every invented")[0]);
+const all = tally(every),
+  short = out.split("## Every invented")[0];
+if (!process.argv.includes("--dry")) {
+  writeFileSync(new URL(`../reports/${set}.md`, import.meta.url), out);
+  const numbers = {
+    notes: marked.length,
+    details: all.correct + all.wrong + all.missed,
+    correct: all.correct,
+    wrong: all.wrong,
+    missed: all.missed,
+    invented: all.invented,
+    wordErrorRate: wer(marked),
+    secondsPerNote: Number(times[Math.floor(times.length / 2)].toFixed(1)),
+  };
+  writeFileSync(new URL(`../reports/${set}.json`, import.meta.url), JSON.stringify(numbers, null, 2) + "\n");
+}
+console.log(short);

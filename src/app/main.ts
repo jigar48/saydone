@@ -259,6 +259,8 @@ function around(said: Span[]): Span {
 }
 function show(s: Said<unknown>, play: boolean) {
   if (!s.said.length || busy) return;
+  const at = document.activeElement,
+    top = at?.getBoundingClientRect().top;
   spots.forEach((e, i) =>
     e.classList.toggle(
       "lit",
@@ -266,8 +268,8 @@ function show(s: Said<unknown>, play: boolean) {
     ),
   );
   const [a, b] = around(s.said);
-  spots[s.said[0]![0]]?.scrollIntoView({ block: "nearest" });
-  // Move only the words box, not the page.
+  // Someone who taps to type must not have the field jump away, so the page moves only when they asked to hear the words.
+  if (play) spots[s.said[0]![0]]?.scrollIntoView({ block: "nearest" });
   const box = $("words"),
     first = spots[s.said[0]![0]]!;
   box.scrollTop = first.offsetTop - box.offsetTop - box.clientHeight / 3;
@@ -279,7 +281,11 @@ function show(s: Said<unknown>, play: boolean) {
     "”",
   );
   $("quote").hidden = false;
-  if (!play) return;
+  if (!play) {
+    // The line above can grow or shrink. The field being typed in must not move under the finger.
+    if (at && top !== undefined) scrollBy({ top: at.getBoundingClientRect().top - top, behavior: "instant" });
+    return;
+  }
   audio.currentTime = Math.max(0, words[a]!.s - 0.15);
   until = words[b]!.e + 0.25;
   void audio.play();

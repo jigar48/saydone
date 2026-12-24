@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: B; src: url(../node_modules/@fontsource-variable/bricolage-grotesque/files/bricolage-grotesque-latin-wght-normal.woff2); font-weight: 200 800; }
+@font-face { font-family: A; src: url(../node_modules/@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2); font-weight: 200 800; }
+* { margin: 0; box-sizing: border-box; } body { width: 100vw; height: 100vh; overflow: hidden; background: #1c2a9c; color: #fff; font-family: A; }
+.p { position: absolute; inset: 0; display: none; } .p.on { display: block; }
+b { font-weight: 700; } h1, h2 { font-family: B; letter-spacing: -.04em; line-height: 1; font-weight: 700; }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#card h1 { position: absolute; left: 130px; top: 610px; font-size: 158px; } .brand { position: absolute; display: flex; align-items: center; gap: 24px; font: 700 62px B; letter-spacing: -.03em; } .brand svg { width: 86px; height: 86px; }
+.sheet { position: absolute; width: 330px; height: 430px; border-radius: 4px 4px 12px 12px; padding: 54px 30px; color: #1c2a9c; font: 700 36px B; box-shadow: 0 30px 60px -20px rgb(5 10 60 / .6); background-image: radial-gradient(circle at 16px 24px, #1c2a9c 6.5px, transparent 7.2px); background-size: 33px 480px; } .sheet i { display: block; height: 9px; border-radius: 5px; background: rgb(28 42 156 / .22); margin-top: 26px; }
+#cap { font: 500 27px A; display: none; place-items: center; text-align: center; padding: 0 40px; } #cap.on { display: grid; } 
+#net { background: #eceefa; color: #171a33; padding: 34px 70px; } #net h2 { font-size: 40px; color: #1c2a9c; } #net .nums { display: flex; gap: 20px; margin: 22px 0; } #net .nums div { background: #fff; border-radius: 12px; padding: 14px 24px; flex: 1; font-size: 19px; } #net .nums strong { display: block; font: 700 54px B; color: #1c2a9c; } #net li { list-style: none; display: grid; grid-template-columns: 70px 1fr 150px; font-size: 18px; padding: 7px 4px; border-bottom: 1px solid #cfd3ec; } #net li span:last-child { text-align: right; color: #565b7a; }
+#end h1 { position: absolute; left: 130px; top: 250px; font-size: 215px; color: #ff9fb2; } #end h2 { position: absolute; left: 136px; top: 480px; font-size: 56px; letter-spacing: -.02em; line-height: 1.15; } #end .small { position: absolute; left: 138px; top: 660px; font-size: 33px; line-height: 1.4; max-width: 1450px; color: #dfe3ff; } #end .credit { position: absolute; left: 138px; bottom: 110px; font-size: 38px; line-height: 1.45; }
+</style>
+<div class="p" id="card"><canvas width="1920" height="1080"></canvas><div class="brand" style="left:130px;top:96px"><svg viewBox="0 0 64 64"><path d="M20 4h33a7 7 0 0 1 7 7v33a7 7 0 0 1-7 7" fill="none" stroke="#ff9fb2" stroke-width="7"/><rect x="4" y="12" width="48" height="48" rx="9" fill="#fff"/><g stroke="#1c2a9c" stroke-width="5" stroke-linecap="round"><path d="M14 33v6M23 25v22M32 30v12"/><path d="M41 29h3M41 36h3M41 43h3" stroke="#ff9fb2"/></g></svg>Saydone</div>
+<h1><span>Say it once.</span><br><span>The paperwork is done.</span></h1><div class="sheet" style="background-color:#fff">Job report<i></i><i style="width:80%"></i><i style="width:90%"></i><i style="width:55%"></i></div><div class="sheet" style="background-color:#ffe9ed">Task list<i style="width:85%"></i><i></i><i style="width:60%"></i></div><div class="sheet" style="background-color:#e4ebff">Draft invoice<i></i><i style="width:70%"></i><i style="width:88%"></i><i style="width:40%;margin-left:60%"></i></div></div>
+<div class="p" id="cap"></div>
+<div class="p" id="net"></div>
+<div class="p" id="end"><div class="brand" style="left:130px;top:96px"></div><h1></h1><h2></h2><p class="small"></p><p class="credit"></p></div>
+<script>
+const $ = (s) => document.querySelector(s), on = (id) => document.querySelectorAll(".p").forEach((p) => p.classList.toggle("on", p.id === id)), ease = (t) => { t = Math.max(0, Math.min(1, t)); return 1 - (1 - t) ** 3; };
+$("#end .brand").innerHTML = $("#card .brand").innerHTML;
+window.caption = (t) => { on("cap"); $("#cap").textContent = t; };
+window.net = (d) => { on("net"); $("#net").innerHTML = `<h2>What left this computer</h2><div class="nums"><div><strong>${d.total}</strong>requests, all to load the app</div><div><strong>${d.outside}</strong>to any other site</div><div><strong>${d.posts}</strong>uploads</div><div><strong>${d.body}</strong>bytes of sound or text sent</div></div><ul>${d.rows.map((r) => `<li><span>${r.method}</span><span>${r.path}</span><span>sent ${r.body} bytes</span></li>`).join("")}</ul>`; };
+window.words = (w) => { $("#end h1").textContent = w.big; $("#end h2").textContent = w.line; $("#end .small").textContent = w.small; $("#end .credit").innerHTML = "<b></b><br>"; $("#end .credit b").textContent = w.by; $("#end .credit").append(w.link); };
+// The opening: a voice, drawn as bars, settles into three sheets of paper.
+window.seek = (kind, t) => {
+  if (kind === "outro") { on("end"); [["h1", 0.1], ["h2", 0.5], [".small", 1], [".credit", 1.6]].forEach(([s, d]) => { const e = $(`#end ${s}`), k = ease((t - d) / 0.7); e.style.opacity = k; e.style.transform = `translateY(${(1 - k) * 40}px)`; }); return; }
+  on("card"); const still = kind === "thumb", T = still ? 9 : t, g = $("#card canvas").getContext("2d"); g.clearRect(0, 0, 1920, 1080);
+  const fold = ease((T - 2.3) / 1.1);
+  for (let i = 0; i < 96; i++) { const env = Math.abs(Math.sin(i * 0.37) * Math.sin(i * 0.113 + 1)) * 0.8 + 0.12, come = ease(T * 1.6 - i / 60), live = still ? 1 : 0.72 + 0.28 * Math.sin(T * 9 + i * 1.7), tall = Math.max(8, 330 * env * come * live), x = 130 + i * 17.4; g.globalAlpha = (1 - fold * (i > 40 ? 1 : 0)) * (come > 0 ? 1 : 0); g.fillStyle = i % 7 === 3 ? "#ff9fb2" : "#fff"; g.beginPath(); g.roundRect(x, 390 - tall / 2, 9, tall, 5); g.fill(); }
+  document.querySelectorAll(".sheet").forEach((s, i) => { const k = ease((T - 2.4 - i * 0.22) / 0.9); s.style.opacity = Math.min(1, k * 2); s.style.left = `${900 + i * 305}px`; s.style.top = `${130 + i * 14}px`; s.style.transform = `translateY(${(1 - k) * -120}px) rotate(${(i - 1) * 3.2 * k}deg)`; });
+  document.querySelectorAll("#card h1 span").forEach((s, i) => { const k = ease((T - 0.5 - i * 2.1) / 0.8); s.style.display = "inline-block"; s.style.opacity = k; s.style.transform = `translateY(${(1 - k) * 50}px)`; });
+};
+</script>

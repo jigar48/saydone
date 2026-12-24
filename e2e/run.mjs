@@ -288,6 +288,17 @@ await test("after the first visit it works with no internet", async () => {
   // This name is hard to hear. Right or wrong, the page must ask for a check unless it is right.
   if ((await val(p, "report-customer")) !== "Mr Abernethy") assert.equal(await p.locator("#report-customer-ask").count(), 1);
   assert.equal(await val(p, "report-hours"), "0.75");
+});
+await test("a field stays put when you click into it and type, also the first time", async () => {
+  const f = p.locator("#report-customer"),
+    top = () => f.evaluate((e) => e.getBoundingClientRect().top);
+  assert.ok(await p.locator("#quote").isHidden());
+  const before = await top();
+  await f.click({ clickCount: 3 });
+  assert.ok(Math.abs((await top()) - before) < 2, `it moved from ${before} to ${await top()}`);
+  await p.keyboard.type("Mr A Bell");
+  await p.keyboard.press("Enter");
+  await p.waitForFunction(() => document.querySelector("#invoice-customer").value === "Mr A Bell");
   online = true;
 });
 await test("privacy: only this site's own files were fetched, and nothing was sent", async () => {

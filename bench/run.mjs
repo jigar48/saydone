@@ -1,5 +1,5 @@
 // The full test: plays every note's sound file through the published site's own AI worker, in a real browser, and saves what came out.
-//   npm run build && node bench/run.mjs tune|final [--threads 1] [--part 1/2] [--out file.json]
+//   npm run build && node bench/run.mjs tune|final [--part 1/2] [--out file.json]
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { cpus } from "node:os";
 import { preview } from "vite";
@@ -20,8 +20,7 @@ await page.goto(base);
 await page.waitForFunction(() => self.crossOriginIsolated, null, { timeout: 60000 });
 await page.waitForTimeout(500);
 const load = await page.evaluate(
-  async ([url, base, threads]) => {
-    if (threads) Object.defineProperty(navigator, "hardwareConcurrency", { value: threads });
+  async ([url, base]) => {
     const w = (self.ai = new Worker(url, { type: "module" })),
       from = performance.now();
     w.postMessage({ do: "load", base });
@@ -30,7 +29,7 @@ const load = await page.evaluate(
     );
     return (performance.now() - from) / 1000;
   },
-  [`${base}assets/${worker}`, base, Number(arg("--threads") ?? 0)],
+  [`${base}assets/${worker}`, base],
 );
 const done = {};
 for (const [i, n] of notes.entries()) {
@@ -66,7 +65,6 @@ writeFileSync(
     set,
     machine: `${cpus().length} cores, ${cpus()[0].model}`,
     browser: browser.version(),
-    threads: arg("--threads") ?? "as the app chooses",
     load,
     notes: done,
   }),
